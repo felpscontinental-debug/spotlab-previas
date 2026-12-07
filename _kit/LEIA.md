@@ -1,12 +1,12 @@
 # Prospecção diária Spotlab — procedimento
 
-Objetivo: todo dia, 5 a 8 empresas pequenas/médias do ABC (Santo André, São Bernardo, São Caetano, Diadema, Mauá, Ribeirão Pires, Rio Grande da Serra) recebem no direct, pela conta @spot_lab_studio, uma prévia de site + cartão virtual feita com a identidade delas e a proposta de preço.
+Objetivo: todo dia, 5 a 8 empresas pequenas/médias do BRASIL INTEIRO (desde 07/12/2026; antes era só o ABC) recebem no direct, pela conta @spot_lab_studio, uma prévia de site + cartão virtual feita com a identidade delas e a proposta de preço.
 
-Nichos: barbearias · estéticas/clínicas de estética · açaí/lanches/hamburguerias/restaurantes · oficinas mecânicas (exceto funilaria/pintura em Santo André). Varie o nicho e a cidade a cada dia.
+Nichos: barbearias · estéticas/clínicas de estética · açaí/lanches/hamburguerias/restaurantes · oficinas mecânicas (exceto funilaria/pintura em Santo André). Varie o nicho, a cidade e o estado a cada dia: misture capitais e cidades médias de todas as regiões (ex.: Curitiba, Goiânia, Recife, Campinas, Joinville, Ribeirão Preto, Fortaleza, BH, Uberlândia, Florianópolis...), no máximo 2 empresas da mesma cidade por dia, e pelo menos 1 por dia do ABC/Grande SP.
 
 ## 1. Escolher as empresas
 - Navegador integrado do app do Claude (ferramentas Claude_Browser), já logado em @spot_lab_studio. Abra uma aba própria (preview_start) para não atrapalhar outras tarefas. Confira o @ logado antes de qualquer mensagem.
-- Busque em https://www.instagram.com/explore/search/ com termos tipo "barbearia santo andré", "estética são bernardo", "açaí mauá", "mecânica diadema".
+- Busque em https://www.instagram.com/explore/search/ com termos tipo "barbearia curitiba", "estética goiânia", "açaí recife", "mecânica campinas", "barbearia santo andré".
 - Bom alvo: perfil comercial ativo (post nos últimos 30 dias), 500 a 20 mil seguidores, SEM site próprio na bio (só WhatsApp/Linktree/app de agendamento), fotos boas para usar.
 - Pule quem está em `_kit/prospectados.md` (nunca contatar duas vezes) e quem está na lista "Nunca prospectar".
 
@@ -31,7 +31,7 @@ Nichos: barbearias · estéticas/clínicas de estética · açaí/lanches/hambur
 Modelo (adapte a 2ª frase com 2–3 detalhes reais da identidade da empresa):
 
 ```
-Olá, <nome>! Tudo bem? Aqui é o Felipe, da Spotlab, um Studio digital aqui de <cidade/ABC>.
+Olá, <nome>! Tudo bem? Aqui é o Felipe, da Spotlab, um Studio digital de Santo André (SP). Atendo empresas do Brasil todo, tudo online.
 
 Montei uma prévia de site e cartão virtual com a identidade de vocês: <detalhes reais>, com botão de <agendar/pedir> direto no <WhatsApp/link>.
 
@@ -58,3 +58,7 @@ Felipe · Spotlab · Studio digital
 ## 6. Registro e resumo
 - Salve `_kit/lote_<data>.md` (tabela: empresa, @, cidade, nicho, links, status) e a mensagem enviada de cada uma; commit + push.
 - Resumo final para o Felipe: empresas contatadas com links, quem caiu em pedidos de mensagem, quem já tinha respondido lotes anteriores (olhe o direct do Spotlab e marque "respondeu" no prospectados.md).
+
+## 7. Espanha (EM PREPARAÇÃO — ainda NÃO prospectar)
+Decidido pelo Felipe em 07/12/2026: expandir para a Espanha (começando por Madrid), preço €100 pagamento único pelo pacote (site + cartão virtual + ajuste do Instagram + perfil no Google). Só começar quando o Felipe tiver: (1) uma conta de Instagram própria em espanhol, criada por ele, e o @ estiver anotado aqui; (2) uma forma de receber em euro (Wise/Stripe/PayPal) anotada aqui. Até lá, não mandar nada para a Espanha.
+Quando liberar: 3 a 5 empresas por dia, só perfis comerciais, prévias e mensagem 100% em espanhol (ver mensaje_es.md), parar e registrar "no_contactar" se a empresa disser que não tem interesse.
