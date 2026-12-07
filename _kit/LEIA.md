@@ -2,7 +2,7 @@
 
 Objetivo: todo dia, 5 a 8 empresas pequenas/médias do BRASIL INTEIRO (desde 07/12/2026; antes era só o ABC) recebem no direct, pela conta @spot_lab_studio, uma prévia de site + cartão virtual feita com a identidade delas e a proposta de preço.
 
-Nichos: barbearias · estéticas/clínicas de estética · açaí/lanches/hamburguerias/restaurantes · oficinas mecânicas (exceto funilaria/pintura em Santo André). Varie o nicho, a cidade e o estado a cada dia: misture capitais e cidades médias de todas as regiões (ex.: Curitiba, Goiânia, Recife, Campinas, Joinville, Ribeirão Preto, Fortaleza, BH, Uberlândia, Florianópolis...), no máximo 2 empresas da mesma cidade por dia, e pelo menos 1 por dia do ABC/Grande SP.
+Nichos: barbearias · estéticas/clínicas de estética · açaí/lanches/hamburguerias/restaurantes · oficinas mecânicas (exceto funilaria/pintura em Santo André) · dentistas/consultórios odontológicos · pet shops/banho e tosa · nail designers/manicures · personal trainers/estúdios de treino · estúdios de tatuagem. Varie o nicho, a cidade e o estado a cada dia: misture capitais e cidades médias de todas as regiões (ex.: Curitiba, Goiânia, Recife, Campinas, Joinville, Ribeirão Preto, Fortaleza, BH, Uberlândia, Florianópolis...), no máximo 2 empresas da mesma cidade por dia, e pelo menos 1 por dia do ABC/Grande SP.
 
 ## 1. Escolher as empresas
 - Navegador integrado do app do Claude (ferramentas Claude_Browser), já logado em @spot_lab_studio. Abra uma aba própria (preview_start) para não atrapalhar outras tarefas. Confira o @ logado antes de qualquer mensagem.
@@ -54,6 +54,10 @@ Felipe · Spotlab · Studio digital
 - Envie a partir das 15:00 (horário de São Paulo), com 1–3 min entre uma e outra. Máximo 8 por dia.
 - Se o Instagram mostrar limite/bloqueio de ação, captcha, login ou verificação: PARE de enviar e avise o Felipe.
 - Não seguir, não curtir, não comentar, não trocar de conta, nunca abrir @21_abreu_.
+
+## 5b. Follow-up (antes dos novos envios do dia)
+- No prospectados.md, para cada empresa com status "enviado" há 3 dias ou mais: abra a conversa no direct do @spot_lab_studio. Se ela não respondeu, mande UMA vez o follow-up do _kit/fechamento.md (seção 5) e mude o status para "followup". Se respondeu, marque "respondeu". Nunca mande segundo follow-up. Conta no limite de 8 mensagens/dia? Não: follow-ups são à parte, mas no máximo 8 follow-ups por dia.
+- Respostas: quem responder é tratado pela tarefa do direct com o _kit/fechamento.md.
 
 ## 6. Registro e resumo
 - Salve `_kit/lote_<data>.md` (tabela: empresa, @, cidade, nicho, links, status) e a mensagem enviada de cada uma; commit + push.
