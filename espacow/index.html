@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0b">
+<title>Espaço W Barbearia · A experiência que você merece · Santo André</title>
+<meta name="description" content="Espaço W Barbearia, Santo André: 3 unidades (Campestre, Vila Curuçá e Vila Gilda). Corte, barba, química, prótese capilar e o Clube com até 20% de desconto.">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:'Cardo';src:url('f/Cardo-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cardo';src:url('f/Cardo-Italic.woff') format('woff');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Cardo';src:url('f/Cardo-Bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Medium.woff') format('woff');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-SemiBold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+
+:root{--k:#0b0c0b;--k2:#141614;--k3:#1c1f1c;--g:#7ddc3a;--g2:#a8e86f;--sage:#9cbf84;--w:#f2f3ef;--mu:#8e968b;--ln:rgba(242,243,239,.12);--d:'Cardo',Georgia,serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:var(--k)}
+body{font:16px/1.6 var(--s);color:var(--w);background:var(--k);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.wm{font:700 1em/1 var(--d);letter-spacing:.02em;text-transform:uppercase}
+.k{display:inline-flex;align-items:center;gap:10px;font:600 12px/1 var(--s);letter-spacing:.28em;text-transform:uppercase;color:var(--g)}
+.k:before{content:"";width:22px;height:2px;background:var(--g)}
+h2{font:700 clamp(38px,9vw,72px)/1 var(--d);text-transform:uppercase;letter-spacing:-.01em;margin:16px 0}
+h2 i{font-style:normal;color:var(--g)}
+.lead{color:var(--mu);max-width:540px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 28px;border-radius:14px;font:700 15px/1 var(--s);letter-spacing:.02em;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.g{background:var(--g);color:#0b0c0b;box-shadow:0 0 0 1px var(--g),0 20px 40px -18px rgba(125,220,58,.7)}
+.btn.o{box-shadow:inset 0 0 0 1px var(--ln);color:var(--w)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;padding:calc(12px + env(safe-area-inset-top)) 0 12px;transition:background .3s}
+.nav.on{background:var(--k);box-shadow:0 1px 0 var(--ln)}
+.nav .w{display:flex;align-items:center;gap:14px}
+.lg{display:flex;align-items:center;gap:10px}
+.lg b{width:40px;height:40px;border:1.5px solid var(--w);display:grid;place-items:center;font:700 17px/1 var(--d)}
+.lg span{font-size:22px}
+.nav nav{margin-left:auto;display:flex;gap:4px}.nav nav a{font-size:14px;padding:10px 14px;color:#c9cec6}.nav nav a:hover{color:var(--g)}
+.nav .btn{height:44px;padding:0 18px;font-size:14px}
+@media(max-width:880px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:end;padding:calc(110px + env(safe-area-inset-top)) 0 54px;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,11,.55),rgba(11,12,11,.15) 35%,rgba(11,12,11,.92) 80%,var(--k))}
+.hero .w{position:relative;z-index:2}
+.est{display:flex;align-items:center;gap:16px;font:600 12px/1.2 var(--s);letter-spacing:.3em;color:#cfd4cb}
+.est b{width:58px;height:58px;border:1.5px solid var(--w);display:grid;place-items:center;font:700 25px/1 var(--d);letter-spacing:0;color:var(--w)}
+.hero h1{font:700 clamp(64px,17vw,168px)/.86 var(--d);text-transform:uppercase;letter-spacing:-.02em;margin:22px 0 14px}
+.hero h1 i{font-style:normal;color:var(--g);text-shadow:0 0 40px rgba(125,220,58,.45)}
+.hero p{max-width:520px;color:#d6dbd2;font-size:18px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}.chips span{border:1px solid var(--ln);border-radius:999px;padding:8px 14px;font-size:13px;color:#c9cec6;background:rgba(11,12,11,.5)}
+.sec{padding:96px 0}
+/* clube */
+.cl{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:center}
+.tiers{display:grid;gap:12px;margin-top:28px}
+.tier{display:grid;grid-template-columns:86px minmax(0,1fr) 110px;align-items:center;background:var(--k2);border:1px solid var(--ln);border-radius:18px;overflow:hidden}
+.tier .n{font:italic 400 48px/1 var(--d);padding:18px;text-align:center;color:var(--w)}
+.tier .t{font:700 19px/1.2 var(--s)}.tier .t small{display:block;font:400 13px var(--s);color:var(--mu);margin-top:4px}
+.tier .p{height:100%;background:var(--g);color:#0b0c0b;display:grid;place-content:center;text-align:center;font:800 28px/1 var(--s)}.tier .p small{font:700 11px var(--s);letter-spacing:.1em;text-transform:uppercase}
+.perks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.perks div{font-size:13.5px;color:#c9cec6;border-left:2px solid var(--g);padding:4px 12px}
+.cl .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.cl .ph img{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.cl{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:70px}}
+/* serviços */
+.sv{background:var(--k2);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.svg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:40px}
+.sg{background:var(--k);border:1px solid var(--ln);border-radius:20px;padding:24px}
+.sg h3{font:700 24px/1 var(--d);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.sg h3:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--g);box-shadow:0 0 12px var(--g)}
+.sg ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.sg li{background:var(--k3);border-radius:10px;padding:9px 12px;font-size:14px}
+@media(min-width:900px){.svg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:40px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+@media(hover:hover){.gal figure:hover img{transform:scale(1.05)}}
+.gal figure:nth-child(1){grid-row:span 2;aspect-ratio:auto}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* unidades */
+.un{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:40px}
+.u{background:var(--k2);border:1px solid var(--ln);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:6px}
+.u small{font:600 11px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--sage)}
+.u b{font:700 28px/1.05 var(--d);text-transform:uppercase}
+.u p{color:var(--mu);font-size:14.5px}
+.u .h{margin-top:10px;padding-top:12px;border-top:1px solid var(--ln);font-size:14px}
+.u a{margin-top:14px;align-self:flex-start;font:700 13px var(--s);color:var(--g);border-bottom:1px solid var(--g);padding-bottom:3px}
+@media(min-width:900px){.un{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* experiência */
+.ex{position:relative;border-radius:28px;overflow:hidden;min-height:520px;display:grid;align-items:end}
+.ex img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ex:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,12,11,.92),rgba(11,12,11,.35))}
+.ex .tx{position:relative;z-index:2;padding:40px 26px;max-width:640px}
+.ex .tx p{color:#d6dbd2}
+.end{text-align:center;padding:110px 0 60px}
+.end .est{justify-content:center}
+.ft{text-align:center;color:var(--mu);font-size:13px;padding:24px 20px calc(100px + env(safe-area-inset-bottom));border-top:1px solid var(--ln)}.ft b{color:var(--w)}.ft a{color:var(--g)}
+.bar{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:none}.bar .btn{width:100%}
+@media(max-width:700px){.bar{display:block}}
+.pv{pointer-events:none;bottom:auto!important;top:calc(70px + env(safe-area-inset-top))!important;font-size:11px!important}
+@media(max-height:520px) and (max-width:1024px){.bar{display:none}.hero{min-height:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#7ddc3a}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#7ddc3a}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#7ddc3a;color:#0b0c0b;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<header class="nav" id="nav"><div class="w"><a class="lg" href="#"><b>EW</b><span class="wm">Espaço W</span></a><nav><a href="#clube">Clube</a><a href="#servicos">Serviços</a><a href="#cortes">Cortes</a><a href="#unidades">Unidades</a></nav><a class="btn g" href="https://trakto.link/espacowfigueiras" target="_blank" rel="noopener">Agendar</a></div></header>
+
+<section class="hero"><div class="bg"><img src="img/neon.webp" alt="Espaço W Barbearia"></div><div class="w">
+ <div class="est rv"><span>ESTD</span><b>EW</b><span>2016</span></div>
+ <h1 class="rv">Espaço <i>W</i></h1>
+ <p class="rv">A experiência que você merece. Corte, barba, química e prótese capilar em 3 unidades em Santo André.</p>
+ <div class="cta rv"><a class="btn g" href="https://trakto.link/espacowfigueiras" target="_blank" rel="noopener">Agendar pelo app</a><a class="btn o" href="#unidades">Ver unidades</a></div>
+ <div class="chips rv"><span>Campestre</span><span>Vila Curuçá</span><span>Vila Gilda</span></div>
+</div></section>
+
+<section class="sec" id="clube"><div class="w cl">
+ <div><span class="k rv">Clube da Espaço W</span><h2 class="rv">Plano feito <i>pra você.</i></h2><p class="lead rv">Quanto mais atendimentos no seu pacote, maior o desconto. Sem perder nenhum atendimento e sem prazo de validade.</p>
+  <div class="tiers">
+   <div class="tier rv"><span class="n">02</span><span class="t">Atendimentos<small>pacote para começar</small></span><span class="p">12%<small>desconto</small></span></div>
+   <div class="tier rv"><span class="n">04</span><span class="t">Atendimentos<small>o mais escolhido</small></span><span class="p">15%<small>desconto</small></span></div>
+   <div class="tier rv"><span class="n">06</span><span class="t">Atendimentos ou mais<small>para quem não abre mão</small></span><span class="p">20%<small>desconto</small></span></div>
+  </div>
+  <div class="perks rv"><div>Sem perder nenhum atendimento</div><div>Use quando quiser</div><div>Sem prazo de validade</div><div>Compartilhe com a família</div></div>
+ </div>
+ <div class="ph rv"><img src="img/c1.webp" alt="Cliente da Espaço W" loading="lazy"></div>
+</div></section>
+
+<section class="sec sv" id="servicos"><div class="w">
+ <span class="k rv">Serviços</span><h2 class="rv">Do corte <i>à química.</i></h2>
+ <div class="svg">
+  <div class="sg rv"><h3>Corte & barba</h3><ul><li>Corte</li><li>Barba</li><li>Corte + barba</li><li>Corte + sobrancelha</li><li>Barba + pézinho</li><li>Camuflagem de barba</li><li>Pézinho</li><li>Sobrancelha</li></ul></div>
+  <div class="sg rv"><h3>Química & tratamento</h3><ul><li>Progressiva</li><li>Alisamento</li><li>Selagem</li><li>Platinado</li><li>Cauterização</li><li>Hidratação</li><li>Nutrição</li><li>Reconstrução</li></ul></div>
+  <div class="sg rv"><h3>Cuidados</h3><ul><li>Limpeza de pele</li><li>Lavagem</li><li>Depilação de nariz</li><li>Depilação de orelha</li><li>Prótese capilar</li></ul></div>
+ </div>
+ <div style="margin-top:30px" class="rv"><a class="btn g" href="https://trakto.link/espacowfigueiras" target="_blank" rel="noopener">Ver horários livres</a></div>
+</div></section>
+
+<section class="sec" id="cortes"><div class="w">
+ <span class="k rv">Na cadeira</span><h2 class="rv">Cada corte, <i>do seu jeito.</i></h2>
+ <div class="gal">
+  <figure class="rv"><img src="img/c4.webp" alt="" loading="lazy"></figure>
+  <figure class="rv"><img src="img/c2.webp" alt="" loading="lazy"></figure>
+  <figure class="rv"><img src="img/barba.webp" alt="" loading="lazy"></figure>
+  <figure class="rv"><img src="img/c3.webp" alt="" loading="lazy"></figure>
+  <figure class="rv"><img src="img/cafe.webp" alt="" loading="lazy"></figure>
+ </div>
+</div></section>
+
+<section class="sec" id="unidades" style="padding-top:20px"><div class="w">
+ <span class="k rv">Unidades</span><h2 class="rv">Três endereços <i>em Santo André.</i></h2>
+ <div class="un">
+  <div class="u rv"><small>Bairro Campestre</small><b>Unidade Figueiras</b><p>Rua das Figueiras, 2131</p><div class="h">Segunda a sábado · 9h às 19h</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20das%20Figueiras%2C%202131%2C%20Santo%20Andr%C3%A9%20-%20SP" target="_blank" rel="noopener">Como chegar →</a></div>
+  <div class="u rv"><small>Vila Curuçá</small><b>Unidade Itamarati</b><p>Av. Itamarati, 1175</p><div class="h">Seg a sex · 10h às 20h<br>Sábado · 9h às 19h</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Itamarati%2C%201175%2C%20Santo%20Andr%C3%A9%20-%20SP" target="_blank" rel="noopener">Como chegar →</a></div>
+  <div class="u rv"><small>Vila Gilda</small><b>Unidade Vila Gilda</b><p>Av. Higienópolis, 458</p><div class="h">Segunda a sábado · 9h às 19h</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Higien%C3%B3polis%2C%20458%2C%20Santo%20Andr%C3%A9%20-%20SP" target="_blank" rel="noopener">Como chegar →</a></div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:10px"><div class="w"><div class="ex rv"><img src="img/dono.webp" alt="" loading="lazy"><div class="tx"><span class="k">Desde 2016</span><h2>A experiência <i>que você merece.</i></h2><p>Ambiente pensado para você relaxar, café na chegada e uma equipe que cuida de cada detalhe, do corte à prótese capilar.</p><a class="btn g" style="margin-top:22px" href="https://trakto.link/espacowfigueiras" target="_blank" rel="noopener">Agendar agora</a></div></div></div></section>
+
+<section class="end"><div class="w"><div class="est rv"><span>ESTD</span><b>EW</b><span>2016</span></div><h2 class="rv" style="margin-top:24px">Bora marcar <i>o seu horário?</i></h2><a class="btn g rv" href="https://trakto.link/espacowfigueiras" target="_blank" rel="noopener">Agendar pelo app</a></div></section>
+<footer class="ft">© Espaço W Barbearia · Santo André · <a href="https://www.instagram.com/espacowbarbearia/" target="_blank" rel="noopener">@espacowbarbearia</a><br><a href="cartao/">Cartão virtual</a> · Site por <b>Spotlab</b> · Studio digital</footer>
+<div class="bar"><a class="btn g" href="https://trakto.link/espacowfigueiras" target="_blank" rel="noopener">Agendar horário</a></div>
+<script>(function(){var n=document.getElementById('nav'),t=0;function s(){n.classList.toggle('on',scrollY>30);t=0}addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(s)}},{passive:true});s();var e=document.querySelectorAll('.rv');if('IntersectionObserver'in window){var o=new IntersectionObserver(function(x){x.forEach(function(i){if(i.isIntersecting){i.target.classList.add('on');o.unobserve(i.target)}})},{rootMargin:'0px 0px -6% 0px'});e.forEach(function(i){o.observe(i)})}else e.forEach(function(i){i.classList.add('on')})})();</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>21/12</b></div>
+<script>(function(){var fim=new Date('2026-12-21T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Espa%C3%A7o%20W%20Barbearia.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

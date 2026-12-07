@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Encant Estética · Cartão virtual</title>
+<meta name="description" content="Encant Estética · Santo André. Agende pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Crimson Text';src:url('../f/CrimsonText-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Crimson Text';src:url('../f/CrimsonText-Italic.woff') format('woff');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Crimson Text';src:url('../f/CrimsonText-SemiBold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSansopszwght.woff') format('woff');font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSans-Italicopszwght.woff') format('woff');font-weight:100 1000;font-style:italic;font-display:swap}
+
+:root{--t:#2aa7b8;--t3:#e7f6f8;--ink:#183a40;--mu:#5f7b80;--ln:#d8ecef;--sr:'Crimson Text',Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:#fff}
+body{font:15px/1.5 var(--s);color:var(--ink);background:linear-gradient(180deg,var(--t3),#fff 40%);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:420px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 18px calc(30px + env(safe-area-inset-bottom));text-align:center}
+svg.f{width:62px;height:62px;color:var(--t);margin:0 auto}
+h1{font:italic 600 52px/1 var(--sr);color:var(--t);margin-top:6px}
+.sub{font:500 11px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--mu)}
+.ph{margin:22px auto 0;width:220px;height:280px;border-radius:110px 110px 22px 22px;overflow:hidden;box-shadow:0 30px 50px -28px rgba(24,58,64,.6)}.ph img{width:100%;height:100%;object-fit:cover}
+.big{display:flex;align-items:center;justify-content:center;height:58px;margin-top:22px;border-radius:999px;background:var(--t);color:#fff;font:600 16px var(--s);box-shadow:0 18px 34px -18px rgba(42,167,184,.9)}
+.ls{display:grid;gap:8px;margin-top:10px}
+.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 22px;border-radius:999px;background:#fff;border:1px solid var(--ln);font-weight:600}
+.ls a span{font:italic 400 17px var(--sr);color:var(--t)}
+h2{font:italic 400 28px var(--sr);margin:30px 0 12px}
+.tr{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.tr span{background:var(--t3);border-radius:999px;padding:8px 13px;font-size:13.5px}
+.ba{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ba img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.ad{margin-top:26px}.ad b{display:block;font:400 22px var(--sr)}.ad span{color:var(--mu);font-size:14px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}.r2 a,.r2 button{height:50px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--t);color:var(--t);display:flex;align-items:center;justify-content:center;font:600 14px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--t);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#2aa7b8}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#2aa7b8}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#2aa7b8;color:#fff;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="face" viewBox="0 0 48 48"><path d="M27 6c-7 0-12 5-12 11 0 2 .6 3.4 1.2 4.6L13 27l3.6 1.2-.6 3.4c-.2 1.6 1 3 2.6 3H23l1 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10c2 6 2 12-1 18M5 16c1 4 0 8-2 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol></svg>
+<main class="c">
+ <svg class="f"><use href="#face"/></svg><h1>Encant</h1><span class="sub">Estética personalizada · Santo André</span>
+ <div class="ph"><img src="../img/limpeza.webp" alt=""></div>
+ <a class="big" href="https://wa.me/5511950714424?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Encant%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+ <div class="ls"><a href="https://www.instagram.com/encantestetica/" target="_blank" rel="noopener">Instagram <span>@encantestetica</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20das%20Paineiras%2C%2028%2C%20Bairro%20Jardim%2C%20Santo%20Andr%C3%A9%20-%20SP" target="_blank" rel="noopener">Como chegar <span>Rua das Paineiras, 28</span></a><a href="../">Site <span>tratamentos</span></a></div>
+ <h2>Tratamentos</h2><div class="tr"><span>Botox</span><span>Preenchimento</span><span>Bioestimulador</span><span>Limpeza de pele</span><span>Depilação a laser</span><span>Emagrecimento</span><span>Bronze</span></div>
+ <h2>Antes & depois</h2><div class="ba"><img src="../img/labial.webp" alt=""><img src="../img/bio.webp" alt=""><img src="../img/bigode.webp" alt=""></div>
+ <div class="ad"><b>Rua das Paineiras, 28</b><span>Bairro Jardim · Santo André · (11) 95071-4424</span></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BEncant%20Est%C3%A9tica%3B%3B%3B%0D%0AFN%3AEncant%20Est%C3%A9tica%0D%0AORG%3AEncant%20Est%C3%A9tica%0D%0ATEL%3BTYPE%3DCELL%3A%2B5511950714424%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/encant/%0D%0ANOTE%3AEst%C3%A9tica%20personalizada%20%C2%B7%20Santo%20Andr%C3%A9%0D%0AEND%3AVCARD" download="Encant_Estetica.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>21/12</b></div>
+<script>(function(){var fim=new Date('2026-12-21T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Encant%20Est%C3%A9tica.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

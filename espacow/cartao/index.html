@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0b">
+<title>Espaço W Barbearia · Cartão virtual</title>
+<meta name="description" content="Espaço W Barbearia · Santo André. Agende pelo app.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Cardo';src:url('../f/Cardo-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cardo';src:url('../f/Cardo-Italic.woff') format('woff');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Cardo';src:url('../f/Cardo-Bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-Medium.woff') format('woff');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-SemiBold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-Bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+
+:root{--k:#0b0c0b;--k2:#141614;--g:#7ddc3a;--sage:#9cbf84;--w:#f2f3ef;--mu:#8e968b;--ln:rgba(242,243,239,.12);--d:'Cardo',Georgia,serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--k)}
+body{font:15px/1.5 var(--s);color:var(--w);background:radial-gradient(80% 40% at 50% 0,rgba(125,220,58,.18),transparent 70%),var(--k);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 18px calc(30px + env(safe-area-inset-bottom))}
+.top{text-align:center}
+.mono{width:84px;height:84px;margin:0 auto;border:2px solid var(--w);display:grid;place-items:center;font:700 36px/1 var(--d)}
+.est{display:flex;justify-content:center;gap:14px;font:600 11px var(--s);letter-spacing:.3em;color:var(--mu);margin-top:12px}
+h1{font:700 46px/.95 var(--d);text-transform:uppercase;margin-top:14px}h1 i{font-style:normal;color:var(--g)}
+.sl{color:#c9cec6;margin-top:8px}
+.ph{margin-top:22px;border-radius:22px;overflow:hidden;height:240px}.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.big{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding:18px 20px;border-radius:18px;background:var(--g);color:#0b0c0b;font:800 18px/1.1 var(--s)}
+.big small{display:block;font:500 12.5px var(--s);opacity:.75;margin-top:3px}
+.ls{margin-top:10px;background:var(--k2);border:1px solid var(--ln);border-radius:18px;overflow:hidden}
+.ls a{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;border-bottom:1px solid var(--ln);font-weight:600}
+.ls a:last-child{border:0}.ls a span{font-weight:400;color:var(--mu);font-size:13px}
+h2{font:600 11px var(--s);letter-spacing:.3em;text-transform:uppercase;color:var(--g);margin:24px 2px 10px}
+.un div{background:var(--k2);border:1px solid var(--ln);border-radius:16px;padding:14px 16px;margin-bottom:8px}
+.un small{font:600 10.5px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}.un b{display:block;font:700 19px var(--d);text-transform:uppercase;margin-top:3px}.un span{color:var(--mu);font-size:13px}
+.cl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.cl div{background:var(--k2);border:1px solid var(--ln);border-radius:14px;padding:12px 8px;text-align:center;font-size:12px;color:var(--mu)}.cl b{display:block;font:800 24px var(--s);color:var(--g)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}.r2 a,.r2 button{height:48px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--ln);display:flex;align-items:center;justify-content:center;font:600 14px var(--s)}
+.ft{text-align:center;font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--w)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--g);color:#0b0c0b;padding:12px 18px;border-radius:12px;font-weight:700;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#7ddc3a}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#7ddc3a}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#7ddc3a;color:#0b0c0b;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<main class="c">
+ <div class="top"><div class="mono">EW</div><div class="est"><span>ESTD</span><span>2016</span></div><h1>Espaço <i>W</i></h1><p class="sl">A experiência que você merece</p></div>
+ <div class="ph"><img src="../img/neon.webp" alt=""></div>
+ <a class="big" href="https://trakto.link/espacowfigueiras" target="_blank" rel="noopener"><span>Agendar horário<small>pelo app, em poucos toques</small></span>→</a>
+ <div class="ls"><a href="https://www.instagram.com/espacowbarbearia/" target="_blank" rel="noopener">Instagram <span>@espacowbarbearia</span></a><a href="../">Site <span>serviços e unidades</span></a></div>
+ <h2>Unidades</h2>
+ <div class="un"><div><small>Campestre</small><b>Rua das Figueiras, 2131</b><span>Seg a sáb · 9h às 19h</span></div><div><small>Vila Curuçá</small><b>Av. Itamarati, 1175</b><span>Seg a sex 10h–20h · sáb 9h–19h</span></div><div><small>Vila Gilda</small><b>Av. Higienópolis, 458</b><span>Seg a sáb · 9h às 19h</span></div></div>
+ <h2>Clube da Espaço W</h2>
+ <div class="cl"><div><b>12%</b>2 atend.</div><div><b>15%</b>4 atend.</div><div><b>20%</b>6 ou mais</div></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BEspa%C3%A7o%20W%20Barbearia%3B%3B%3B%0D%0AFN%3AEspa%C3%A7o%20W%20Barbearia%0D%0AORG%3AEspa%C3%A7o%20W%20Barbearia%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/espacow/%0D%0ANOTE%3AA%20experi%C3%AAncia%20que%20voc%C3%AA%20merece%20%C2%B7%20%40espacowbarbearia%0D%0AEND%3AVCARD" download="Espaco_W_Barbearia.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>21/12</b></div>
+<script>(function(){var fim=new Date('2026-12-21T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Espa%C3%A7o%20W%20Barbearia.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>
