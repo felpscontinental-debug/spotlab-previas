@@ -12,3 +12,8 @@
   to = "/404.html"
   status = 404
   force = true
+
+[[headers]]
+  for = "/_tmpdeploy/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "https://app.netlify.com"
