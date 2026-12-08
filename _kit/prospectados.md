@@ -7,6 +7,11 @@ Status: enviado | pedido_msg (caiu em pedidos de mensagem) | respondeu | fechou 
 2026-12-07 | @encantestetica | Encant Estética | Santo André | estética | encant | enviado
 2026-12-07 | @esteticajessicabolzanni | Estética Jéssica Bolzanni | Santo André | estética | bolzanni | enviado
 2026-12-07 | @bunnyburgerbr | Bunny Burger | Santo André | hamburgueria | bunny | enviado
+2026-12-08 | @amorabanhoetosa_ | AMORA Pet Shop | Curitiba/PR | banho e tosa | amora | enviado
+2026-12-08 | @studiolilianunhas_ | Lilian Unhas | Goiânia/GO | nail designer | lilian | enviado
+2026-12-08 | @dracamila.castro | Dra. Camila Castro | Campinas/SP | dentista | camila | enviado
+2026-12-08 | @lumeacai | Lume Açaí | Fortaleza/CE | açaí | lume | enviado
+2026-12-08 | @endi_tattoo | Endi Tattoo | Santo André/SP | estúdio de tatuagem | endi | enviado
 
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
