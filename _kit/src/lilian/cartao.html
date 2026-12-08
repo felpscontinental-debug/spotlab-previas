@@ -1,0 +1,40 @@
+<title>Lilian Unhas · Cartão virtual</title>
+<meta name="description" content="Lilian Unhas · nail designer em Goiânia. Agende pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--bg:#fbf4f1;--bl:#f3e0da;--rs:#b8606d;--wn:#7a1f2b;--gd:#b8925a;--k:#2b1d1f;--mu:#7d6a6c;--d:'Crimson Text',Georgia,serif;--s:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font:15px/1.55 var(--s);color:var(--k);background:var(--bg);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(34px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:140px;height:140px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px var(--bg),0 0 0 6px var(--gd)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:400 60px/.9 var(--d);color:var(--wn);margin-top:20px}
+h1 i{display:block;font-size:28px;color:var(--rs)}
+.sl{font:600 11px var(--s);letter-spacing:.28em;text-transform:uppercase;color:var(--gd);margin-top:12px}
+.q{font:italic 400 18px var(--d);color:var(--mu);margin-top:8px}
+.big{display:flex;align-items:center;justify-content:center;height:58px;margin-top:22px;border-radius:999px;background:var(--wn);color:#fff;font:600 13px var(--s);letter-spacing:.14em;text-transform:uppercase}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:#fff;border:1px solid var(--bl);font:600 20px var(--d);color:var(--wn)}
+.ls a span{font:400 13px var(--s);color:var(--mu)}
+h2{font:italic 400 26px var(--d);color:var(--wn);margin:26px 0 12px}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 14px 14px}
+.ad{background:#fff;border:1px solid var(--bl);border-radius:18px;padding:16px;font:600 20px var(--d)}.ad small{display:block;font:400 13px var(--s);color:var(--mu)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:16px;background:var(--bl);color:var(--wn);display:flex;align-items:center;justify-content:center;font:600 12px var(--s);letter-spacing:.08em}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--k)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--wn);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="av"><img src="../img/lilian.webp" alt="Lilian"></div>
+ <h1>Lilian<i>unhas 🦋</i></h1>
+ <p class="sl">Nail designer · Goiânia - GO</p>
+ <p class="q">Em busca de elevar a sua autoestima.</p>
+ <a class="big" href="{{WA}}" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+ <div class="ls"><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@studiolilianunhas_</span></a><a href="{{SITE}}">Site <span>técnicas e fotos</span></a></div>
+ <h2>Trabalhos</h2><div class="th"><img src="../img/natal.webp" alt=""><img src="../img/marsala.webp" alt=""><img src="../img/glitter.webp" alt=""></div>
+ <h2>Técnicas</h2><div class="ad">Molde F1 · Molde russo · Francesinha<small>nail art e acabamento impecável</small></div>
+ <div class="r2"><a href="{{VCF}}" download="Lilian_Unhas.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

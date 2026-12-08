@@ -1,0 +1,41 @@
+<title>AMORA Pet Shop · Cartão virtual</title>
+<meta name="description" content="AMORA Pet Shop · Banho & Tosa em Curitiba. Agende pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--p:#e5197f;--pl:#ffe3f0;--k:#17131a;--cr:#fff8ef;--hl:#f6dca6;--mu:#6e6170;--d:'Montserrat',system-ui,sans-serif;--i:'Lora',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--cr)}
+body{font:500 15px/1.5 var(--d);color:var(--k);background:var(--cr);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.top{height:150px;background:var(--p);border-radius:0 0 50% 50%/0 0 40px 40px}
+.c{max-width:430px;margin:-110px auto 0;padding:0 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:150px;margin:0 auto;border-radius:50%;overflow:hidden;border:6px solid #fff;box-shadow:0 14px 30px rgba(23,19,26,.18)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:900 54px/.9 var(--d);letter-spacing:-.05em;color:var(--p);margin-top:16px}
+.sl{font:800 12px var(--d);letter-spacing:.18em;text-transform:uppercase;margin-top:8px}
+.q{font:italic 500 17px var(--i);color:var(--mu);margin-top:10px}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:999px;background:var(--p);color:#fff;font:800 17px var(--d);box-shadow:0 10px 24px rgba(229,25,127,.3)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:#fff;font:800 15px var(--d);box-shadow:0 6px 18px rgba(23,19,26,.06)}
+.ls a span{font:500 13px var(--d);color:var(--mu)}
+h2{font:900 20px var(--d);margin:26px 0 12px;letter-spacing:-.02em}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px}
+.ad{background:var(--k);color:#fff;border-radius:20px;padding:16px;font:800 16px var(--d)}.ad small{display:block;font:500 13px var(--d);color:var(--hl);margin-top:2px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:16px;background:var(--pl);color:var(--p);display:flex;align-items:center;justify-content:center;font:800 13px var(--d)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--k)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--k);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<div class="top"></div>
+<main class="c">
+ <div class="av"><img src="../img/spitz.webp" alt="Spitz da Amora"></div>
+ <h1>amora</h1>
+ <p class="sl">Pet Shop · Banho & Tosa</p>
+ <p class="q">Amor, carinho e o cuidado ideal para o seu pet.</p>
+ <a class="big" href="{{WA}}" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+ <div class="ls"><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@amorabanhoetosa_</span></a><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Curitiba - PR</span></a><a href="{{SITE}}">Site <span>serviços e fotos</span></a></div>
+ <h2>Clientinhos 🤍</h2><div class="th"><img src="../img/lacinho.webp" alt=""><img src="../img/bola.webp" alt=""><img src="../img/yorkie.webp" alt=""></div>
+ <h2>Endereço</h2><div class="ad">Rua João Conceição Gumy, 10<small>Curitiba - PR · especialistas em Spitz</small></div>
+ <div class="r2"><a href="{{VCF}}" download="Amora_Pet_Shop.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e5197f">
+<title>AMORA Pet Shop · Cartão virtual</title>
+<meta name="description" content="AMORA Pet Shop · Banho & Tosa em Curitiba. Agende pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Montserrat';src:url('../f/Montserratwght.woff') format('woff');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Lora';src:url('../f/Lora-Variable.woff') format('woff');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Lora';src:url('../f/Lora-Italic-Variable.woff') format('woff');font-weight:400 700;font-style:italic;font-display:swap}
+
+:root{--p:#e5197f;--pl:#ffe3f0;--k:#17131a;--cr:#fff8ef;--hl:#f6dca6;--mu:#6e6170;--d:'Montserrat',system-ui,sans-serif;--i:'Lora',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--cr)}
+body{font:500 15px/1.5 var(--d);color:var(--k);background:var(--cr);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.top{height:150px;background:var(--p);border-radius:0 0 50% 50%/0 0 40px 40px}
+.c{max-width:430px;margin:-110px auto 0;padding:0 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:150px;margin:0 auto;border-radius:50%;overflow:hidden;border:6px solid #fff;box-shadow:0 14px 30px rgba(23,19,26,.18)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:900 54px/.9 var(--d);letter-spacing:-.05em;color:var(--p);margin-top:16px}
+.sl{font:800 12px var(--d);letter-spacing:.18em;text-transform:uppercase;margin-top:8px}
+.q{font:italic 500 17px var(--i);color:var(--mu);margin-top:10px}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:999px;background:var(--p);color:#fff;font:800 17px var(--d);box-shadow:0 10px 24px rgba(229,25,127,.3)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:#fff;font:800 15px var(--d);box-shadow:0 6px 18px rgba(23,19,26,.06)}
+.ls a span{font:500 13px var(--d);color:var(--mu)}
+h2{font:900 20px var(--d);margin:26px 0 12px;letter-spacing:-.02em}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px}
+.ad{background:var(--k);color:#fff;border-radius:20px;padding:16px;font:800 16px var(--d)}.ad small{display:block;font:500 13px var(--d);color:var(--hl);margin-top:2px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:16px;background:var(--pl);color:var(--p);display:flex;align-items:center;justify-content:center;font:800 13px var(--d)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--k)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--k);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#ff5fae}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#ff5fae}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#ff5fae;color:#17131a;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<div class="top"></div>
+<main class="c">
+ <div class="av"><img src="../img/spitz.webp" alt="Spitz da Amora"></div>
+ <h1>amora</h1>
+ <p class="sl">Pet Shop · Banho & Tosa</p>
+ <p class="q">Amor, carinho e o cuidado ideal para o seu pet.</p>
+ <a class="big" href="https://wa.me/message/TTHL5NJ7U4L7M1" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+ <div class="ls"><a href="https://www.instagram.com/amorabanhoetosa_/" target="_blank" rel="noopener">Instagram <span>@amorabanhoetosa_</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Jo%C3%A3o%20Concei%C3%A7%C3%A3o%20Gumy%2C%2010%2C%20Curitiba%20-%20PR" target="_blank" rel="noopener">Como chegar <span>Curitiba - PR</span></a><a href="../">Site <span>serviços e fotos</span></a></div>
+ <h2>Clientinhos 🤍</h2><div class="th"><img src="../img/lacinho.webp" alt=""><img src="../img/bola.webp" alt=""><img src="../img/yorkie.webp" alt=""></div>
+ <h2>Endereço</h2><div class="ad">Rua João Conceição Gumy, 10<small>Curitiba - PR · especialistas em Spitz</small></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BAMORA%20Pet%20Shop%3B%3B%3B%0D%0AFN%3AAMORA%20Pet%20Shop%0D%0AORG%3AAMORA%20Pet%20Shop%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/amora/%0D%0ANOTE%3ABanho%20%26%20Tosa%20%C2%B7%20especialistas%20em%20Spitz%20%C2%B7%20Curitiba%0D%0AEND%3AVCARD" download="Amora_Pet_Shop.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>22/12</b></div>
+<script>(function(){var fim=new Date('2026-12-22T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20AMORA%20Pet%20Shop.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

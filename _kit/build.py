@@ -39,6 +39,26 @@ CFG = {
    R=lambda u: {'PEDIR': 'https://linktr.ee/bunnyburgeer', 'IG': 'https://www.instagram.com/bunnyburgerbr/',
                 'MAPS': maps('Rua Adriático, 116, Jardim do Estádio, Santo André - SP'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Adriático, 116, Jardim do Estádio, Santo André - SP') + '&output=embed',
                 'SITE': '../', 'VCF': vcf('Bunny Burger', '', u, 'Hambúrguer raiz de verdade · Santo André')}),
+ # lote 08/12/2026
+ 'amora': dict(nome='AMORA Pet Shop', fonts=['Montserrat', 'Lora'], theme='#e5197f', accent='#ff5fae', ink='#17131a', fav=('A', '#e5197f', '#ffffff'),
+   R=lambda u: {'WA': 'https://wa.me/message/TTHL5NJ7U4L7M1', 'IG': 'https://www.instagram.com/amorabanhoetosa_/',
+                'MAPS': maps('Rua João Conceição Gumy, 10, Curitiba - PR'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua João Conceição Gumy, 10, Curitiba - PR') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('AMORA Pet Shop', '', u, 'Banho & Tosa · especialistas em Spitz · Curitiba')}),
+ 'endi': dict(nome='Endi Tattoo', fonts=['Cardo', 'Inter'], theme='#0c0d10', accent='#9cc8ee', ink='#0c0d10', fav=('E', '#0c0d10', '#9cc8ee'),
+   R=lambda u: {'WA': 'https://wa.me/5511999987867?text=' + U.quote('Olá, Endi! Vim pelo site e quero fazer um orçamento de tattoo.'), 'IG': 'https://www.instagram.com/endi_tattoo/',
+                'MAPS': maps('Av. Araucária, Parque Oratório, Santo André - SP'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Av. Araucária, Parque Oratório, Santo André - SP') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Endi Tattoo', '5511999987867', u, 'Tatuagens autorais · Santo André')}),
+ 'lilian': dict(nome='Lilian Unhas', fonts=['Crimson Text', 'Montserrat'], theme='#7a1f2b', accent='#d98e98', ink='#2b1d1f', fav=('L', '#7a1f2b', '#f3e0da'),
+   R=lambda u: {'WA': 'https://wa.me/5562994351551?text=' + U.quote('Olá, Lilian! Vim pelo site e quero agendar um horário.'), 'IG': 'https://www.instagram.com/studiolilianunhas_/',
+                'SITE': '../', 'VCF': vcf('Lilian Unhas', '5562994351551', u, 'Nail designer · Goiânia - GO')}),
+ 'camila': dict(nome='Dra. Camila Castro', fonts=['Lora', 'DM Sans'], theme='#fbf8f5', accent='#c45c86', ink='#fff', fav=('CC', '#c45c86', '#ffffff'),
+   R=lambda u: {'CT': 'https://tinyurl.com/contatodracamilacastro', 'IG': 'https://www.instagram.com/dracamila.castro/',
+                'MAPS': maps('Rua Dr. Antônio Galízia, 181, Cambuí, Campinas - SP'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Dr. Antônio Galízia, 181, Cambuí, Campinas - SP') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Dra. Camila Castro', '', u, 'Dentista · Reabilitação e Estética Dental · CRO 115348 · Campinas')}),
+ 'lume': dict(nome='Lume Açaí', fonts=['Anton', 'DM Sans'], theme='#4b1466', accent='#ffd23f', ink='#2c0a3d', fav=('L', '#4b1466', '#ffd23f'),
+   R=lambda u: {'WA': 'https://api.whatsapp.com/send?phone=5585998053790&text=' + U.quote('Olá! Vim pelo site da Lume e quero fazer um pedido.'), 'CARD': 'https://lumeacai.envoi.com.br', 'IG': 'https://www.instagram.com/lumeacai/',
+                'MAPS': maps('Av. F, 205, Conjunto Esperança, Fortaleza - CE'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Av. F, 205, Conjunto Esperança, Fortaleza - CE') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Lume Açaí', '5585998053790', u, 'O sabor que ilumina · Seg a Dom 8h às 00h · Fortaleza')}),
 }
 
 def favicon(txt, bg, fg, out):
