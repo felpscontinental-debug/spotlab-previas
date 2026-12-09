@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7a1c2b">
+<title>Pastelaria da Lu · Cartão virtual</title>
+<meta name="description" content="Pastelaria da Lu · o pastel mais crocante de Uberlândia desde 2014. Peça pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Gelasio';src:url('../f/Gelasiowght.woff') format('woff');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Gelasio';src:url('../f/Gelasio-Italicwght.woff') format('woff');font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSansopszwght.woff') format('woff');font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSans-Italicopszwght.woff') format('woff');font-weight:100 1000;font-style:italic;font-display:swap}
+
+:root{--wn:#7a1c2b;--wn2:#5a1220;--rd:#c8202f;--gd:#f2b632;--cr:#fbf3e4;--k:#2b1a14;--mu:#7a6355;--d:'Gelasio',Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--cr)}
+body{font:15px/1.5 var(--s);color:var(--k);background:var(--cr);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.top{background:var(--wn);padding:calc(28px + env(safe-area-inset-top)) 18px 70px;text-align:center;border-radius:0 0 40px 40px}
+.top .sd{font:700 11px var(--s);letter-spacing:.2em;color:var(--gd)}
+.c{max-width:430px;margin:0 auto;padding:0 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:170px;height:128px;margin:-62px auto 0;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 0 0 5px var(--gd),0 16px 36px rgba(90,18,32,.25);display:grid;place-items:center}.av img{width:92%;height:92%;object-fit:contain}
+h1{font:italic 700 40px/1 var(--d);color:var(--wn);margin-top:18px}
+.sl{color:var(--mu);margin-top:8px;font-weight:500}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:20px;border-radius:999px;background:var(--rd);color:#fff;font:700 17px var(--s);box-shadow:0 10px 24px rgba(200,32,47,.3)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:#fff;font:italic 700 18px var(--d);color:var(--wn);box-shadow:0 6px 18px rgba(122,28,43,.06)}
+.ls a span{font:500 13px var(--s);font-style:normal;color:var(--mu)}
+h2{font:italic 700 24px var(--d);color:var(--wn);margin:26px 0 12px}
+.ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ch span{background:var(--gd);color:var(--wn2);border-radius:999px;padding:7px 12px;font:700 13px var(--s)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.ad{background:#fff;border-radius:18px;padding:16px;font:700 16px var(--s)}.ad small{display:block;font:500 13px var(--s);color:var(--mu)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:16px;background:var(--wn);color:#fff;display:flex;align-items:center;justify-content:center;font:700 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--k)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--wn);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#f2b632}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#f2b632}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#f2b632;color:#5a1220;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<div class="top"><span class="sd">DESDE 2014 · UBERLÂNDIA</span></div>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Pastelaria da Lu"></div>
+ <h1>Pastelaria da Lu</h1>
+ <p class="sl">O pastel mais crocante de Uberlândia</p>
+ <a class="big" href="https://shre.ink/pastelariadalu-facaseupedido" target="_blank" rel="noopener">Fazer meu pedido</a>
+ <div class="ls"><a href="https://wa.me/5534991774490?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Pastelaria%20da%20Lu%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp <span>(34) 99177-4490</span></a><a href="https://www.instagram.com/pastelariadaluofc/" target="_blank" rel="noopener">Instagram <span>@pastelariadaluofc</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Cassiano%20Jos%C3%A9%20de%20Oliveira%2C%20413%2C%20Planalto%2C%20Uberl%C3%A2ndia%20-%20MG" target="_blank" rel="noopener">Como chegar <span>Planalto</span></a><a href="../">Site <span>cardápio e fotos</span></a></div>
+ <h2>Tem de tudo</h2><div class="ch"><span>Pastéis</span><span>Salgadinhos</span><span>Macarrão</span><span>Caldos</span><span>Porções</span><span>Batata</span></div>
+ <h2>Bateu a vontade?</h2><div class="th"><img src="../img/pastel.webp" alt=""><img src="../img/salgados.webp" alt=""><img src="../img/batata.webp" alt=""></div>
+ <h2>Endereço</h2><div class="ad">R. Cassiano José de Oliveira, 413<small>Planalto · Uberlândia - MG</small></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BPastelaria%20da%20Lu%3B%3B%3B%0D%0AFN%3APastelaria%20da%20Lu%0D%0AORG%3APastelaria%20da%20Lu%0D%0ATEL%3BTYPE%3DCELL%3A%2B5534991774490%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/dalu/%0D%0ANOTE%3ADesde%202014%20%C2%B7%20R.%20Cassiano%20Jos%C3%A9%20de%20Oliveira%2C%20413%20%C2%B7%20Planalto%2C%20Uberl%C3%A2ndia%0D%0AEND%3AVCARD" download="Pastelaria_da_Lu.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>23/12</b></div>
+<script>(function(){var fim=new Date('2026-12-23T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Pastelaria%20da%20Lu.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

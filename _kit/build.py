@@ -59,6 +59,27 @@ CFG = {
    R=lambda u: {'WA': 'https://api.whatsapp.com/send?phone=5585998053790&text=' + U.quote('Olá! Vim pelo site da Lume e quero fazer um pedido.'), 'CARD': 'https://lumeacai.envoi.com.br', 'IG': 'https://www.instagram.com/lumeacai/',
                 'MAPS': maps('Av. F, 205, Conjunto Esperança, Fortaleza - CE'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Av. F, 205, Conjunto Esperança, Fortaleza - CE') + '&output=embed',
                 'SITE': '../', 'VCF': vcf('Lume Açaí', '5585998053790', u, 'O sabor que ilumina · Seg a Dom 8h às 00h · Fortaleza')}),
+ # lote 09/12/2026
+ 'aviz': dict(nome='Auto Mecânica Aviz', fonts=['Archivo Black', 'Inter'], theme='#07090f', accent='#e3262f', ink='#ffffff', fav=('A', '#07090f', '#ffffff'),
+   R=lambda u: {'WA': 'https://wa.me/554734250571?text=' + U.quote('Olá! Vim pelo site da Aviz e quero agendar um serviço.'), 'IG': 'https://www.instagram.com/automecanicaaviz/',
+                'MAPS': 'https://www.google.com/maps/place/Auto+Mec%C3%A2nica+Aviz/@-26.2390479,-48.8355838,15z/data=!4m2!3m1!1s0x0:0xcef98ca3aa915bf1', 'REV': 'https://www.google.com/maps/place/Auto+Mec%C3%A2nica+Aviz/@-26.2390479,-48.8355838,15z/data=!4m8!3m7!1s0x94deae55ee3f1907:0xcef98ca3aa915bf1!8m2!3d-26.2390479!4d-48.8355838!9m1!1b1',
+                'EMBED': 'https://www.google.com/maps?q=-26.2390479,-48.8355838&z=16&output=embed',
+                'SITE': '../', 'VCF': vcf('Auto Mecânica Aviz', '554734250571', u, 'Veículos premium alemães · Joinville/SC')}),
+ 'bm': dict(nome='Studio BM', fonts=['Montserrat', 'DM Sans'], theme='#1a0b3d', accent='#ec3f97', ink='#ffffff', fav=('BM', '#5b25d9', '#ffffff'),
+   R=lambda u: {'WA': 'https://wa.me/message/MK3GNLXR2U7IN1', 'IG': 'https://www.instagram.com/studiobmdetreinamento/',
+                'SITE': '../', 'VCF': vcf('Studio BM', '', u, 'Treino funcional · Ipiranga, São Paulo')}),
+ 'orion': dict(nome='Orion Club Barbearia', fonts=['Cardo', 'Montserrat'], theme='#0a0a0a', accent='#c9a46a', ink='#0a0a0a', fav=('R', '#0a0a0a', '#c9a46a'),
+   R=lambda u: {'AG': 'https://cashbarber.com.br/orionclub', 'IG': 'https://www.instagram.com/orionclub.barbearia/',
+                'MAPS': maps('Rua Antônio Curado, 597, Engenho do Meio, Recife - PE, 50730-180'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Antônio Curado, 597, Engenho do Meio, Recife - PE') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Orion Club Barbearia', '', u, 'Seg a sáb 8h às 19h · R. Antônio Curado, 597 · Engenho do Meio, Recife')}),
+ 'dalu': dict(nome='Pastelaria da Lu', fonts=['Gelasio', 'DM Sans'], theme='#7a1c2b', accent='#f2b632', ink='#5a1220', fav=('L', '#7a1c2b', '#f2b632'),
+   R=lambda u: {'PEDIR': 'https://shre.ink/pastelariadalu-facaseupedido', 'WA': 'https://wa.me/5534991774490?text=' + U.quote('Olá! Vim pelo site da Pastelaria da Lu e quero fazer um pedido.'),
+                'WAF': 'https://wa.me/5534991774490?text=' + U.quote('Olá! Quero encomendar salgadinhos para uma festa.'), 'IG': 'https://www.instagram.com/pastelariadaluofc/',
+                'MAPS': maps('Rua Cassiano José de Oliveira, 413, Planalto, Uberlândia - MG'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Cassiano José de Oliveira, 413, Planalto, Uberlândia - MG') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Pastelaria da Lu', '5534991774490', u, 'Desde 2014 · R. Cassiano José de Oliveira, 413 · Planalto, Uberlândia')}),
+ 'tamile': dict(nome='Tamile Barbosa Estética', fonts=['Crimson Text', 'Inter'], theme='#3f1d3d', accent='#e2c99c', ink='#3f1d3d', fav=('TB', '#3f1d3d', '#e2c99c'),
+   R=lambda u: {'WA': 'https://wa.me/message/NTUPWA72O6RMG1', 'IG': 'https://www.instagram.com/tamilebarbosaestetica/',
+                'SITE': '../', 'VCF': vcf('Tamile Barbosa Estética', '', u, 'Estética corporal e facial · Salvador - BA')}),
 }
 
 def favicon(txt, bg, fg, out):

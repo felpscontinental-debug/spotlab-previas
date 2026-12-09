@@ -1,0 +1,40 @@
+<title>Studio BM · Cartão virtual</title>
+<meta name="description" content="Studio BM · treino funcional no Ipiranga (SP). Agende sua aula experimental pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--pu:#5b25d9;--dk:#1a0b3d;--pk:#ec3f97;--lv:#f4f0ff;--lv2:#e8e0ff;--mu:#6a6280;--d:'Montserrat',system-ui,sans-serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--lv)}
+body{font:15px/1.5 var(--s);color:var(--dk);background:linear-gradient(180deg,var(--dk) 0,var(--dk) 110px,var(--lv) 110px);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(34px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:150px;margin:0 auto;border-radius:50%;overflow:hidden;background:var(--pu);box-shadow:0 0 0 6px var(--lv),0 18px 40px rgba(91,37,217,.4)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:800 38px/1 var(--d);letter-spacing:-.03em;margin-top:18px}h1 span{color:var(--pu)}
+.sl{color:var(--mu);margin-top:8px;font-weight:500}
+.tg{display:inline-block;margin-top:12px;background:var(--lv2);color:var(--pu);border-radius:999px;padding:8px 14px;font:700 12px var(--d)}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:999px;background:var(--pk);color:#fff;font:700 16px var(--d);box-shadow:0 12px 30px rgba(236,63,151,.35)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:#fff;font:700 15px var(--d);box-shadow:0 6px 18px rgba(26,11,61,.05)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+h2{font:800 20px var(--d);letter-spacing:-.02em;margin:26px 0 12px}
+.ck{display:grid;gap:8px;text-align:left}.ck div{background:#fff;border-radius:16px;padding:12px 16px;font-weight:600}.ck div:before{content:"💜 "}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}.r2 a,.r2 button{height:50px;border-radius:16px;background:var(--pu);color:#fff;display:flex;align-items:center;justify-content:center;font:700 13px var(--d)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--dk)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--dk);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Studio BM"></div>
+ <h1>Studio <span>BM</span></h1>
+ <p class="sl">Treino funcional · Ipiranga, São Paulo</p>
+ <span class="tg">Turmas reduzidas · acompanhamento próximo</span>
+ <a class="big" href="{{WA}}" target="_blank" rel="noopener">Agendar aula experimental</a>
+ <div class="ls"><a href="{{WA}}" target="_blank" rel="noopener">WhatsApp <span>fale com a gente</span></a><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@studiobmdetreinamento</span></a><a href="{{SITE}}">Site <span>conheça o studio</span></a></div>
+ <h2>Por que treinar aqui</h2>
+ <div class="ck"><div>Treinos adaptados e seguros</div><div>Professores que acompanham sua evolução</div><div>Ambiente acolhedor, no seu ritmo</div></div>
+ <h2>Nosso dia a dia</h2><div class="th"><img src="../img/dupla.webp" alt=""><img src="../img/rosa.webp" alt=""><img src="../img/medalhas.webp" alt=""></div>
+ <div class="r2"><a href="{{VCF}}" download="Studio_BM.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

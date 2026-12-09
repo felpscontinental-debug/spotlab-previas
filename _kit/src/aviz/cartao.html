@@ -1,0 +1,41 @@
+<title>Auto Mecânica Aviz · Cartão virtual</title>
+<meta name="description" content="Auto Mecânica Aviz · veículos premium alemães em Joinville/SC. Agende pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--bk:#07090f;--bk2:#111829;--bl:#1d3f9a;--bl2:#2e5bd8;--rd:#e3262f;--mu:#9aa6c2;--d:'Archivo Black',Impact,sans-serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--bk)}
+body{font:15px/1.5 var(--s);color:#fff;background:radial-gradient(90% 45% at 50% 0%,#16285c,transparent 70%),var(--bk);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(30px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.cv{position:relative;border-radius:24px;overflow:hidden;height:190px}.cv img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}.cv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,var(--bk))}
+.av{position:relative;z-index:2;width:116px;height:116px;margin:-64px auto 0;border-radius:24px;overflow:hidden;background:#000;box-shadow:0 0 0 4px var(--rd)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:400 56px/.9 var(--d);margin-top:18px;letter-spacing:-.01em}
+.sl{font:600 12px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--mu);margin-top:10px}
+.fl{display:flex;height:5px;width:54px;margin:14px auto 0}.fl i{flex:1}.fl i:nth-child(1){background:#222}.fl i:nth-child(2){background:#dd0000}.fl i:nth-child(3){background:#ffce00}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:14px;background:var(--rd);color:#fff;font:700 17px var(--s)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 18px;border-radius:14px;background:var(--bk2);border:1px solid #1d2742;font:400 16px var(--d);text-transform:uppercase}
+.ls a span{font:500 13px var(--s);text-transform:none;color:var(--mu)}
+h2{font:400 20px var(--d);text-transform:uppercase;margin:26px 0 12px}
+.br{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.br span{font:700 12px var(--s);text-transform:uppercase;letter-spacing:.06em;padding:8px 11px;border-radius:8px;background:#fff;color:var(--bk)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}.r2 a,.r2 button{height:50px;border-radius:14px;background:var(--bl);display:flex;align-items:center;justify-content:center;font:700 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:#fff;color:var(--bk);padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="cv"><img src="../img/elevador.webp" alt=""></div>
+ <div class="av"><img src="../img/logo.webp" alt="Auto Mecânica Aviz"></div>
+ <h1>AVIZ</h1>
+ <p class="sl">Auto Mecânica · Joinville/SC</p>
+ <div class="fl"><i></i><i></i><i></i></div>
+ <a class="big" href="{{WA}}" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+ <div class="ls"><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@automecanicaaviz</span></a><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Joinville/SC</span></a><a href="{{REV}}" target="_blank" rel="noopener">Avaliações <span>Google</span></a><a href="{{SITE}}">Site <span>tudo da Aviz</span></a></div>
+ <h2>Referência em alemães</h2><div class="br"><span>Audi</span><span>BMW</span><span>Mercedes</span><span>Porsche</span><span>VW</span></div>
+ <h2>Manutenção · Diagnóstico · Performance</h2><div class="th"><img src="../img/audi.webp" alt=""><img src="../img/macan.webp" alt=""><img src="../img/fachada.webp" alt=""></div>
+ <div class="r2"><a href="{{VCF}}" download="Auto_Mecanica_Aviz.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
