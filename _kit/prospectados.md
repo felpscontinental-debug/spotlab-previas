@@ -12,6 +12,11 @@ Status: enviado | pedido_msg (caiu em pedidos de mensagem) | respondeu | fechou 
 2026-12-08 | @dracamila.castro | Dra. Camila Castro | Campinas/SP | dentista | camila | enviado
 2026-12-08 | @lumeacai | Lume Açaí | Fortaleza/CE | açaí | lume | enviado
 2026-12-08 | @endi_tattoo | Endi Tattoo | Santo André/SP | estúdio de tatuagem | endi | enviado
+2026-12-09 | @automecanicaaviz | Auto Mecânica Aviz | Joinville/SC | oficina mecânica | aviz | enviado
+2026-12-09 | @studiobmdetreinamento | Studio BM | São Paulo/SP (Ipiranga) | estúdio de treino | bm | enviado
+2026-12-09 | @orionclub.barbearia | Orion Club Barbearia | Recife/PE | barbearia | orion | enviado
+2026-12-09 | @pastelariadaluofc | Pastelaria da Lu | Uberlândia/MG | lanchonete/pastelaria | dalu | enviado
+2026-12-09 | @tamilebarbosaestetica | Tamile Barbosa Estética | Salvador/BA | estética | tamile | enviado
 
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
