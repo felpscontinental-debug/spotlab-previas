@@ -80,6 +80,27 @@ CFG = {
  'tamile': dict(nome='Tamile Barbosa Estética', fonts=['Crimson Text', 'Inter'], theme='#3f1d3d', accent='#e2c99c', ink='#3f1d3d', fav=('TB', '#3f1d3d', '#e2c99c'),
    R=lambda u: {'WA': 'https://wa.me/message/NTUPWA72O6RMG1', 'IG': 'https://www.instagram.com/tamilebarbosaestetica/',
                 'SITE': '../', 'VCF': vcf('Tamile Barbosa Estética', '', u, 'Estética corporal e facial · Salvador - BA')}),
+ # lote 10/12/2026
+ 'pettosa': dict(nome='Pet Tosa Mauá', fonts=['Lora', 'Montserrat'], theme='#d8a9c8', accent='#d8a9c8', ink='#1d1720', fav=('P', '#d8a9c8', '#1d1720'),
+   R=lambda u: {'WA': 'https://wa.me/message/PKGN3Z4TXHZKB1', 'IG': 'https://www.instagram.com/pet_tosa_maua/',
+                'MAPS': maps('Rua Luiz Benedetti, 182, Mauá - SP'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Luiz Benedetti, 182, Mauá - SP') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Pet Tosa Mauá', '5511956281058', u, 'Banho e tosa · ter a sáb 9h às 17h · R. Luiz Benedetti, 182 · Mauá')}),
+ 'premium': dict(nome='Burger Premium', fonts=['Anton', 'Inter'], theme='#0e1830', accent='#e0ab45', ink='#0e1830', fav=('B', '#0e1830', '#e0ab45'),
+   R=lambda u: {'PEDIR': 'https://pedido.anota.ai/loja/burger-premium-1?f=msa', 'WA': 'https://wa.me/5531999259112?text=' + U.quote('Olá! Vim pelo site da Burger Premium e quero fazer um pedido.'),
+                'IG': 'https://www.instagram.com/premiumburger_bh/',
+                'MAPS': maps('Rua Piuma, 405, Coqueiros, Belo Horizonte - MG, 30881-350'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Piuma, 405, Coqueiros, Belo Horizonte - MG') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Burger Premium', '5531999259112', u, 'Ter a dom 18h às 23h30 · R. Piuma, 405 · Coqueiros, BH')}),
+ 'duda': dict(nome='Duda Art Nails', fonts=['Gelasio', 'Inter'], theme='#f7efe9', accent='#d9a1a0', ink='#2a1c1c', fav=('D', '#7d1d2c', '#f7efe9'),
+   R=lambda u: {'DM': 'https://ig.me/m/duda.artnails', 'IG': 'https://www.instagram.com/duda.artnails/',
+                'MAPS': maps('CM Cabeleireiros, Rua Coronel Pedro Demoro, 1651, Estreito, Florianópolis - SC'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Coronel Pedro Demoro, 1651, Estreito, Florianópolis - SC') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Duda Art Nails', '', u, 'Nail designer · CM Cabeleireiros · Balneário do Estreito, Florianópolis')}),
+ 'agnes': dict(nome='Agnes Tattoo', fonts=['Bitter', 'DM Sans'], theme='#0d0c10', accent='#b49af0', ink='#0d0c10', fav=('A', '#0d0c10', '#b49af0'),
+   R=lambda u: {'WA': 'https://wa.me/5551984178287?text=' + U.quote('Olá, Agnes! Vim pelo site e quero fazer um orçamento de tattoo.'), 'IG': 'https://www.instagram.com/agneststattoo/',
+                'SITE': '../', 'VCF': vcf('Agnes Tattoo', '5551984178287', u, 'Tatuadora · Centro de Porto Alegre')}),
+ 'alessandra': dict(nome='Dra. Alessandra Alves', fonts=['Crimson Text', 'Montserrat'], theme='#141313', accent='#b89b72', ink='#141313', fav=('AA', '#141313', '#b89b72'),
+   R=lambda u: {'WA': 'https://wa.me/5516997631150?text=' + U.quote('Olá, Dra. Alessandra! Vim pelo site e gostaria de agendar uma consulta.'), 'MENT': 'https://wa.me/message/RUPE36THV3K5C1',
+                'IG': 'https://www.instagram.com/dra.alessandralves/',
+                'SITE': '../', 'VCF': vcf('Dra. Alessandra Alves', '5516997631150', u, 'Cirurgiã-dentista · CROSP 159593 · Ribeirão Preto')}),
 }
 
 def favicon(txt, bg, fg, out):

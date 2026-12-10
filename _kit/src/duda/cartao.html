@@ -1,0 +1,41 @@
+<title>Duda Art Nails · Cartão virtual</title>
+<meta name="description" content="Duda · nail designer no Balneário do Estreito, Florianópolis. Especialista em alongamentos. Agende pelo direct.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--bg:#f7efe9;--bg2:#efe0d6;--wn:#7d1d2c;--rs:#d9a1a0;--k:#2a1c1c;--mu:#7b6460;--d:'Gelasio',Georgia,serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font:15px/1.5 var(--s);color:var(--k);background:var(--bg);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(30px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:190px;margin:0 auto;border-radius:100px 100px 22px 22px;overflow:hidden;box-shadow:0 18px 40px rgba(92,18,32,.2)}.av img{width:100%;height:100%;object-fit:cover}
+.tg{display:block;margin-top:20px;font:600 11px var(--s);letter-spacing:.24em;color:var(--wn)}
+h1{font:400 42px/1 var(--d);margin-top:8px;letter-spacing:-.02em}h1 i{color:var(--wn)}
+.sl{color:var(--mu);margin-top:8px;font-style:italic;font-family:var(--d);font-size:17px}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:20px;border-radius:999px;background:var(--wn);color:#fff;font:600 16px var(--s);box-shadow:0 12px 26px rgba(125,29,44,.25)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:#fff;font:400 19px var(--d)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+h2{font:400 24px var(--d);margin:26px 0 12px}
+.ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ch span{border:1px solid var(--wn);color:var(--wn);border-radius:999px;padding:6px 12px;font:500 13px var(--s)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.ad{background:var(--bg2);border-radius:18px;padding:16px;font:600 16px var(--s)}.ad small{display:block;font:400 13px var(--s);color:var(--mu)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:16px;background:var(--k);color:#fff;display:flex;align-items:center;justify-content:center;font:600 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--k)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--wn);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="av"><img src="../img/duda.webp" alt="Duda, nail designer"></div>
+ <span class="tg">NAIL DESIGNER · FLORIPA</span>
+ <h1>Duda <i>Art Nails</i></h1>
+ <p class="sl">Feito com calma. Entregue com excelência.</p>
+ <a class="big" href="{{DM}}" target="_blank" rel="noopener">Agendar pelo direct</a>
+ <div class="ls"><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@duda.artnails</span></a><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Estreito</span></a><a href="{{SITE}}">Site <span>serviços e trabalhos</span></a></div>
+ <h2>Serviços</h2><div class="ch"><span>Alongamento</span><span>Molde F1</span><span>Soft gel</span><span>Banho de gel</span><span>Esmaltação em gel</span><span>Nail art</span></div>
+ <h2>Trabalhos</h2><div class="th"><img src="../img/bordo.webp" alt=""><img src="../img/azul.webp" alt=""><img src="../img/caramelo.webp" alt=""></div>
+ <h2>Onde estou</h2><div class="ad">CM Cabeleireiros<small>R. Cel. Pedro Demoro, 1651 · Loja 2 · Balneário do Estreito, Florianópolis</small></div>
+ <div class="r2"><a href="{{VCF}}" download="Duda_Art_Nails.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
