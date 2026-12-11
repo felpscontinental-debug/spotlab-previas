@@ -1,0 +1,39 @@
+<title>Barbearia Belfort · Cartão virtual</title>
+<meta name="description" content="Barbearia Belfort · beleza unissex no Sumaúma Park Shopping, Manaus. Agende seu horário.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--k:#0d0b08;--k2:#17130d;--g:#d6aa45;--g2:#f0d58f;--cr:#f6f0e4;--mu:#b8ab92;--d:'Gelasio',Georgia,serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--k)}
+body{font:15px/1.5 var(--s);color:var(--cr);background:radial-gradient(90% 40% at 50% 0%,rgba(214,170,69,.18),transparent 70%),var(--k);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(34px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:130px;margin:0 auto;border-radius:24px;overflow:hidden;border:1px solid rgba(214,170,69,.5)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:500 34px/1.05 var(--d);margin-top:18px;letter-spacing:.04em}
+.sl{color:var(--g);margin-top:8px;font:600 11px var(--s);letter-spacing:.28em}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:999px;background:linear-gradient(135deg,var(--g2),var(--g));color:var(--k);font:700 16px var(--s);box-shadow:0 12px 30px rgba(214,170,69,.25)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:var(--k2);border:1px solid rgba(214,170,69,.18);font:500 17px var(--d)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+h2{font:500 22px var(--d);margin:26px 0 12px;color:var(--g2)}
+.ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ch span{border:1px solid rgba(214,170,69,.35);border-radius:999px;padding:7px 12px;font:500 13px var(--s)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.ad{background:var(--k2);border:1px solid rgba(214,170,69,.18);border-radius:18px;padding:14px 16px;font:600 15px var(--s);display:flex;justify-content:space-between;gap:10px}.ad b{color:var(--g2);font-variant-numeric:tabular-nums}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:16px;border:1px solid rgba(214,170,69,.45);color:var(--g2);display:flex;align-items:center;justify-content:center;font:600 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--cr)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--g);color:var(--k);padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Barbearia Belfort"></div>
+ <h1>Barbearia Belfort</h1>
+ <p class="sl">BELEZA UNISSEX · MANAUS</p>
+ <a class="big" href="{{AG}}" target="_blank" rel="noopener">Agendar meu horário</a>
+ <div class="ls"><a href="{{WA}}" target="_blank" rel="noopener">WhatsApp <span>(92) 99120-4747</span></a><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@barbeariabelfort</span></a><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Sumaúma Park</span></a><a href="{{SITE}}">Site <span>serviços e fotos</span></a></div>
+ <h2>Serviços</h2><div class="ch"><span>Corte</span><span>Barba</span><span>Platinado</span><span>Sobrancelha</span><span>Manicure</span><span>Podologia</span><span>Escova</span><span>Coloração</span><span>Maquiagem</span><span>Depilação</span><span>Estética</span></div>
+ <h2>Por dentro</h2><div class="th"><img src="../img/fachada.webp" alt=""><img src="../img/barba.webp" alt=""><img src="../img/painel.webp" alt=""></div>
+ <h2>Horário</h2><div class="ad">Segunda a sábado <b>9h às 22h</b></div><div class="ad" style="margin-top:8px">Domingo <b>11h às 21h</b></div><div class="ad" style="margin-top:8px;display:block;text-align:center">Sumaúma Park Shopping · piso térreo</div>
+ <div class="r2"><a href="{{VCF}}" download="Barbearia_Belfort.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

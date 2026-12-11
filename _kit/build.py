@@ -101,6 +101,12 @@ CFG = {
    R=lambda u: {'WA': 'https://wa.me/5516997631150?text=' + U.quote('Olá, Dra. Alessandra! Vim pelo site e gostaria de agendar uma consulta.'), 'MENT': 'https://wa.me/message/RUPE36THV3K5C1',
                 'IG': 'https://www.instagram.com/dra.alessandralves/',
                 'SITE': '../', 'VCF': vcf('Dra. Alessandra Alves', '5516997631150', u, 'Cirurgiã-dentista · CROSP 159593 · Ribeirão Preto')}),
+ # lote 11/12/2026
+ 'belfort': dict(nome='Barbearia Belfort', fonts=['Gelasio', 'Inter'], theme='#0d0b08', accent='#d6aa45', ink='#0d0b08', fav=('B', '#0d0b08', '#d6aa45'),
+   R=lambda u: {'AG': 'https://linktr.ee/barbeariabelfort', 'WA': 'https://wa.me/5592991204747?text=' + U.quote('Olá! Vim pelo site da Belfort e quero agendar um horário.'),
+                'IG': 'https://www.instagram.com/barbeariabelfort/',
+                'MAPS': maps('Barbearia Belfort, Sumaúma Park Shopping, Manaus - AM'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Sumaúma Park Shopping, Manaus - AM') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Barbearia Belfort', '5592991204747', u, 'Beleza unissex · Seg a sáb 9h às 22h, dom 11h às 21h · Sumaúma Park Shopping, Manaus')}),
 }
 
 def favicon(txt, bg, fg, out):
