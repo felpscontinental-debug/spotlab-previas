@@ -1,0 +1,39 @@
+<title>Fênix Serviços Automotivos · Cartão virtual</title>
+<meta name="description" content="Fênix Serviços Automotivos · oficina mecânica na Marambaia, Belém/PA. Peça seu orçamento.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--k:#09090b;--k2:#131316;--k3:#1d1d22;--r:#e3241b;--r2:#ff5a2b;--wh:#f6f6f7;--mu:#a3a3ad;--d:'Anton',Impact,sans-serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--k)}
+body{font:15px/1.5 var(--s);color:var(--wh);background:radial-gradient(90% 40% at 50% 0%,rgba(227,36,27,.28),transparent 70%),var(--k);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(34px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:150px;margin:0 auto;border-radius:28px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(227,36,27,.6),0 18px 40px rgba(227,36,27,.25)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:400 38px/1 var(--d);margin-top:18px;text-transform:uppercase;letter-spacing:.03em}
+.sl{color:var(--r2);margin-top:8px;font:700 11px var(--s);letter-spacing:.22em}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:14px;background:linear-gradient(135deg,var(--r2),var(--r));color:#fff;font:700 16px var(--s);box-shadow:0 12px 30px rgba(227,36,27,.35)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 18px;border-radius:14px;background:var(--k2);border:1px solid var(--k3);font:600 16px var(--s)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+h2{font:400 22px var(--d);margin:26px 0 12px;text-transform:uppercase;letter-spacing:.04em}
+.ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ch span{border:1px solid rgba(227,36,27,.45);border-radius:8px;padding:8px 12px;font:600 13px var(--s)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.ad{background:var(--k2);border:1px solid var(--k3);border-left:4px solid var(--r);border-radius:14px;padding:14px 16px;font:600 15px var(--s)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:12px;border:1.5px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font:600 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--wh)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--r);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Fênix Serviços Automotivos"></div>
+ <h1>Fênix</h1>
+ <p class="sl">SERVIÇOS AUTOMOTIVOS · BELÉM/PA</p>
+ <a class="big" href="{{WA}}" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+ <div class="ls"><a href="tel:+5591981230173">Ligar <span>(91) 98123-0173</span></a><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@fenixservicosauto</span></a><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Passagem São Jorge, 143</span></a><a href="{{SITE}}">Site <span>serviços e fotos</span></a></div>
+ <h2>Serviços</h2><div class="ch"><span>Alinhamento</span><span>Balanceamento</span><span>Troca de óleo e filtro</span><span>Mecânica em geral</span><span>Pintura</span><span>Funilaria</span><span>Guincho</span></div>
+ <h2>A oficina</h2><div class="th"><img src="../img/fachada.webp" alt=""><img src="../img/pintura.webp" alt=""><img src="../img/balcao.webp" alt=""></div>
+ <h2>Endereço</h2><div class="ad">Passagem São Jorge, 143 · Marambaia, Belém/PA · desde 2019</div>
+ <div class="r2"><a href="{{VCF}}" download="Fenix_Servicos_Automotivos.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

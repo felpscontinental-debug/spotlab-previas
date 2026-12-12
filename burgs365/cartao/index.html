@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0b09">
+<title>365Burgs · Cartão virtual</title>
+<meta name="description" content="365Burgs · hamburgueria artesanal na Zona Norte de Natal. Ter a dom, 17h30 às 23h30. Peça já.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../f/ArchivoBlack-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSansopszwght.woff') format('woff');font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSans-Italicopszwght.woff') format('woff');font-weight:100 1000;font-style:italic;font-display:swap}
+
+:root{--k:#0c0b09;--k2:#16140f;--y:#f7c331;--o:#ea5a24;--cr:#fff8e8;--mu:#bfb39a;--d:'Archivo Black',Impact,sans-serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--k)}
+body{font:15px/1.5 var(--s);color:var(--cr);background:radial-gradient(90% 40% at 50% 0%,rgba(234,90,36,.3),transparent 70%),var(--k);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(34px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:136px;height:136px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px var(--y),0 14px 40px rgba(247,195,49,.25)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:400 36px/1 var(--d);margin-top:18px;text-transform:uppercase}
+.sl{color:var(--y);margin-top:8px;font:700 11px var(--s);letter-spacing:.24em}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:16px;background:var(--y);color:var(--k);font:800 16px var(--s);text-transform:uppercase;letter-spacing:.04em;box-shadow:0 6px 0 #b98a10}
+.ls{display:grid;gap:10px;margin-top:16px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 18px;border-radius:16px;background:var(--k2);border:1px solid rgba(247,195,49,.18);font:700 16px var(--s)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+h2{font:400 20px var(--d);margin:26px 0 12px;color:var(--y);text-transform:uppercase}
+.ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ch span{background:var(--k2);border-radius:10px;padding:8px 12px;font:600 13px var(--s)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.ad{background:var(--k2);border:1px solid rgba(247,195,49,.18);border-radius:16px;padding:14px 16px;font:600 15px var(--s);display:flex;justify-content:space-between;gap:10px}.ad b{color:var(--y);font-variant-numeric:tabular-nums}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:14px;border:2px solid rgba(247,195,49,.5);color:var(--y);display:flex;align-items:center;justify-content:center;font:700 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--cr)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--y);color:var(--k);padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#f7c331}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#f7c331}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#f7c331;color:#0c0b09;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="365Burgs"></div>
+ <h1>365Burgs</h1>
+ <p class="sl">HAMBURGUERIA · ZONA NORTE DE NATAL</p>
+ <a class="big" href="https://app.cardapioweb.com/365burgs" target="_blank" rel="noopener">Ver cardápio e pedir</a>
+ <div class="ls"><a href="https://wa.me/5584921831011?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20365Burgs%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp <span>(84) 92183-1011</span></a><a href="https://www.instagram.com/365burgs/" target="_blank" rel="noopener">Instagram <span>@365burgs</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Hor%C3%A1cio%20Rosa%2C%20246A%2C%20Nossa%20Senhora%20da%20Apresenta%C3%A7%C3%A3o%2C%20Natal%20-%20RN%2C%2059114-080" target="_blank" rel="noopener">Como chegar <span>R. Horácio Rosa, 246A</span></a><a href="../">Site <span>cardápio e fotos</span></a></div>
+ <h2>No cardápio</h2><div class="ch"><span>🍔 Burgers</span><span>🌭 Hot dogs</span><span>🥟 Pastéis</span><span>🍧 Açaí</span><span>🍟 Combos</span></div>
+ <h2>Direto da chapa</h2><div class="th"><img src="../img/monstro.webp" alt=""><img src="../img/bacon.webp" alt=""><img src="../img/salao.webp" alt=""></div>
+ <h2>Horário</h2><div class="ad">Terça a domingo <b>17h30 às 23h30</b></div><div class="ad" style="margin-top:8px;display:block;text-align:center">Salão e delivery · Nossa Sra. da Apresentação, Natal/RN</div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3B365Burgs%3B%3B%3B%0D%0AFN%3A365Burgs%0D%0AORG%3A365Burgs%0D%0ATEL%3BTYPE%3DCELL%3A%2B5584921831011%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/burgs365/%0D%0ANOTE%3AHamburgueria%20%C2%B7%20Ter%20a%20dom%2017h30%20%C3%A0s%2023h30%20%C2%B7%20R.%20Hor%C3%A1cio%20Rosa%2C%20246A%20%C2%B7%20Zona%20Norte%20de%20Natal%0D%0AEND%3AVCARD" download="365Burgs.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>26/12</b></div>
+<script>(function(){var fim=new Date('2026-12-26T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20365Burgs.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

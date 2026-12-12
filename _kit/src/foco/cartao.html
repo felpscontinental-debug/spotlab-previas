@@ -1,0 +1,39 @@
+<title>Foco Studio de Pilates · Cartão virtual</title>
+<meta name="description" content="Foco Studio de Pilates &amp; Fisioterapia · Vila Pires, Santo André. Agende sua aula.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--t:#5aaeb0;--t2:#3d8f92;--t3:#e5f3f2;--bg:#f7f5f1;--ink:#1f2b2c;--mu:#62706f;--wh:#fff;--d:'Lora',Georgia,serif;--s:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font:15px/1.5 var(--s);color:var(--ink);background:linear-gradient(180deg,var(--t3),var(--bg) 340px);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(34px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:140px;height:140px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--wh),0 16px 40px rgba(61,143,146,.3)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:500 32px/1.1 var(--d);margin-top:20px}
+.sl{color:var(--t2);margin-top:8px;font:600 11px var(--s);letter-spacing:.22em}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:999px;background:var(--t2);color:#fff;font:600 16px var(--s);box-shadow:0 12px 28px rgba(61,143,146,.3)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:18px;background:var(--wh);box-shadow:0 6px 18px rgba(31,43,44,.06);font:500 17px var(--d)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+h2{font:500 22px var(--d);margin:26px 0 12px;color:var(--t2)}
+.ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ch span{background:var(--wh);border:1px solid var(--t3);border-radius:999px;padding:7px 12px;font:500 13px var(--s)}
+.th{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.th img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.ad{background:var(--wh);border-radius:18px;padding:14px 16px;font:500 15px var(--s);box-shadow:0 6px 18px rgba(31,43,44,.06)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:16px;border:1.5px solid var(--t2);color:var(--t2);display:flex;align-items:center;justify-content:center;font:600 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--t2);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Foco Studio de Pilates e Fisioterapia"></div>
+ <h1>Foco Pilates</h1>
+ <p class="sl">PILATES &amp; FISIOTERAPIA · SANTO ANDRÉ</p>
+ <a class="big" href="{{WA}}" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+ <div class="ls"><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@focostudiopilates</span></a><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Vila Pires</span></a><a href="{{SITE}}">Site <span>método e studio</span></a></div>
+ <h2>Para quem</h2><div class="ch"><span>Pilates</span><span>Fisioterapia</span><span>Gestantes</span><span>Melhor idade</span><span>Alívio de dores</span><span>Qualidade de vida</span></div>
+ <h2>O studio</h2><div class="th"><img src="../img/studio.webp" alt=""><img src="../img/equipe.webp" alt=""><img src="../img/reformer.webp" alt=""></div>
+ <h2>Endereço</h2><div class="ad">Rua Vinte e Um de Abril, 59 · Vila Pires, Santo André</div>
+ <div class="r2"><a href="{{VCF}}" download="Foco_Studio_Pilates.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

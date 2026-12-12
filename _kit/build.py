@@ -107,6 +107,23 @@ CFG = {
                 'IG': 'https://www.instagram.com/barbeariabelfort/',
                 'MAPS': maps('Barbearia Belfort, Sumaúma Park Shopping, Manaus - AM'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Sumaúma Park Shopping, Manaus - AM') + '&output=embed',
                 'SITE': '../', 'VCF': vcf('Barbearia Belfort', '5592991204747', u, 'Beleza unissex · Seg a sáb 9h às 22h, dom 11h às 21h · Sumaúma Park Shopping, Manaus')}),
+ # lote 12/12/2026
+ 'burgs365': dict(nome='365Burgs', fonts=['Archivo Black', 'DM Sans'], theme='#0c0b09', accent='#f7c331', ink='#0c0b09', fav=('365', '#0c0b09', '#f7c331'),
+   R=lambda u: {'PEDIR': 'https://app.cardapioweb.com/365burgs', 'WA': 'https://wa.me/5584921831011?text=' + U.quote('Olá! Vim pelo site da 365Burgs e quero fazer um pedido.'),
+                'IG': 'https://www.instagram.com/365burgs/',
+                'MAPS': maps('Rua Horácio Rosa, 246A, Nossa Senhora da Apresentação, Natal - RN, 59114-080'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Horácio Rosa, 246A, Nossa Senhora da Apresentação, Natal - RN') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('365Burgs', '5584921831011', u, 'Hamburgueria · Ter a dom 17h30 às 23h30 · R. Horácio Rosa, 246A · Zona Norte de Natal')}),
+ 'fenix': dict(nome='Fênix Serviços Automotivos', fonts=['Anton', 'Inter'], theme='#09090b', accent='#e3241b', ink='#ffffff', fav=('F', '#09090b', '#e3241b'),
+   R=lambda u: {'WA': 'https://wa.me/message/JMQ2AVVHLBURN1', 'IG': 'https://www.instagram.com/fenixservicosauto/',
+                'MAPS': maps('Passagem São Jorge, 143, Marambaia, Belém - PA'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Passagem São Jorge, 143, Marambaia, Belém - PA') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Fênix Serviços Automotivos', '5591981230173', u, 'Oficina mecânica desde 2019 · Passagem São Jorge, 143 · Marambaia, Belém/PA')}),
+ 'foco': dict(nome='Foco Studio de Pilates', fonts=['Lora', 'Montserrat'], theme='#f7f5f1', accent='#5aaeb0', ink='#ffffff', fav=('F', '#3d8f92', '#ffffff'),
+   R=lambda u: {'WA': 'https://wa.me/5511996652083?text=' + U.quote('Olá! Vim pelo site da Foco e gostaria de agendar uma aula.'), 'IG': 'https://www.instagram.com/focostudiopilates/',
+                'MAPS': maps('Rua Vinte e Um de Abril, 59, Vila Pires, Santo André - SP'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Vinte e Um de Abril, 59, Vila Pires, Santo André - SP') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Foco Studio de Pilates', '5511996652083', u, 'Pilates e Fisioterapia · R. Vinte e Um de Abril, 59 · Vila Pires, Santo André')}),
+ 'thammy': dict(nome='Thammy Seoane Nails', fonts=['Gelasio', 'DM Sans'], theme='#f5efea', accent='#d9b3a0', ink='#2a201c', fav=('T', '#6b1f34', '#f5efea'),
+   R=lambda u: {'WA': 'https://wa.me/5567984232442?text=' + U.quote('Olá, Thammy! Vim pelo site e quero agendar um horário.'), 'IG': 'https://www.instagram.com/thammyseoanenails/',
+                'SITE': '../', 'VCF': vcf('Thammy Seoane Nails', '5567984232442', u, 'Nail designer · acrílico e soft gel · Campo Grande - MS')}),
 }
 
 def favicon(txt, bg, fg, out):
