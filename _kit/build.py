@@ -124,6 +124,9 @@ CFG = {
  'thammy': dict(nome='Thammy Seoane Nails', fonts=['Gelasio', 'DM Sans'], theme='#f5efea', accent='#d9b3a0', ink='#2a201c', fav=('T', '#6b1f34', '#f5efea'),
    R=lambda u: {'WA': 'https://wa.me/5567984232442?text=' + U.quote('Olá, Thammy! Vim pelo site e quero agendar um horário.'), 'IG': 'https://www.instagram.com/thammyseoanenails/',
                 'SITE': '../', 'VCF': vcf('Thammy Seoane Nails', '5567984232442', u, 'Nail designer · acrílico e soft gel · Campo Grande - MS')}),
+ 'gaabi': dict(nome='Gaabi Tattoo', fonts=['Cardo', 'Inter'], theme='#f4f3f0', accent='#7f95ff', ink='#15161c', fav=('G', '#2443c9', '#ffffff'),
+   R=lambda u: {'AG': 'https://maapp.com.br/studioGaabitattoo', 'IG': 'https://www.instagram.com/gaabi_tattoo/', 'STUDIO': 'https://www.instagram.com/nyx_tattoostudio/',
+                'SITE': '../', 'VCF': vcf('Gaabi Tattoo', '', u, 'Tatuadora · Nyx Tattoo Studio · Vitória - ES · orçamentos: maapp.com.br/studioGaabitattoo')}),
 }
 
 def favicon(txt, bg, fg, out):
