@@ -127,6 +127,10 @@ CFG = {
  'gaabi': dict(nome='Gaabi Tattoo', fonts=['Cardo', 'Inter'], theme='#f4f3f0', accent='#7f95ff', ink='#15161c', fav=('G', '#2443c9', '#ffffff'),
    R=lambda u: {'AG': 'https://maapp.com.br/studioGaabitattoo', 'IG': 'https://www.instagram.com/gaabi_tattoo/', 'STUDIO': 'https://www.instagram.com/nyx_tattoostudio/',
                 'SITE': '../', 'VCF': vcf('Gaabi Tattoo', '', u, 'Tatuadora · Nyx Tattoo Studio · Vitória - ES · orçamentos: maapp.com.br/studioGaabitattoo')}),
+ 'peralta': dict(nome='Bichinho Peralta Pet Shop', fonts=['Bitter', 'Inter'], theme='#fff8f1', accent='#e8793f', ink='#ffffff', fav=('BP', '#e8793f', '#ffffff'),
+   R=lambda u: {'WA': 'https://wa.me/5579981296726?text=' + U.quote('Olá! Vim pelo site do Bichinho Peralta e quero agendar banho e tosa.'), 'IG': 'https://www.instagram.com/bichinhoperalta.petshop/',
+                'MAPS': maps('Rua Ministro Nelson Hungria, 314, Luzia, Aracaju - SE'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Ministro Nelson Hungria, 314, Luzia, Aracaju - SE') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Bichinho Peralta Pet Shop', '5579981296726', u, 'Banho e tosa · Seg a sex 8h às 18h, sáb 8h às 14h · R. Ministro Nelson Hungria, 314 · Luzia, Aracaju/SE')}),
 }
 
 def favicon(txt, bg, fg, out):
