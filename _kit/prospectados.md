@@ -12,16 +12,24 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-08 | @dracamila.castro | Dra. Camila Castro | Campinas/SP | dentista | camila | followup (11/12)
 2026-12-08 | @lumeacai | Lume Açaí | Fortaleza/CE | açaí | lume | followup (11/12)
 2026-12-08 | @endi_tattoo | Endi Tattoo | Santo André/SP | estúdio de tatuagem | endi | followup (11/12)
-2026-12-09 | @automecanicaaviz | Auto Mecânica Aviz | Joinville/SC | oficina mecânica | aviz | enviado
-2026-12-09 | @studiobmdetreinamento | Studio BM | São Paulo/SP (Ipiranga) | estúdio de treino | bm | enviado
-2026-12-09 | @orionclub.barbearia | Orion Club Barbearia | Recife/PE | barbearia | orion | enviado
-2026-12-09 | @pastelariadaluofc | Pastelaria da Lu | Uberlândia/MG | lanchonete/pastelaria | dalu | enviado
-2026-12-09 | @tamilebarbosaestetica | Tamile Barbosa Estética | Salvador/BA | estética | tamile | enviado (só resposta automática com o WhatsApp, 09/12)
-2026-12-10 | @pet_tosa_maua | Pet Tosa Mauá | Mauá/SP (ABC) | banho e tosa | pettosa | enviado
-2026-12-10 | @premiumburger_bh | Burger Premium | Belo Horizonte/MG | hamburgueria | premium | enviado
-2026-12-10 | @duda.artnails | Duda Art Nails | Florianópolis/SC | nail designer | duda | enviado
-2026-12-10 | @agneststattoo | Agnes Tattoo | Porto Alegre/RS | estúdio de tatuagem | agnes | enviado
-2026-12-10 | @dra.alessandralves | Dra. Alessandra Alves | Ribeirão Preto/SP | dentista | alessandra | enviado (11/12: o Instagram mostra "Essa conta não pode receber sua mensagem", a proposta pode não ter chegado)
+2026-12-09 | @automecanicaaviz | Auto Mecânica Aviz | Joinville/SC | oficina mecânica | aviz | followup (12/12)
+2026-12-09 | @studiobmdetreinamento | Studio BM | São Paulo/SP (Ipiranga) | estúdio de treino | bm | followup (12/12)
+2026-12-09 | @orionclub.barbearia | Orion Club Barbearia | Recife/PE | barbearia | orion | followup (12/12)
+2026-12-09 | @pastelariadaluofc | Pastelaria da Lu | Uberlândia/MG | lanchonete/pastelaria | dalu | followup (12/12)
+2026-12-09 | @tamilebarbosaestetica | Tamile Barbosa Estética | Salvador/BA | estética | tamile | followup (12/12) · só respostas automáticas com o WhatsApp
+2026-12-10 | @pet_tosa_maua | Pet Tosa Mauá | Mauá/SP (ABC) | banho e tosa | pettosa | enviado · não recebeu ("Essa conta não pode receber sua mensagem"), sem follow-up
+2026-12-10 | @premiumburger_bh | Burger Premium | Belo Horizonte/MG | hamburgueria | premium | followup (14/12)
+2026-12-10 | @duda.artnails | Duda Art Nails | Florianópolis/SC | nail designer | duda | followup (14/12)
+2026-12-10 | @agneststattoo | Agnes Tattoo | Porto Alegre/RS | estúdio de tatuagem | agnes | followup (14/12) · tinha visualizado a proposta
+2026-12-10 | @dra.alessandralves | Dra. Alessandra Alves | Ribeirão Preto/SP | dentista | alessandra | enviado · não recebeu, sem follow-up (11/12: o Instagram mostra "Essa conta não pode receber sua mensagem", a proposta pode não ter chegado)
+
+2026-12-12 | @barbeariabelfort | Barbearia Belfort | Manaus/AM | barbearia | belfort | enviado
+2026-12-12 | @365burgs | 365Burgs | Natal/RN | hamburgueria | burgs365 | enviado (só resposta automática de recebimento)
+2026-12-12 | @fenixservicosauto | Fênix Serviços Automotivos | Belém/PA | oficina mecânica | fenix | enviado
+2026-12-12 | @focostudiopilates | Foco Studio de Pilates | Santo André/SP (ABC) | estúdio de pilates | foco | enviado
+2026-12-14 | @thammyseoanenails | Thammy Seoane Nails | Campo Grande/MS | nail designer | thammy | enviado
+2026-12-14 | @gaabi_tattoo | Gaabi Tattoo | Vitória/ES | estúdio de tatuagem | gaabi | enviado
+2026-12-14 | @bichinhoperalta.petshop | Bichinho Peralta Pet Shop | Aracaju/SE | banho e tosa | peralta | enviado
 
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
