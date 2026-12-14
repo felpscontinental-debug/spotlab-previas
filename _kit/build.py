@@ -131,6 +131,15 @@ CFG = {
    R=lambda u: {'WA': 'https://wa.me/5579981296726?text=' + U.quote('Olá! Vim pelo site do Bichinho Peralta e quero agendar banho e tosa.'), 'IG': 'https://www.instagram.com/bichinhoperalta.petshop/',
                 'MAPS': maps('Rua Ministro Nelson Hungria, 314, Luzia, Aracaju - SE'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Ministro Nelson Hungria, 314, Luzia, Aracaju - SE') + '&output=embed',
                 'SITE': '../', 'VCF': vcf('Bichinho Peralta Pet Shop', '5579981296726', u, 'Banho e tosa · Seg a sex 8h às 18h, sáb 8h às 14h · R. Ministro Nelson Hungria, 314 · Luzia, Aracaju/SE')}),
+ # lote 14/12/2026
+ 'glaucia': dict(nome='Dra. Glaucia Corrêa', fonts=['Cardo', 'DM Sans'], theme='#f6f0e8', accent='#7a1f2e', ink='#ffffff', fav=('G', '#7a1f2e', '#f6f0e8'),
+   R=lambda u: {'DM': 'https://ig.me/m/dra.glaucia.correa', 'IG': 'https://www.instagram.com/dra.glaucia.correa/',
+                'MAPS': maps('Century Plaza Business, Santo André - SP'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Century Plaza Business, Santo André - SP') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Dra. Glaucia Corrêa', '', u, 'Dentista · Endodontista e clínica geral · CRO-SP 126.997 · Century Plaza Business, Santo André')}),
+ 'ze': dict(nome='Zé do Açaí Londrina', fonts=['Archivo Black', 'Inter'], theme='#4b2770', accent='#f6d23d', ink='#341a52', fav=('Zé', '#4b2770', '#f6d23d'),
+   R=lambda u: {'PEDIR': 'https://pedido.brendi.com.br/ze-do-acai-londrina', 'LINKS': 'https://linktr.ee/zedoacailondrina', 'IG': 'https://www.instagram.com/zedoacai.londrina/',
+                'MAPS': maps('Zé do Açaí, Rua Tomás Antônio Gonzaga, 27, Lago Parque, Londrina - PR'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Tomás Antônio Gonzaga, 27, Lago Parque, Londrina - PR') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Zé do Açaí Londrina', '', u, 'Açaí, sorvetes, milkshake · das 12h às 21h · R. Tomás Antônio Gonzaga, 27 · Lago Parque, Londrina/PR')}),
 }
 
 def favicon(txt, bg, fg, out):
