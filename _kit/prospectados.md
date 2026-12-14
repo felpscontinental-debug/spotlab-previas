@@ -22,7 +22,6 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-10 | @duda.artnails | Duda Art Nails | Florianópolis/SC | nail designer | duda | followup (14/12)
 2026-12-10 | @agneststattoo | Agnes Tattoo | Porto Alegre/RS | estúdio de tatuagem | agnes | followup (14/12) · tinha visualizado a proposta
 2026-12-10 | @dra.alessandralves | Dra. Alessandra Alves | Ribeirão Preto/SP | dentista | alessandra | enviado · não recebeu, sem follow-up (11/12: o Instagram mostra "Essa conta não pode receber sua mensagem", a proposta pode não ter chegado)
-
 2026-12-12 | @barbeariabelfort | Barbearia Belfort | Manaus/AM | barbearia | belfort | enviado
 2026-12-12 | @365burgs | 365Burgs | Natal/RN | hamburgueria | burgs365 | enviado (só resposta automática de recebimento)
 2026-12-12 | @fenixservicosauto | Fênix Serviços Automotivos | Belém/PA | oficina mecânica | fenix | enviado
