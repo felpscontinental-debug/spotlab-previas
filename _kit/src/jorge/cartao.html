@@ -1,0 +1,42 @@
+<title>Seu Jorge Burger · Cartão virtual</title>
+<meta name="description" content="Hamburgueria Seu Jorge · Teresina - PI. Terça a domingo, 18h20 às 22h20.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--o:#f26a1b;--o2:#c94f0b;--y:#e9b43a;--k:#161210;--cr:#fbf4ea;--mu:#6f625a;--h:'Bitter',Georgia,serif;--sc:'Gelasio',Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--y)}
+body{font:15px/1.55 var(--s);color:var(--k);background:var(--y);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(30px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:140px;height:140px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px var(--k),0 16px 30px rgba(0,0,0,.25)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:800 34px/1 var(--h);letter-spacing:-.02em;margin-top:20px}h1 i{font:italic 700 1em var(--sc);color:#fff;text-shadow:2px 2px 0 var(--k)}
+.sl{font:700 12px var(--s);letter-spacing:.18em;text-transform:uppercase;margin-top:10px}
+.q{font:italic 18px var(--sc);margin-top:4px;color:#3b2f27}
+.big{display:flex;align-items:center;justify-content:center;height:60px;margin-top:22px;border-radius:16px;background:var(--k);color:#fff;font:700 17px var(--s);box-shadow:0 5px 0 #000}
+.ls{display:grid;gap:10px;margin-top:16px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:16px;background:var(--cr);font:700 16px var(--s)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+.ls a.o{background:var(--o);color:#fff}.ls a.o span{color:#ffe3d2}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+h2{font:italic 700 22px var(--sc);margin:24px 0 10px}
+.ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.ch span{background:var(--k);color:#fff;border-radius:999px;padding:8px 14px;font:700 13px var(--s)}
+.ad{background:var(--cr);border-radius:18px;padding:16px;font:700 17px var(--s)}.ad small{display:block;font:500 13px var(--s);color:var(--mu)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:14px;box-shadow:inset 0 0 0 2px var(--k);display:flex;align-items:center;justify-content:center;font:700 13px var(--s)}
+.ft{font-size:12px;color:#4a3d33;margin-top:22px}.ft b{color:var(--k)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--k);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Hamburgueria Seu Jorge"></div>
+ <h1>Seu <i>Jorge</i></h1>
+ <p class="sl">Hamburgueria artesanal · Teresina</p>
+ <p class="q">O artesanal que vicia em Teresina</p>
+ <a class="big" href="{{PEDIR}}" target="_blank" rel="noopener">Fazer meu pedido</a>
+ <div class="ls"><a class="o" href="{{WA}}" target="_blank" rel="noopener">WhatsApp <span>pedidos</span></a><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@hamburgueriaseujorge</span></a><a href="{{SITE}}">Site <span>burgers</span></a></div>
+ <div class="ph"><img src="../img/crispy.webp" alt="Burger"><img src="../img/batata.webp" alt="Batatinha recheada"><img src="../img/milkshake.webp" alt="Milkshake"></div>
+ <h2>Os da casa</h2><div class="ch"><span>Seu Parmênio</span><span>Seu Zé</span><span>Seu Luís</span><span>Batatinha recheada</span><span>Milkshake</span></div>
+ <h2>Funcionamento</h2><div class="ad">Terça a domingo · 18h20 às 22h20<small>Delivery · Retirada · Presencial</small></div>
+ <div class="r2"><a href="{{VCF}}" download="Seu_Jorge_Burger.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

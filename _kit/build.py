@@ -140,6 +140,18 @@ CFG = {
    R=lambda u: {'PEDIR': 'https://pedido.brendi.com.br/ze-do-acai-londrina', 'LINKS': 'https://linktr.ee/zedoacailondrina', 'IG': 'https://www.instagram.com/zedoacai.londrina/',
                 'MAPS': maps('Zé do Açaí, Rua Tomás Antônio Gonzaga, 27, Lago Parque, Londrina - PR'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Tomás Antônio Gonzaga, 27, Lago Parque, Londrina - PR') + '&output=embed',
                 'SITE': '../', 'VCF': vcf('Zé do Açaí Londrina', '', u, 'Açaí, sorvetes, milkshake · das 12h às 21h · R. Tomás Antônio Gonzaga, 27 · Lago Parque, Londrina/PR')}),
+ # lote 15/12/2026
+ 'pimenta': dict(nome='Seu Pimenta Barbearia', fonts=['Montserrat', 'Lora'], theme='#141414', accent='#d6262e', ink='#ffffff', fav=('SP', '#141414', '#ffffff'),
+   R=lambda u: {'WA': 'https://wa.me/5565996955094?text=' + U.quote('Olá! Vim pelo site da Seu Pimenta e quero agendar um horário.'), 'IG': 'https://www.instagram.com/seupimentabarbearia/',
+                'MAPS': maps('Av. Barão de Melgaço, 1029, Porto, Cuiabá - MT, 78025-300'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Av. Barão de Melgaço, 1029, Porto, Cuiabá - MT') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Seu Pimenta Barbearia', '5565996955094', u, 'Corte, barba e estética masculina · Av. Barão de Melgaço, 1029 · Porto, Cuiabá/MT')}),
+ 'jorge': dict(nome='Seu Jorge Burger', fonts=['Bitter', 'Gelasio', 'DM Sans'], theme='#161210', accent='#f26a1b', ink='#ffffff', fav=('J', '#161210', '#f26a1b'),
+   R=lambda u: {'PEDIR': 'https://app.anota.ai/hambrgueria-seu-jorge', 'WA': 'https://wa.me/message/CFNRWK7OBXXBK1', 'IG': 'https://www.instagram.com/hamburgueriaseujorge/',
+                'SITE': '../', 'VCF': vcf('Seu Jorge Burger', '', u, 'Hamburgueria artesanal · Ter a dom 18h20 às 22h20 · Teresina/PI · pedidos: app.anota.ai/hambrgueria-seu-jorge')}),
+ 'essence': dict(nome='Beauty Essence Spa', fonts=['Cardo', 'DM Sans'], theme='#8a5a2e', accent='#d4ad62', ink='#2b1d12', fav=('BE', '#8a5a2e', '#d4ad62'),
+   R=lambda u: {'WA': 'https://wa.me/5598983349879?text=' + U.quote('Olá! Vim pelo site da Beauty Essence e gostaria de agendar um horário.'), 'IG': 'https://www.instagram.com/beautyessence.spa/', 'LINKS': 'https://linktr.ee/beautyessence.spa',
+                'MAPS': maps('Avenida Contorno Leste Oeste, 01, Cohatrac II, São Luís - MA'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Avenida Contorno Leste Oeste, Cohatrac, São Luís - MA') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Beauty Essence Spa', '5598983349879', u, 'Estética integrativa · Av. Contorno Leste Oeste, N.01 · Cohatrac II, São Luís/MA')}),
 }
 
 def favicon(txt, bg, fg, out):
