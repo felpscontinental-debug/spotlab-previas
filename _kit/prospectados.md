@@ -22,13 +22,18 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-10 | @duda.artnails | Duda Art Nails | Florianópolis/SC | nail designer | duda | followup (14/12)
 2026-12-10 | @agneststattoo | Agnes Tattoo | Porto Alegre/RS | estúdio de tatuagem | agnes | followup (14/12) · tinha visualizado a proposta
 2026-12-10 | @dra.alessandralves | Dra. Alessandra Alves | Ribeirão Preto/SP | dentista | alessandra | enviado · não recebeu, sem follow-up (11/12: o Instagram mostra "Essa conta não pode receber sua mensagem", a proposta pode não ter chegado)
-2026-12-12 | @barbeariabelfort | Barbearia Belfort | Manaus/AM | barbearia | belfort | enviado
-2026-12-12 | @365burgs | 365Burgs | Natal/RN | hamburgueria | burgs365 | enviado (só resposta automática de recebimento)
-2026-12-12 | @fenixservicosauto | Fênix Serviços Automotivos | Belém/PA | oficina mecânica | fenix | enviado
-2026-12-12 | @focostudiopilates | Foco Studio de Pilates | Santo André/SP (ABC) | estúdio de pilates | foco | enviado
-2026-12-14 | @thammyseoanenails | Thammy Seoane Nails | Campo Grande/MS | nail designer | thammy | enviado
+2026-12-12 | @barbeariabelfort | Barbearia Belfort | Manaus/AM | barbearia | belfort | followup (15/12)
+2026-12-12 | @365burgs | 365Burgs | Natal/RN | hamburgueria | burgs365 | followup (15/12) · só resposta automática de recebimento
+2026-12-12 | @fenixservicosauto | Fênix Serviços Automotivos | Belém/PA | oficina mecânica | fenix | followup (15/12)
+2026-12-12 | @focostudiopilates | Foco Studio de Pilates | Santo André/SP (ABC) | estúdio de pilates | foco | followup (15/12)
+2026-12-14 | @thammyseoanenails | Thammy Seoane Nails | Campo Grande/MS | nail designer | thammy | enviado · 15/12: o direct mostra "Essa conta não pode receber sua mensagem", a proposta pode não ter chegado
 2026-12-14 | @gaabi_tattoo | Gaabi Tattoo | Vitória/ES | estúdio de tatuagem | gaabi | enviado
 2026-12-14 | @bichinhoperalta.petshop | Bichinho Peralta Pet Shop | Aracaju/SE | banho e tosa | peralta | enviado
+2026-12-15 | @dra.glaucia.correa | Dra. Glaucia Corrêa | Santo André/SP (ABC) | dentista | glaucia | enviado
+2026-12-15 | @zedoacai.londrina | Zé do Açaí Londrina | Londrina/PR | açaí | ze | enviado (só resposta automática com WhatsApp (43) 99133-1742)
+2026-12-15 | @seupimentabarbearia | Seu Pimenta Barbearia | Cuiabá/MT | barbearia | pimenta | enviado
+2026-12-15 | @hamburgueriaseujorge | Seu Jorge Burger | Teresina/PI | hamburgueria | jorge | enviado
+2026-12-15 | @beautyessence.spa | Beauty Essence Spa | São Luís/MA | estética | essence | enviado (só resposta automática com WhatsApp (98) 98334-9879)
 
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
