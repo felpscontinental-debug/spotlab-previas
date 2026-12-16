@@ -34,6 +34,12 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-15 | @seupimentabarbearia | Seu Pimenta Barbearia | Cuiabá/MT | barbearia | pimenta | enviado
 2026-12-15 | @hamburgueriaseujorge | Seu Jorge Burger | Teresina/PI | hamburgueria | jorge | enviado
 2026-12-15 | @beautyessence.spa | Beauty Essence Spa | São Luís/MA | estética | essence | enviado (só resposta automática com WhatsApp (98) 98334-9879)
+2026-12-16 | @nycollysantosnails | Nicolly Santos Nail Designer | São Bernardo do Campo/SP (ABC) | nail designer | nycolly | enviado
+2026-12-16 | @hamburgueriadobebel | Hamburgueria do Bebel | São Caetano do Sul/SP (ABC) | hamburgueria | bebel | enviado
+2026-12-16 | @pets.jp | Pets Clínica & Pet Shop | João Pessoa/PB | pet shop/banho e tosa | pets | enviado
+2026-12-16 | @koviltattoo | Kovil Tattoo Studio | Caxias do Sul/RS | estúdio de tatuagem | kovil | enviado
+2026-12-16 | @alfa_barbearia10 | Alfa Barbearia | Palmas/TO | barbearia | alfa | enviado
+2026-12-16 | @cirolarestaurantejf | Cirola Restaurante | Juiz de Fora/MG | restaurante | cirola | enviado
 
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
