@@ -1,0 +1,42 @@
+<title>Pets Clínica &amp; Pet Shop · Cartão virtual</title>
+<meta name="description" content="Pets Clínica Veterinária e Pet Shop · João Pessoa. Clínica, pet shop, banho e tosa.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--b:#1d47b5;--bn:#0f2466;--y:#ffc928;--sk:#eef3ff;--ink:#0f1a3a;--mu:#5a6584;--h:'Bitter',Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--sk)}
+body{font:15px/1.55 var(--s);color:var(--ink);background:var(--sk);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.top{background:var(--b);height:150px;border-radius:0 0 40px 40px}
+.c{max-width:430px;margin:-95px auto 0;padding:0 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:150px;margin:0 auto;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 6px var(--y),0 14px 30px rgba(15,36,102,.2)}.av img{width:124px}
+h1{font:800 30px/1.05 var(--h);margin-top:22px;letter-spacing:-.02em}
+.sl{font:700 11px var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--b);margin-top:8px}
+.q{font:600 16px var(--s);color:var(--mu);margin-top:8px}
+h2{font:800 12px var(--s);letter-spacing:.22em;text-transform:uppercase;margin:24px 0 10px;color:var(--b)}
+.wa{display:grid;gap:10px}.wa a{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 22px;border-radius:999px;background:var(--b);color:#fff;font:800 15px var(--s)}.wa a span{font:600 13px var(--s);opacity:.85}
+.wa a:first-child{background:var(--y);color:var(--bn)}
+.ls{display:grid;gap:10px;margin-top:10px}.ls a{display:flex;align-items:center;justify-content:space-between;height:54px;padding:0 22px;border-radius:999px;background:#fff;font:700 15px var(--s)}.ls a span{font:500 13px var(--s);color:var(--mu)}
+.hr{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hr div{background:#fff;border-radius:18px;padding:12px}.hr b{display:block;font:800 16px var(--h);color:var(--b)}.hr small{color:var(--mu)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}.r2 a,.r2 button{height:50px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--b);color:var(--b);display:flex;align-items:center;justify-content:center;font:800 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--b);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<div class="top"></div>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Pets Clínica Veterinária e Pet Shop"></div>
+ <h1>Pets Clínica &amp; Pet Shop</h1>
+ <p class="sl">Geisel · João Pessoa - PB</p>
+ <p class="q">Quem ama, cuida! 🐾</p>
+ <h2>WhatsApp por setor</h2>
+ <div class="wa"><a href="{{WALOJA}}" target="_blank" rel="noopener">🛒 Loja <span>98682-8382</span></a><a href="{{WACLIN}}" target="_blank" rel="noopener">🩺 Clínica <span>99409-2510</span></a><a href="{{WABT}}" target="_blank" rel="noopener">🛁 Banho e tosa <span>99399-0523</span></a></div>
+ <div class="ls"><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Geisel</span></a><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@pets.jp</span></a><a href="{{SITE}}">Site <span>serviços</span></a></div>
+ <h2>Horário</h2><div class="hr"><div><b>Seg. a sáb.</b><small>8h às 22h</small></div><div><b>Domingo</b><small>9h às 14h</small></div></div>
+ <div class="ph"><img src="../img/pom.webp" alt="Pet atendido"><img src="../img/vet.webp" alt="Clínica veterinária"><img src="../img/racao.webp" alt="Loja"></div>
+ <div class="r2"><a href="{{VCF}}" download="Pets_Clinica_e_Pet_Shop.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

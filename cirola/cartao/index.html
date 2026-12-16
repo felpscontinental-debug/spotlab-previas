@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c4b86">
+<title>Cirola Restaurante · Cartão virtual</title>
+<meta name="description" content="Cirola Restaurante · A verdadeira traíra sem espinho. Nova Era, Juiz de Fora.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Gelasio';src:url('../f/Gelasiowght.woff') format('woff');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Gelasio';src:url('../f/Gelasio-Italicwght.woff') format('woff');font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-Medium.woff') format('woff');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-SemiBold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('../f/Inter-Bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+
+:root{--nv:#1c4b86;--nv2:#143766;--cr:#f6f0e4;--or:#d9822b;--ink:#14233b;--mu:#5c6577;--h:'Gelasio',Georgia,serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--cr)}
+body{font:15px/1.55 var(--s);color:var(--ink);background:var(--cr);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.top{background:var(--nv);padding:calc(26px + env(safe-area-inset-top)) 18px 70px;text-align:center}
+.top img{width:230px;max-width:80%;margin:0 auto;border-radius:12px}
+.c{max-width:430px;margin:-50px auto 0;padding:0 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.av{width:150px;height:150px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px var(--cr),0 0 0 7px var(--or)}.av img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+h1{font:700 32px/1.05 var(--h);margin-top:18px}
+.sl{font:600 11px var(--s);letter-spacing:.24em;text-transform:uppercase;color:#bd6a17;margin-top:8px}
+.q{font:italic 18px/1.4 var(--h);color:var(--mu);margin-top:8px}
+.big{display:flex;align-items:center;justify-content:center;height:58px;margin-top:20px;border-radius:999px;background:var(--or);color:#fff;font:700 16px var(--s)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 22px;border-radius:999px;background:#fff;font:700 15px var(--s)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+h2{font:600 12px var(--s);letter-spacing:.24em;text-transform:uppercase;margin:26px 0 12px;color:var(--nv)}
+.ad{background:var(--nv);color:#fff;border-radius:20px;padding:16px;font:700 16px var(--s)}.ad small{display:block;font:500 13px var(--s);color:#cfdcf0;margin-top:2px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--nv);color:var(--nv);display:flex;align-items:center;justify-content:center;font:700 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--nv);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#d9822b}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#d9822b}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#d9822b;color:#ffffff;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<div class="top"><img src="../img/logo.webp" alt="Cirola Restaurante"></div>
+<main class="c">
+ <div class="av"><img src="../img/traira.webp" alt="Traíra sem espinho"></div>
+ <h1>Cirola Restaurante</h1>
+ <p class="sl">Nova Era · Juiz de Fora - MG</p>
+ <p class="q">A verdadeira traíra sem espinho</p>
+ <a class="big" href="https://wa.me/553239372632?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Cirola%20e%20gostaria%20de%20uma%20informa%C3%A7%C3%A3o." target="_blank" rel="noopener">Falar no WhatsApp</a>
+ <div class="ls"><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20Juscelino%20Kubitschek%2C%205431%2C%20Nova%20Era%2C%20Juiz%20de%20Fora%20-%20MG%2C%2036087-000" target="_blank" rel="noopener">Como chegar <span>Zona Norte</span></a><a href="https://www.instagram.com/cirolarestaurantejf/" target="_blank" rel="noopener">Instagram <span>@cirolarestaurantejf</span></a><a href="../">Site <span>pratos</span></a></div>
+ <div class="ph"><img src="../img/pratos.webp" alt="Pratos do Cirola"><img src="../img/camarao.webp" alt="Camarão empanado"><img src="../img/chef.webp" alt="Chef com a traíra"></div>
+ <h2>Funcionamento</h2><div class="ad">Almoço de terça a domingo<small>Av. Juscelino Kubitschek, 5431 · Nova Era</small></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BCirola%20Restaurante%3B%3B%3B%0D%0AFN%3ACirola%20Restaurante%0D%0AORG%3ACirola%20Restaurante%0D%0ATEL%3BTYPE%3DCELL%3A%2B553239372632%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/cirola/%0D%0ANOTE%3AA%20verdadeira%20tra%C3%ADra%20sem%20espinho%20%C2%B7%20almo%C3%A7o%20de%20ter%C3%A7a%20a%20domingo%20%C2%B7%20Av.%20Juscelino%20Kubitschek%2C%205431%20%C2%B7%20Nova%20Era%2C%20Juiz%20de%20Fora/MG%0D%0AEND%3AVCARD" download="Cirola_Restaurante.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>30/12</b></div>
+<script>(function(){var fim=new Date('2026-12-30T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Cirola%20Restaurante.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

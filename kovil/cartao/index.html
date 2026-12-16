@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0b09">
+<title>Kovil Tattoo Studio · Cartão virtual</title>
+<meta name="description" content="Kovil Tattoo Studio · Centro de Caxias do Sul. 9 tatuadores, diversos estilos.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Crimson Text';src:url('../f/CrimsonText-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Crimson Text';src:url('../f/CrimsonText-Italic.woff') format('woff');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Crimson Text';src:url('../f/CrimsonText-SemiBold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Montserrat';src:url('../f/Montserratwght.woff') format('woff');font-weight:100 900;font-style:normal;font-display:swap}
+
+:root{--bk:#0e0b09;--bk2:#1c1713;--go:#c9a35a;--go2:#e2c07c;--cr:#efe6d6;--mu:#a39582;--h:'Crimson Text',Georgia,serif;--s:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--bk)}
+body{font:15px/1.55 var(--s);color:var(--cr);background:var(--bk);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.cv{height:220px;background:url(../img/logo.webp) 50% 40%/cover;position:relative}
+.cv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,var(--bk))}
+.c{max-width:430px;margin:-40px auto 0;padding:0 18px calc(60px + env(safe-area-inset-bottom));text-align:center;position:relative}
+h1{font:700 44px/1 var(--h);letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.sl{font:600 10px var(--s);letter-spacing:.42em;text-transform:uppercase;color:var(--go);margin-top:10px}
+.q{font:italic 19px/1.4 var(--h);color:#d8ccb9;margin-top:10px}
+.big{display:flex;align-items:center;justify-content:center;height:58px;margin-top:22px;border-radius:4px;background:linear-gradient(180deg,var(--go2),var(--go));color:var(--bk);font:700 13px var(--s);letter-spacing:.16em;text-transform:uppercase}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;border-radius:4px;background:var(--bk2);border:1px solid #3a2f25;font:600 14px var(--s)}
+.ls a span{font:500 12px var(--s);color:var(--mu)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;border:1px solid #3a2f25}
+h2{font:600 11px var(--s);letter-spacing:.34em;text-transform:uppercase;margin:26px 0 12px;color:var(--go)}
+.ch{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.ch span{border:1px solid #4a3c2e;border-radius:4px;padding:7px 12px;font:600 11px var(--s);letter-spacing:.12em;text-transform:uppercase;color:var(--go2)}
+.ad{background:var(--bk2);border:1px solid #3a2f25;border-radius:4px;padding:16px;font:600 18px var(--h);color:#fff}.ad small{display:block;font:500 13px var(--s);color:var(--mu);margin-top:2px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:4px;box-shadow:inset 0 0 0 1px var(--go);color:var(--go2);display:flex;align-items:center;justify-content:center;font:700 12px var(--s);letter-spacing:.1em;text-transform:uppercase}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--go);color:var(--bk);padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#c9a35a}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#c9a35a}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#c9a35a;color:#0e0b09;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<div class="cv" role="img" aria-label="Logo do Kovil Tattoo Studio na parede de pedra"></div>
+<main class="c">
+ <h1>Kovil</h1>
+ <p class="sl">Tattoo Studio · Caxias do Sul</p>
+ <p class="q">9 tatuadores especializados em diversos estilos</p>
+ <a class="big" href="https://ig.me/m/koviltattoo" target="_blank" rel="noopener">Pedir orçamento</a>
+ <div class="ls"><a href="https://www.instagram.com/koviltattoo/" target="_blank" rel="noopener">Instagram <span>@koviltattoo</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Garibaldi%2C%20603%2C%20Centro%2C%20Caxias%20do%20Sul%20-%20RS%2C%2095080-190" target="_blank" rel="noopener">Como chegar <span>Centro</span></a><a href="../">Site <span>trabalhos</span></a></div>
+ <div class="ph"><img src="../img/realismo.webp" alt="Realismo"><img src="../img/caveira.webp" alt="Colorido"><img src="../img/gato.webp" alt="Blackwork"></div>
+ <h2>Tatuadores</h2><div class="ch"><span>Bia</span><span>Pablo</span><span>Ci</span><span>Dasa</span><span>Otávio</span><span>Urbano</span><span>Modena</span><span>Gui Borges</span><span>Rodrigues</span></div>
+ <h2>Endereço</h2><div class="ad">Rua Garibaldi, 603 · sala 21<small>Sobreloja, esquina com a Pinheiro Machado · Centro</small></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BKovil%20Tattoo%20Studio%3B%3B%3B%0D%0AFN%3AKovil%20Tattoo%20Studio%0D%0AORG%3AKovil%20Tattoo%20Studio%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/kovil/%0D%0ANOTE%3AEst%C3%BAdio%20de%20tatuagem%20%C2%B7%20Rua%20Garibaldi%2C%20603%2C%20sobreloja%20sala%2021%20%C2%B7%20Centro%2C%20Caxias%20do%20Sul/RS%0D%0AEND%3AVCARD" download="Kovil_Tattoo_Studio.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>30/12</b></div>
+<script>(function(){var fim=new Date('2026-12-30T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Kovil%20Tattoo%20Studio.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121010">
+<title>Hamburgueria do Bebel · Burger artesanal em São Caetano do Sul</title>
+<meta name="description" content="Hamburgueria do Bebel, São Caetano do Sul. Burger artesanal e combos pesados, aberto das 18h às 06h. Peça pelo WhatsApp.">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url('f/ArchivoBlack-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Medium.woff') format('woff');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-SemiBold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Gelasio';src:url('f/Gelasiowght.woff') format('woff');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Gelasio';src:url('f/Gelasio-Italicwght.woff') format('woff');font-weight:400 700;font-style:italic;font-display:swap}
+
+:root{--r:#d3202a;--r2:#a8141c;--bk:#121010;--bk2:#1d1a19;--cr:#f7efe2;--ye:#f5b82e;--h:'Archivo Black',Impact,sans-serif;--s:'Inter',system-ui,sans-serif;--it:'Gelasio',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:var(--bk)}
+body{font:400 16px/1.6 var(--s);color:#fff;background:var(--bk);overflow-x:hidden}
+img{display:block;max-width:100%}a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+.chk{height:22px;background:conic-gradient(#fff 25%,#111 0 50%,#fff 0 75%,#111 0) 0 0/22px 22px}
+.ey{display:inline-block;background:var(--r);color:#fff;font:700 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;padding:8px 12px;border-radius:6px}
+h2{font:400 clamp(34px,8vw,64px)/.98 var(--h);text-transform:uppercase;letter-spacing:-.01em;margin:16px 0 14px}
+h2 i{font:italic 700 .8em/1 var(--it);text-transform:none;color:var(--ye)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 28px;border-radius:999px;font:800 15px/1 var(--s)}
+.btn.r{background:var(--r);color:#fff}.btn.r:hover{background:var(--r2)}
+.btn.l{box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn svg{width:20px;height:20px}
+.nav{position:sticky;top:0;z-index:40;background:var(--bk);padding:calc(10px + env(safe-area-inset-top)) 0 10px;border-bottom:3px solid var(--r)}
+.nav .w{display:flex;align-items:center;gap:12px}
+.lg{font:400 18px/1 var(--h);text-transform:uppercase}.lg small{display:block;font:italic 700 13px var(--it);text-transform:none;color:var(--ye);margin-bottom:2px}
+.nav nav{margin-left:auto;display:flex}.nav nav a{font:600 14px var(--s);padding:10px 14px;color:#bbb}
+.nav .btn{height:44px;padding:0 20px;font-size:14px}
+@media(max-width:880px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+.hero{position:relative;overflow:hidden;padding:40px 0 64px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 30%,rgba(211,32,42,.35),transparent 55%)}
+.hero .g{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:34px;align-items:center}
+.hero h1{font:400 clamp(50px,14vw,112px)/.88 var(--h);text-transform:uppercase;letter-spacing:-.02em;margin:18px 0 18px}
+.hero h1 i{display:block;font:italic 700 .5em/1.2 var(--it);text-transform:none;color:var(--ye);letter-spacing:0}
+.hero h1 em{font-style:normal;color:var(--r);-webkit-text-stroke:0}
+.hero p{color:#d6cfc6;font-size:18px;max-width:480px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .hr{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:#fff;color:var(--bk);border-radius:999px;padding:10px 18px;font:800 14px var(--s)}.hero .hr b{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.25)}
+.hero .ph{position:relative}
+.hero .ph img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:28px;border:4px solid #fff;object-position:50% 40%}
+.hero .ph .st{position:absolute;right:-6px;top:-14px;width:118px;height:118px;border-radius:50%;background:var(--ye);color:var(--bk);display:grid;place-items:center;text-align:center;font:400 14px/1.1 var(--h);text-transform:uppercase;transform:rotate(10deg);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+@media(min-width:900px){.hero{padding:70px 0 90px}.hero .g{grid-template-columns:1.1fr .9fr;gap:60px}}
+.sec{padding:84px 0}
+.cr{background:var(--cr);color:var(--bk)}.cr p{color:#5a524a}
+.bg{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:30px}
+.bg article{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.bg article .im{background:#0c0c0c;display:grid;place-items:center;padding:14px}
+.bg article img{width:100%;max-height:420px;object-fit:contain}
+.bg article div.t{padding:20px 22px 24px}
+.bg h3{font:400 24px/1.1 var(--h);text-transform:uppercase}
+.bg p{font-size:15px;margin-top:6px}
+.bg ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.bg li{background:var(--cr);border-radius:999px;padding:6px 12px;font:600 13px var(--s)}
+@media(min-width:860px){.bg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
+.pa div{background:var(--r);color:#fff;border-radius:20px;padding:18px 4px;text-align:center;font:400 clamp(11px,3.2vw,16px)/1.2 var(--h);text-transform:uppercase;overflow-wrap:anywhere}
+.pa small{display:block;font:500 12px var(--s);text-transform:none;opacity:.85;margin-top:4px}
+.mad{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;align-items:center}
+.mad img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px}
+.mad p{color:#cfc8bf;font-size:17px}
+.mad .hr2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.mad .hr2 div{background:var(--bk2);border-radius:18px;padding:16px}.mad .hr2 b{display:block;font:400 26px/1 var(--h);color:var(--ye)}.mad .hr2 small{color:#bbb;font-size:13px}
+@media(min-width:900px){.mad{grid-template-columns:1fr 1fr;gap:70px}}
+.lc{display:grid;grid-template-columns:minmax(0,1fr);background:var(--bk2);border-radius:30px;overflow:hidden;border:2px solid #2a2524}
+.lc .tx{padding:34px 24px}
+.lc .rr{padding:14px 0;border-bottom:1px solid #333}.lc .rr small{display:block;font:700 11px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--r)}.lc .rr b{font:700 18px/1.4 var(--s)}
+.lc .cta{display:grid;gap:12px;margin-top:24px}
+.lc .im img{width:100%;height:100%;min-height:300px;object-fit:cover}
+@media(min-width:900px){.lc{grid-template-columns:1fr 1fr}.lc .tx{padding:54px}}
+.ft{text-align:center;color:#8f8780;font-size:13px;padding:24px 20px calc(100px + env(safe-area-inset-bottom))}.ft b{color:#fff}.ft a{color:#fff;font-weight:700}
+.bar{position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:45;display:none}.bar .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+@media(max-width:700px){.bar{display:block}}
+@media(max-height:520px) and (max-width:1024px){.bar{display:none}}
+.pv{pointer-events:none;bottom:auto!important;top:calc(78px + env(safe-area-inset-top))!important;font-size:11px!important}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#d3202a}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#d3202a}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#d3202a;color:#ffffff;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<header class="nav"><div class="w"><a href="#" class="lg"><small>Hamburgueria do</small>Bebel</a><nav><a href="#lanches">Lanches</a><a href="#madrugada">Horário</a><a href="#pedir">Pedir</a></nav><a class="btn r" href="https://wa.me/5511949435452?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Hamburgueria%20do%20Bebel%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir agora</a></div></header>
+<div class="chk"></div>
+
+<section class="hero"><div class="w g">
+ <div><span class="ey rv">São Caetano do Sul</span>
+  <h1 class="rv"><i>Hamburgueria do</i>Bebel</h1>
+  <p class="rv">Burguer artesanal e combos pesados, do jeitinho de lanchonete raiz. E a madrugada é com a gente: aberto das 18h às 6h.</p>
+  <div class="cta rv"><a class="btn r" href="https://wa.me/5511949435452?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Hamburgueria%20do%20Bebel%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>Pedir no WhatsApp</a><a class="btn l" href="#lanches">Ver lanches</a></div>
+  <div class="hr rv"><b></b>Aberto das 18h às 06h</div></div>
+ <div class="ph rv"><img src="img/fachada.webp" alt="Fachada retrô da Hamburgueria do Bebel com letreiro neon"><div class="st">Burger<br>artesanal</div></div>
+</div></section>
+<div class="chk"></div>
+
+<section class="sec cr" id="lanches"><div class="w">
+ <span class="ey rv">Os lanches</span><h2 class="rv">Montado <i>camada por camada</i></h2>
+ <p class="rv" style="max-width:580px">Carne de hambúrguer fresquinha e de qualidade, ingredientes selecionados e maionese e molho de tomate artesanais.</p>
+ <div class="bg">
+  <article class="rv"><div class="im"><img src="img/moda.webp" alt="Lanche À Moda da Casa montado em camadas" loading="lazy"></div><div class="t"><h3>À Moda da Casa</h3><p>O queridinho da casa, com tudo que tem direito:</p><ul><li>Bacon</li><li>Cebola grelhada</li><li>Queijo</li><li>Catupiry</li><li>Maionese verde</li><li>Alface</li><li>Molho de tomate</li></ul></div></article>
+  <article class="rv"><div class="im"><img src="img/xtudo.webp" alt="X Tudo montado em camadas" loading="lazy"></div><div class="t"><h3>X Tudo</h3><p>O clássico que não pode faltar:</p><ul><li>Hambúrguer</li><li>Queijo</li><li>Maionese</li><li>Ovo</li><li>Bacon</li><li>Alface</li><li>Molho de tomate</li></ul></div></article>
+ </div>
+ <h3 class="rv" style="font:400 22px var(--h);text-transform:uppercase;margin-top:44px">3 opções de pão</h3>
+ <div class="pa rv"><div>Tradicional</div><div>Brioche</div><div>Australiano</div></div>
+</div></section>
+
+<section class="sec" id="madrugada"><div class="w mad">
+ <img class="rv" src="img/raiox.webp" alt="Você tá quieto, tá pensando em quê? Em hambúrguer" loading="lazy">
+ <div><span class="ey rv">Madrugada é com a gente</span><h2 class="rv">Fome às 3h? <i>A gente tá aberto.</i></h2>
+  <p class="rv">Lanches, porções e refrigerantes pra quem sai tarde do trabalho, da balada ou simplesmente bateu aquela vontade.</p>
+  <div class="hr2 rv"><div><b>18h</b><small>a gente abre</small></div><div><b>06h</b><small>e vai até de manhã</small></div></div></div>
+</div></section>
+
+<section class="sec" id="pedir" style="padding-top:0"><div class="w"><div class="lc rv">
+ <div class="tx"><span class="ey">Peça agora</span><h2 style="font-size:clamp(28px,6vw,44px)">Bateu a <i>fome?</i></h2>
+  <div class="rr"><small>WhatsApp</small><b>(11) 94943-5452</b></div>
+  <div class="rr"><small>Telefone</small><b>(11) 4224-1166</b></div>
+  <div class="rr" style="border:0"><small>Onde</small><b>São Caetano do Sul - SP</b></div>
+  <div class="cta"><a class="btn r" href="https://wa.me/5511949435452?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Hamburgueria%20do%20Bebel%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a class="btn l" href="tel:+551142241166">Ligar (11) 4224-1166</a><a class="btn l" href="https://www.google.com/maps/search/?api=1&amp;query=Hamburgueria%20do%20Bebel%2C%20S%C3%A3o%20Caetano%20do%20Sul%20-%20SP" target="_blank" rel="noopener">Ver no mapa</a></div></div>
+ <div class="im"><img src="img/bebel.webp" alt="Bebel na Hamburgueria do Bebel" loading="lazy" style="object-position:50% 30%"></div>
+</div></div></section>
+<div class="chk"></div>
+<footer class="ft">© Hamburgueria do Bebel · São Caetano do Sul · <a href="https://www.instagram.com/hamburgueriadobebel/" target="_blank" rel="noopener">@hamburgueriadobebel</a><br><a href="cartao/">Cartão virtual</a> · Site por <b>Spotlab</b> · Studio digital</footer>
+<div class="bar"><a class="btn r" href="https://wa.me/5511949435452?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Hamburgueria%20do%20Bebel%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var e=document.querySelectorAll('.rv');if('IntersectionObserver'in window){var o=new IntersectionObserver(function(x){x.forEach(function(i){if(i.isIntersecting){i.target.classList.add('on');o.unobserve(i.target)}})},{rootMargin:'0px 0px -6% 0px'});e.forEach(function(i){o.observe(i)})}else e.forEach(function(i){i.classList.add('on')})})();</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>30/12</b></div>
+<script>(function(){var fim=new Date('2026-12-30T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Hamburgueria%20do%20Bebel.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>
