@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c51d2c">
+<title>Vila Burguer · Cartão virtual</title>
+<meta name="description" content="Vila Burguer · Hamburgueria em Porto Velho. Av. Rio Madeira, 4272. Ter a dom, 18h30 às 23h.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url('../f/ArchivoBlack-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSansopszwght.woff') format('woff');font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../f/DMSans-Italicopszwght.woff') format('woff');font-weight:100 1000;font-style:italic;font-display:swap}
+
+:root{--rd:#c51d2c;--rd2:#9e1220;--cr:#fbf3e4;--y:#ffd23f;--k:#1c0b0d;--d:'Archivo Black',Impact,sans-serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--rd)}
+body{font:15px/1.55 var(--s);color:#fff;background:var(--rd);min-height:100vh;min-height:100dvh;overflow-x:hidden;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 26px,transparent 26px 52px)}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(28px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.lg{font:400 76px/.9 var(--d);letter-spacing:.01em}.lg small{display:block;font:800 13px var(--s);letter-spacing:.3em;margin-top:8px;color:var(--y)}
+.ph{position:relative;margin-top:22px}.ph img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:24px;border:4px solid var(--k)}
+.stk{position:absolute;right:-6px;top:-14px;width:92px;height:92px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:400 13px/1.05 var(--d);text-transform:uppercase;transform:rotate(10deg);border:3px solid var(--k)}
+.q{font:700 17px/1.4 var(--s);margin-top:16px;color:#ffe3e3}
+.btn{display:flex;align-items:center;justify-content:center;height:58px;border-radius:14px;font:800 15px var(--s);text-transform:uppercase;letter-spacing:.04em;margin-top:14px}
+.y{background:var(--y);color:var(--k);box-shadow:0 5px 0 var(--k)}.wh{background:#fff;color:var(--rd);box-shadow:0 5px 0 var(--k)}
+.ls{display:grid;gap:10px;margin-top:18px}.ls a{display:flex;align-items:center;justify-content:space-between;height:54px;padding:0 20px;border-radius:14px;background:rgba(0,0,0,.25);font:700 15px var(--s)}
+.ls a span{font:500 13px var(--s);color:#ffd0d0}
+.hr{margin-top:18px;background:var(--k);border-radius:18px;padding:16px;font:400 18px var(--d);text-transform:uppercase;color:var(--y)}.hr small{display:block;font:600 13px var(--s);text-transform:none;color:#fff;margin-top:4px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:14px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font:800 13px var(--s);text-transform:uppercase}
+.ft{font-size:12px;color:#ffd0d0;margin-top:22px}.ft b{color:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--k);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#ffd23f}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#ffd23f}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#ffd23f;color:#2a0508;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<main class="c">
+ <div class="lg">VILA<small>BURGUER</small></div>
+ <div class="ph"><img src="../img/smash.webp" alt="Smash da Vila"><div class="stk">Menos é mais</div></div>
+ <p class="q">Onde o menos é mais e o simples é incrível.</p>
+ <a class="btn y" href="https://vilaburguer.mistercheff.com.br/" target="_blank" rel="noopener">Cardápio e pedidos</a>
+ <a class="btn wh" href="https://wa.me/5569981074268?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Vila%20Burguer." target="_blank" rel="noopener">WhatsApp</a>
+ <div class="ls"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Rio%20Madeira%2C%204272%2C%20Porto%20Velho%20-%20RO" target="_blank" rel="noopener">Como chegar <span>Av. Rio Madeira, 4272</span></a><a href="https://www.instagram.com/vilaburg/" target="_blank" rel="noopener">Instagram <span>@vilaburg</span></a><a href="../">Site <span>a Vila</span></a></div>
+ <div class="hr">Terça a domingo<small>18h30 às 23h · Porto Velho - RO</small></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BVila%20Burguer%3B%3B%3B%0D%0AFN%3AVila%20Burguer%0D%0AORG%3AVila%20Burguer%0D%0ATEL%3BTYPE%3DCELL%3A%2B5569981074268%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/vila/%0D%0ANOTE%3AHamburgueria%20%C2%B7%20Ter%20a%20dom%2018h30%20%C3%A0s%2023h%20%C2%B7%20Av.%20Rio%20Madeira%2C%204272%20%C2%B7%20Porto%20Velho/RO%0D%0AEND%3AVCARD" download="Vila_Burguer.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>01/01</b></div>
+<script>(function(){var fim=new Date('2027-01-01T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Vila%20Burguer.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

@@ -179,6 +179,27 @@ CFG = {
    R=lambda u: {'WA': 'https://wa.me/553239372632?text=' + U.quote('Olá! Vim pelo site do Cirola e gostaria de uma informação.'), 'IG': 'https://www.instagram.com/cirolarestaurantejf/',
                 'MAPS': maps('Avenida Juscelino Kubitschek, 5431, Nova Era, Juiz de Fora - MG, 36087-000'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Avenida Juscelino Kubitschek, 5431, Nova Era, Juiz de Fora - MG') + '&output=embed',
                 'SITE': '../', 'VCF': vcf('Cirola Restaurante', '553239372632', u, 'A verdadeira traíra sem espinho · almoço de terça a domingo · Av. Juscelino Kubitschek, 5431 · Nova Era, Juiz de Fora/MG')}),
+ # lote 18/12/2026
+ 'orquidea': dict(nome='Clínica Orquídea', fonts=['Montserrat', 'Lora'], theme='#6d1f4f', accent='#b89be6', ink='#2a0f22', fav=('O', '#6d1f4f', '#ffffff'),
+   R=lambda u: {'DM': 'https://ig.me/m/clinica.orquidea', 'IG': 'https://www.instagram.com/clinica.orquidea/',
+                'MAPS': maps('Av. Alda, 901, Diadema - SP, 09910-170'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Av. Alda, 901, Diadema - SP, 09910-170') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Clínica Orquídea', '', u, 'Odontologia · Av. Alda, 901 · Diadema - SP · Seg a qui 8h-18h, sex 8h-17h, sáb 8h-12h')}),
+ 'lane': dict(nome='Studio Lane Santana', fonts=['Cardo', 'DM Sans'], theme='#5e1424', accent='#d8b26a', ink='#3a0c16', fav=('LS', '#5e1424', '#d8b26a'),
+   R=lambda u: {'WA': 'https://wa.me/5575991252718?text=' + U.quote('Olá, Lane! Vim pelo site e quero agendar um horário.'), 'IG': 'https://www.instagram.com/studiolanesantana/',
+                'EBOOK': 'https://go.hotmart.com/A82548486J', 'MAPS': maps('Feira de Santana - BA'),
+                'SITE': '../', 'VCF': vcf('Studio Lane Santana', '5575991252718', u, 'Estética, massoterapia e autocuidado · Feira de Santana - BA e região · atendimento também a domicílio')}),
+ 'vila': dict(nome='Vila Burguer', fonts=['Archivo Black', 'DM Sans'], theme='#c51d2c', accent='#ffd23f', ink='#2a0508', fav=('V', '#c51d2c', '#ffffff'),
+   R=lambda u: {'PEDIR': 'https://vilaburguer.mistercheff.com.br/', 'WA': 'https://wa.me/5569981074268?text=' + U.quote('Olá! Vim pelo site da Vila Burguer.'), 'IG': 'https://www.instagram.com/vilaburg/',
+                'MAPS': maps('Av. Rio Madeira, 4272, Porto Velho - RO'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Av. Rio Madeira, 4272, Porto Velho - RO') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Vila Burguer', '5569981074268', u, 'Hamburgueria · Ter a dom 18h30 às 23h · Av. Rio Madeira, 4272 · Porto Velho/RO')}),
+ 'brodinhos': dict(nome='Brodinhos Pet', fonts=['DM Sans'], theme='#0c2367', accent='#f9d43e', ink='#0c2367', fav=('B', '#0c2367', '#f9d43e'),
+   R=lambda u: {'WA': 'https://wa.me/5583986784793?text=' + U.quote('Olá! Vim pelo site da Brodinhos Pet.'), 'IG': 'https://www.instagram.com/brodinhospet/',
+                'MAPS': maps('Rua Severino Pimentel, 298D, Liberdade, Campina Grande - PB, 58415-280'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Severino Pimentel, 298, Liberdade, Campina Grande - PB') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Brodinhos Pet', '5583986784793', u, 'Pet shop e consultório veterinário · Seg a sex 8h-18h, sáb 8h-17h · R. Severino Pimentel, 298D · Liberdade, Campina Grande/PB')}),
+ 'jacke': dict(nome='Jacke Leitte Tattoo', fonts=['Crimson Text', 'Inter'], theme='#141613', accent='#a9b89a', ink='#141613', fav=('JL', '#141613', '#e9e5dc'),
+   R=lambda u: {'WA': 'https://wa.me/5515997285528?text=' + U.quote('Oi, Jacke! Vim pelo site e quero fazer um orçamento de tatuagem.'), 'IG': 'https://www.instagram.com/jacke.leitte/',
+                'MAPS': maps('Centro, Sorocaba - SP'),
+                'SITE': '../', 'VCF': vcf('Jacke Leitte Tattoo', '5515997285528', u, 'Tatuadora · sala privada no Centro de Sorocaba - SP · agenda 2027 aberta')}),
 }
 
 def favicon(txt, bg, fg, out):

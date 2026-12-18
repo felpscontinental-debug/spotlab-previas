@@ -1,0 +1,44 @@
+<title>Brodinhos Pet · Cartão virtual</title>
+<meta name="description" content="Brodinhos Pet · Pet shop e consultório veterinário em Campina Grande - PB.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--nv:#0c2367;--y:#f9d43e;--y2:#fff4c4;--k:#0c1636;--mu:#56607e;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--y)}
+body{font:15px/1.55 var(--s);color:var(--k);background:var(--y);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.c{max-width:430px;margin:0 auto;padding:calc(26px + env(safe-area-inset-top)) 18px calc(60px + env(safe-area-inset-bottom));text-align:center}
+.cd{background:var(--nv);color:#fff;border-radius:32px;padding:26px 20px 22px;position:relative;overflow:hidden}
+.cd:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--y);opacity:.15}
+.lg{width:96px;height:96px;margin:0 auto;border-radius:28px;overflow:hidden}.lg img{width:100%;height:100%}
+h1{font:900 32px/1.05 var(--s);letter-spacing:-.03em;margin-top:14px}
+.sl{font:800 11px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--y);margin-top:8px}
+.q{font:600 16px/1.4 var(--s);color:#cdd7f7;margin-top:6px}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}.ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
+.big{display:flex;align-items:center;justify-content:center;height:58px;margin-top:18px;border-radius:999px;background:var(--y);color:var(--nv);font:900 16px var(--s)}
+.ls{display:grid;gap:10px;margin-top:14px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 22px;border-radius:999px;background:#fff;color:var(--nv);font:800 15px var(--s)}
+.ls a span{font:600 13px var(--s);color:var(--mu)}
+h2{font:900 12px var(--s);letter-spacing:.2em;text-transform:uppercase;margin:22px 0 10px;color:var(--nv)}
+.hr{background:#fff;border-radius:22px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;text-align:left;font-size:14px;color:var(--nv)}.hr b{font-weight:800}.hr span{text-align:right;color:var(--mu)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.r2 a,.r2 button{height:50px;border-radius:999px;background:var(--nv);color:#fff;display:flex;align-items:center;justify-content:center;font:800 13px var(--s)}
+.ft{font-size:12px;color:var(--nv);margin-top:20px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--nv);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<main class="c">
+ <div class="cd">
+  <div class="lg"><img src="../img/logo.webp" alt="Brodinhos Pet"></div>
+  <h1>Brodinhos Pet</h1>
+  <p class="sl">Pet shop · Consultório vet</p>
+  <p class="q">Seu pet é nosso amigo! 🐶🐱</p>
+  <div class="ph"><img src="../img/pet.webp" alt="Pet na loja"><img src="../img/pug.webp" alt="Mascote Brodinhos"></div>
+  <a class="big" href="{{WA}}" target="_blank" rel="noopener">Falar no WhatsApp</a>
+ </div>
+ <div class="ls"><a href="{{MAPS}}" target="_blank" rel="noopener">Como chegar <span>Liberdade</span></a><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@brodinhospet</span></a><a href="{{SITE}}">Site <span>a loja</span></a></div>
+ <h2>Horário</h2>
+ <div class="hr"><b>Seg a sex</b><span>8h às 18h</span><b>Sábado</b><span>8h às 17h</span><b>Domingo</b><span>fechado</span></div>
+ <div class="r2"><a href="{{VCF}}" download="Brodinhos_Pet.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">R. Severino Pimentel, 298D · Campina Grande - PB<br>Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6d1f4f">
+<title>Clínica Orquídea · Cartão virtual</title>
+<meta name="description" content="Clínica Orquídea · Odontologia em Diadema. Av. Alda, 901.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+@font-face{font-family:'Montserrat';src:url('../f/Montserratwght.woff') format('woff');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Lora';src:url('../f/Lora-Variable.woff') format('woff');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Lora';src:url('../f/Lora-Italic-Variable.woff') format('woff');font-weight:400 700;font-style:italic;font-display:swap}
+
+:root{--pl:#6d1f4f;--pl2:#4f1238;--li:#8c6bc8;--li2:#efe8f8;--bg:#f8f5fb;--k:#1f1626;--mu:#6c6175;--s:'Montserrat',system-ui,sans-serif;--it:'Lora',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font:15px/1.55 var(--s);color:var(--k);background:var(--bg);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.top{position:relative;height:230px;background:var(--pl) url(../img/recepcao.webp) center/cover}
+.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(79,18,56,.35),rgba(79,18,56,.85))}
+.c{position:relative;max-width:430px;margin:-86px auto 0;padding:0 18px calc(60px + env(safe-area-inset-bottom));text-align:center;z-index:2}
+.av{width:150px;height:150px;margin:0 auto;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 0 0 6px var(--bg),0 18px 40px rgba(79,18,56,.25)}.av img{width:100%;height:100%;object-fit:cover}
+h1{font:800 28px/1.1 var(--s);letter-spacing:-.02em;margin-top:18px;color:var(--pl2)}
+.sl{font:700 11px var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--li);margin-top:8px}
+.q{font:italic 18px/1.4 var(--it);color:var(--mu);margin-top:8px}
+.big{display:flex;align-items:center;justify-content:center;height:58px;margin-top:20px;border-radius:999px;background:var(--pl);color:#fff;font:700 16px var(--s)}
+.ls{display:grid;gap:10px;margin-top:12px}.ls a{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 22px;border-radius:18px;background:#fff;font:700 15px var(--s);box-shadow:0 6px 18px rgba(79,18,56,.06)}
+.ls a span{font:500 13px var(--s);color:var(--mu)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+h2{font:700 12px var(--s);letter-spacing:.22em;text-transform:uppercase;margin:26px 0 12px;color:var(--li)}
+.hr{background:#fff;border-radius:20px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;text-align:left;font-size:14px}.hr b{color:var(--pl2)}.hr span{text-align:right;color:var(--mu)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--pl);color:var(--pl);display:flex;align-items:center;justify-content:center;font:700 13px var(--s)}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--k)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--pl);color:#fff;padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#b89be6}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#b89be6}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#b89be6;color:#2a0f22;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<div class="top"></div>
+<main class="c">
+ <div class="av"><img src="../img/logo.webp" alt="Clínica Orquídea"></div>
+ <h1>Clínica Orquídea</h1>
+ <p class="sl">Odontologia · Diadema - SP</p>
+ <p class="q">Uma clínica para chamar de sua</p>
+ <a class="big" href="https://ig.me/m/clinica.orquidea" target="_blank" rel="noopener">Agendar avaliação</a>
+ <div class="ls"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Alda%2C%20901%2C%20Diadema%20-%20SP%2C%2009910-170" target="_blank" rel="noopener">Como chegar <span>Av. Alda, 901</span></a><a href="https://www.instagram.com/clinica.orquidea/" target="_blank" rel="noopener">Instagram <span>@clinica.orquidea</span></a><a href="../">Site <span>tratamentos</span></a></div>
+ <div class="ph"><img src="../img/dra.webp" alt="Dentista"><img src="../img/infantil.webp" alt="Consultório infantil"><img src="../img/dentista.webp" alt="Dentista"></div>
+ <h2>Horário</h2>
+ <div class="hr"><b>Seg a qui</b><span>8h às 18h</span><b>Sexta</b><span>8h às 17h</span><b>Sábado</b><span>8h às 12h</span></div>
+ <div class="r2"><a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%3BCl%C3%ADnica%20Orqu%C3%ADdea%3B%3B%3B%0D%0AFN%3ACl%C3%ADnica%20Orqu%C3%ADdea%0D%0AORG%3ACl%C3%ADnica%20Orqu%C3%ADdea%0D%0AURL%3Ahttps%3A//spotlab-previas.netlify.app/orquidea/%0D%0ANOTE%3AOdontologia%20%C2%B7%20Av.%20Alda%2C%20901%20%C2%B7%20Diadema%20-%20SP%20%C2%B7%20Seg%20a%20qui%208h-18h%2C%20sex%208h-17h%2C%20s%C3%A1b%208h-12h%0D%0AEND%3AVCARD" download="Clinica_Orquidea.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">RT Juliana Kobayashi · CROSP 100762<br>Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>01/01</b></div>
+<script>(function(){var fim=new Date('2027-01-01T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Cl%C3%ADnica%20Orqu%C3%ADdea.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>
