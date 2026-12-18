@@ -27,19 +27,25 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-12 | @fenixservicosauto | Fênix Serviços Automotivos | Belém/PA | oficina mecânica | fenix | followup (15/12)
 2026-12-12 | @focostudiopilates | Foco Studio de Pilates | Santo André/SP (ABC) | estúdio de pilates | foco | followup (15/12)
 2026-12-14 | @thammyseoanenails | Thammy Seoane Nails | Campo Grande/MS | nail designer | thammy | enviado · 15/12: o direct mostra "Essa conta não pode receber sua mensagem", a proposta pode não ter chegado
-2026-12-14 | @gaabi_tattoo | Gaabi Tattoo | Vitória/ES | estúdio de tatuagem | gaabi | enviado
-2026-12-14 | @bichinhoperalta.petshop | Bichinho Peralta Pet Shop | Aracaju/SE | banho e tosa | peralta | enviado
-2026-12-15 | @dra.glaucia.correa | Dra. Glaucia Corrêa | Santo André/SP (ABC) | dentista | glaucia | enviado
-2026-12-15 | @zedoacai.londrina | Zé do Açaí Londrina | Londrina/PR | açaí | ze | enviado (só resposta automática com WhatsApp (43) 99133-1742)
-2026-12-15 | @seupimentabarbearia | Seu Pimenta Barbearia | Cuiabá/MT | barbearia | pimenta | enviado
-2026-12-15 | @hamburgueriaseujorge | Seu Jorge Burger | Teresina/PI | hamburgueria | jorge | enviado
-2026-12-15 | @beautyessence.spa | Beauty Essence Spa | São Luís/MA | estética | essence | enviado (só resposta automática com WhatsApp (98) 98334-9879)
+2026-12-14 | @gaabi_tattoo | Gaabi Tattoo | Vitória/ES | estúdio de tatuagem | gaabi | followup (18/12)
+2026-12-14 | @bichinhoperalta.petshop | Bichinho Peralta Pet Shop | Aracaju/SE | banho e tosa | peralta | followup (18/12)
+2026-12-15 | @dra.glaucia.correa | Dra. Glaucia Corrêa | Santo André/SP (ABC) | dentista | glaucia | followup (18/12)
+2026-12-15 | @zedoacai.londrina | Zé do Açaí Londrina | Londrina/PR | açaí | ze | followup (18/12) · só resposta automática com WhatsApp (43) 99133-1742
+2026-12-15 | @seupimentabarbearia | Seu Pimenta Barbearia | Cuiabá/MT | barbearia | pimenta | followup (18/12)
+2026-12-15 | @hamburgueriaseujorge | Seu Jorge Burger | Teresina/PI | hamburgueria | jorge | followup (18/12)
+2026-12-15 | @beautyessence.spa | Beauty Essence Spa | São Luís/MA | estética | essence | followup (18/12) · só resposta automática com WhatsApp (98) 98334-9879
 2026-12-16 | @nycollysantosnails | Nicolly Santos Nail Designer | São Bernardo do Campo/SP (ABC) | nail designer | nycolly | enviado
 2026-12-16 | @hamburgueriadobebel | Hamburgueria do Bebel | São Caetano do Sul/SP (ABC) | hamburgueria | bebel | enviado
-2026-12-16 | @pets.jp | Pets Clínica & Pet Shop | João Pessoa/PB | pet shop/banho e tosa | pets | enviado
+2026-12-16 | @pets.jp | Pets Clínica & Pet Shop | João Pessoa/PB | pet shop/banho e tosa | pets | enviado · não recebeu ("Essa conta não pode receber sua mensagem"), sem follow-up
 2026-12-16 | @koviltattoo | Kovil Tattoo Studio | Caxias do Sul/RS | estúdio de tatuagem | kovil | enviado
 2026-12-16 | @alfa_barbearia10 | Alfa Barbearia | Palmas/TO | barbearia | alfa | enviado
-2026-12-16 | @cirolarestaurantejf | Cirola Restaurante | Juiz de Fora/MG | restaurante | cirola | enviado
+2026-12-16 | @cirolarestaurantejf | Cirola Restaurante | Juiz de Fora/MG | restaurante | cirola | enviado · não recebeu ("Essa conta não pode receber sua mensagem"), sem follow-up
+
+2026-12-18 | @clinica.orquidea | Clínica Orquídea | Diadema/SP (ABC) | dentista | orquidea | enviado
+2026-12-18 | @studiolanesantana | Studio Lane Santana | Feira de Santana/BA | estética/drenagem | lane | enviado
+2026-12-18 | @vilaburg | Vila Burguer | Porto Velho/RO | hamburgueria | vila | enviado · não recebeu ("Essa conta não pode receber sua mensagem"), sem follow-up
+2026-12-18 | @brodinhospet | Brodinhos Pet | Campina Grande/PB | pet shop | brodinhos | enviado
+2026-12-18 | @jacke.leitte | Jacke Leitte Tattoo | Sorocaba/SP | estúdio de tatuagem | jacke | enviado
 
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
