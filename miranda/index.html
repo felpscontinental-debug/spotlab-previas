@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1838">
+<title>Matheus Miranda · Personal Trainer em Niterói</title>
+<meta name="description" content="Matheus Miranda, personal trainer em Niterói - RJ. Treinos personalizados, acompanhamento todos os dias e consultoria on-line e presencial. Vagas abertas.">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:'Anton';src:url('f/Anton-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('f/DMSansopszwght.woff') format('woff');font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('f/DMSans-Italicopszwght.woff') format('woff');font-weight:100 1000;font-style:italic;font-display:swap}
+
+:root{--n:#0b1838;--n2:#13244f;--or:#ff8a1f;--or2:#e8700a;--wh:#ffffff;--sk:#eaf1fb;--mu:#9fb0d0;--mu2:#55627e;--ln:#22356a;--d:'Anton',Impact,sans-serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:var(--n)}
+body{font:400 16px/1.65 var(--s);color:var(--wh);background:var(--n);overflow-x:hidden}
+img{display:block;max-width:100%}a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.k{font:700 12px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--or)}
+h2{font:400 clamp(38px,9vw,74px)/.98 var(--d);text-transform:uppercase;margin:12px 0}
+h2 span{color:var(--or)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 28px;border-radius:12px;font:700 15px/1 var(--s);text-transform:uppercase;letter-spacing:.04em}
+.btn.o{background:var(--or);color:var(--n);box-shadow:0 12px 30px rgba(255,138,31,.3)}.btn.l{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);color:#fff}
+.btn:active{transform:translateY(1px)}
+.nav{position:sticky;top:0;z-index:40;background:var(--n);padding:calc(12px + env(safe-area-inset-top)) 0 12px;border-bottom:1px solid var(--ln)}
+.nav .w{display:flex;align-items:center;gap:12px}
+.lg{font:400 24px/1 var(--d);text-transform:uppercase;letter-spacing:.02em}.lg span{color:var(--or)}
+.nav nav{margin-left:auto;display:flex}.nav nav a{font:600 14px var(--s);padding:10px 14px;color:var(--mu)}
+.nav .btn{height:44px;padding:0 18px;font-size:13px}
+@media(max-width:880px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+.hero{position:relative;min-height:min(90vh,760px);min-height:min(90dvh,760px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,24,56,.05) 20%,rgba(11,24,56,.55) 55%,var(--n) 97%)}
+.hero .w{position:relative;z-index:2;padding-bottom:50px;width:100%}
+.hero h1{font:400 clamp(60px,17vw,150px)/.88 var(--d);text-transform:uppercase;margin:12px 0 14px}
+.hero h1 span{display:block;color:var(--or)}
+.hero p{font-size:18px;max-width:480px;color:#dbe4f5}
+.hero .va{display:inline-block;margin-top:16px;background:var(--or);color:var(--n);font:800 12px var(--s);letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border-radius:8px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(min-width:900px){.hero img{left:42%;width:58%;object-position:50% 8%}.hero:after{background:linear-gradient(90deg,var(--n) 42%,rgba(11,24,56,.35) 60%,transparent 80%),linear-gradient(180deg,transparent 75%,var(--n))}}
+.sec{padding:80px 0}
+.lt{background:var(--sk);color:var(--n)}.lt h2{color:var(--n)}.lt .k{color:var(--or2)}
+.bn{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:28px}
+.bn div{background:#fff;border-radius:20px;padding:24px;border-left:6px solid var(--or);box-shadow:0 10px 30px rgba(11,24,56,.06)}
+.bn h3{font:400 26px/1.1 var(--d);text-transform:uppercase}.bn p{color:var(--mu2);margin-top:6px}
+@media(min-width:860px){.bn{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.md{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:28px}
+.md div{border:1px solid var(--ln);background:var(--n2);border-radius:22px;padding:26px}
+.md b{font:400 34px/1 var(--d);text-transform:uppercase;color:var(--or)}.md p{color:var(--mu);margin-top:8px}
+@media(min-width:760px){.md{grid-template-columns:1fr 1fr}}
+.ab .gr{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.ab img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:24px}
+.km{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.km span{border:1px solid var(--ln);border-radius:999px;padding:8px 14px;font:700 14px var(--s)}.km span.x{border-color:var(--or);color:var(--or)}
+@media(min-width:900px){.ab .gr{grid-template-columns:1fr 1fr;gap:70px}}
+.gl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:28px}
+.gl img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+@media(min-width:860px){.gl{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cl{text-align:center}.cl p{color:var(--mu);max-width:480px;margin:0 auto 24px}
+.ft{text-align:center;color:var(--mu);font-size:13px;padding:30px 20px calc(100px + env(safe-area-inset-bottom));border-top:1px solid var(--ln)}.ft b{color:#fff}.ft a{color:var(--or);font-weight:600}
+.bar{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:none}.bar .btn{width:100%}
+@media(max-width:700px){.bar{display:block}}
+@media(max-height:520px) and (max-width:1024px){.bar{display:none}}
+.pv{pointer-events:none;bottom:auto!important;top:calc(74px + env(safe-area-inset-top))!important;font-size:11px!important}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#ff8a1f}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#ff8a1f}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#ff8a1f;color:#0b1838;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<header class="nav"><div class="w"><a href="#" class="lg">Matheus <span>Miranda</span></a><nav><a href="#treino">Treino</a><a href="#modalidades">Modalidades</a><a href="#sobre">Sobre</a></nav><a class="btn o" href="https://linktr.ee/personal.matheusmiranda" target="_blank" rel="noopener">Agendar aula</a></div></header>
+
+<section class="hero"><img src="img/corrida.webp" alt="Matheus Miranda correndo na orla"><div class="w">
+ <span class="k rv">Personal trainer · Niterói - RJ</span>
+ <h1 class="rv">Transforme <span>seu corpo.</span></h1>
+ <p class="rv">Treinos personalizados com acompanhamento de perto, presencial em Niterói ou on-line de onde você estiver.</p>
+ <span class="va rv">🎯 Vagas abertas</span>
+ <div class="cta rv"><a class="btn o" href="https://linktr.ee/personal.matheusmiranda" target="_blank" rel="noopener">Agendar minha aula</a><a class="btn l" href="#modalidades">Ver modalidades</a></div>
+</div></section>
+
+<section class="sec lt" id="treino"><div class="w">
+ <span class="k rv">O treino</span><h2 class="rv">Do primeiro passo <span>à linha de chegada.</span></h2>
+ <div class="bn">
+  <div class="rv"><h3>Treinos personalizados</h3><p>Montados para o seu objetivo, a sua rotina e o seu nível.</p></div>
+  <div class="rv"><h3>Acompanhamento todos os dias</h3><p>Ajustes e motivação para você não parar no meio do caminho.</p></div>
+  <div class="rv"><h3>Novo estilo de vida</h3><p>Mais disposição, saúde e resultado que fica.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" id="modalidades"><div class="w">
+ <span class="k rv">Modalidades</span><h2 class="rv">Do jeito que <span>cabe na sua rotina.</span></h2>
+ <div class="md">
+  <div class="rv"><b>Presencial</b><p>Treino com o Matheus ao seu lado, em Niterói - RJ.</p></div>
+  <div class="rv"><b>Consultoria on-line</b><p>Planilha e acompanhamento à distância, de qualquer cidade.</p></div>
+ </div>
+</div></section>
+
+<section class="sec ab" id="sobre" style="padding-top:0"><div class="w gr">
+ <img class="rv" src="img/medalha.webp" alt="Matheus Miranda com medalha de corrida" loading="lazy">
+ <div><span class="k rv">#TeamMiranda</span><h2 class="rv">Quem treina, <span>corre junto.</span></h2>
+  <p class="rv" style="color:var(--mu)">Personal trainer e corredor, o Matheus vive o que ensina: provas de rua pelo Rio e Niterói e a próxima meta sempre no horizonte.</p>
+  <div class="km rv"><span>5 km ✓</span><span>10 km ✓</span><span>15 km ✓</span><span>21 km ✓</span><span class="x">42 km · próxima meta</span></div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <div class="gl rv"><img src="img/medalha.webp" alt="Matheus com medalha" loading="lazy"><img src="img/praia.webp" alt="Treino de corrida na praia" loading="lazy"><img src="img/prova.webp" alt="Matheus em prova de corrida" loading="lazy"><img src="img/cristo.webp" alt="Corrida com o Cristo ao fundo" loading="lazy"></div>
+</div></section>
+
+<section class="sec cl"><div class="w">
+ <span class="k rv">Vagas abertas</span><h2 class="rv">Bora <span>começar?</span></h2>
+ <p class="rv">Escolha presencial ou on-line e agende a sua aula pelo link.</p>
+ <a class="btn o rv" href="https://linktr.ee/personal.matheusmiranda" target="_blank" rel="noopener">Agendar minha aula</a>
+</div></section>
+<footer class="ft">© Matheus Miranda · Personal trainer · Niterói - RJ · <a href="https://www.instagram.com/personal.matheusmiranda/" target="_blank" rel="noopener">@personal.matheusmiranda</a><br><a href="cartao/">Cartão virtual</a> · Site por <b>Spotlab</b> · Studio digital</footer>
+<div class="bar"><a class="btn o" href="https://linktr.ee/personal.matheusmiranda" target="_blank" rel="noopener">Agendar minha aula</a></div>
+<script>(function(){var e=document.querySelectorAll('.rv');if('IntersectionObserver'in window){var o=new IntersectionObserver(function(x){x.forEach(function(i){if(i.isIntersecting){i.target.classList.add('on');o.unobserve(i.target)}})},{rootMargin:'0px 0px -6% 0px'});e.forEach(function(i){o.observe(i)})}else e.forEach(function(i){i.classList.add('on')})})();</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>02/01</b></div>
+<script>(function(){var fim=new Date('2027-01-02T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Matheus%20Miranda%20Personal.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>

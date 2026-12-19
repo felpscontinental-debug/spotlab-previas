@@ -1,0 +1,38 @@
+<title>Master Chef Hamburgueria · Cartão virtual</title>
+<meta name="description" content="Master Chef Hamburgueria · Macapá - AP · qua. a seg., 19h à 1h. Peça pelo WhatsApp.">
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--bg:#0b0a08;--fg:#f7efdc;--ac:#f0c53d;--ai:#0b0a08;--mu:#a99f88;--ln:#2a251b;--d:'Cardo',Georgia,serif;--s:'Montserrat',system-ui,sans-serif;--r:999px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font:15px/1.55 var(--s);color:var(--fg);background:var(--bg);min-height:100vh;min-height:100dvh;overflow-x:hidden}
+a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.top{height:290px;background:url(../img/.webp) center 30%/cover;position:relative}.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,var(--bg))}
+.c{max-width:430px;margin:0 auto 0;padding:calc(40px + env(safe-area-inset-top)) 20px calc(64px + env(safe-area-inset-bottom));text-align:center;position:relative;z-index:2}
+.lo{display:block;max-width:260px;width:100%;margin:0 auto 18px;border-radius:50%}
+h1{font:italic 700 40px/1 var(--d);letter-spacing:-.01em}h1 em{color:var(--ac);font-style:italic}
+.sl{font:600 11px var(--s);letter-spacing:.28em;text-transform:uppercase;color:var(--mu);margin-top:12px}
+.tg{display:inline-block;margin-top:14px;font:700 11px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--ai);background:var(--ac);padding:8px 14px;border-radius:var(--r)}
+.big{display:flex;align-items:center;justify-content:center;height:58px;margin-top:22px;background:var(--ac);color:var(--ai);font:700 14px var(--s);letter-spacing:.1em;text-transform:uppercase;border-radius:var(--r)}
+.ls{display:grid;gap:8px;margin-top:10px}.ls a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:0 20px;border:1px solid var(--ln);border-radius:var(--r);font:600 14px var(--s)}
+.ls a span{font-weight:400;font-size:13px;color:var(--mu);text-align:right}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:20px}.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.r2 a,.r2 button{height:50px;border:1.5px solid var(--ac);color:var(--fg);border-radius:var(--r);display:flex;align-items:center;justify-content:center;font:700 12px var(--s);letter-spacing:.08em;text-transform:uppercase}
+.ft{font-size:12px;color:var(--mu);margin-top:22px}.ft b{color:var(--fg)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);opacity:0;background:var(--ac);color:var(--ai);padding:12px 18px;border-radius:999px;transition:.25s;pointer-events:none}.toast.on{opacity:1}
+.pv{pointer-events:none;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;font-size:11px!important}
+
+</style>
+
+<main class="c">
+ <img class="lo" src="../img/logo.webp" alt="Logo Master Chef Hamburgueria"><h1>Hamburgueria em <em>Macapá</em></h1>
+ <p class="sl">Qua. a seg. · 19h à 1h</p>
+ <span class="tg">Melhor Lanche da Madrugada · 2025</span>
+ <a class="big" href="{{WA}}" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+ <div class="ls"><a href="{{M1}}" target="_blank" rel="noopener">Matriz <span>Praça da Conceição</span></a><a href="{{M2}}" target="_blank" rel="noopener">Filial <span>Santos Dumont, 2475</span></a><a href="{{IG}}" target="_blank" rel="noopener">Instagram <span>@hamburgueriamasterchefmcp</span></a><a href="{{SITE}}">Site <span>destaques</span></a></div>
+ <div class="ph"><img src="../img/onion.webp" alt="Mr. Onion"><img src="../img/burger.webp" alt="Burger"><img src="../img/camarao.webp" alt="Camarão"></div>
+ <div class="r2"><a href="{{VCF}}" download="Master_Chef.vcf">Salvar contato</a><button type="button" id="sh">Compartilhar</button></div>
+ <p class="ft">Delivery (96) 99106-3780<br>Cartão virtual por <b>Spotlab</b> · Studio digital</p>
+</main>
+<div class="toast" id="t">Link copiado!</div>
+<script>document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u)}catch(e){}var t=document.getElementById('t');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1800)}};</script>

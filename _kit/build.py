@@ -200,6 +200,26 @@ CFG = {
    R=lambda u: {'WA': 'https://wa.me/5515997285528?text=' + U.quote('Oi, Jacke! Vim pelo site e quero fazer um orçamento de tatuagem.'), 'IG': 'https://www.instagram.com/jacke.leitte/',
                 'MAPS': maps('Centro, Sorocaba - SP'),
                 'SITE': '../', 'VCF': vcf('Jacke Leitte Tattoo', '5515997285528', u, 'Tatuadora · sala privada no Centro de Sorocaba - SP · agenda 2027 aberta')}),
+ # lote 19/12/2026
+ 'doncarvalho': dict(nome='Barbearia Don Carvalho', fonts=['Bitter', 'Montserrat'], theme='#0e0d0c', accent='#c8915e', ink='#0e0d0c', fav=('DC', '#0e0d0c', '#c8915e'),
+   R=lambda u: {'AG': 'https://linktr.ee/BarbeariaDonCarvalho', 'WA': 'https://wa.me/5511942271012?text=' + U.quote('Olá! Vim pelo site da Don Carvalho e quero agendar um horário.'), 'IG': 'https://www.instagram.com/barbeariadoncarvalho/',
+                'M1': maps('Rua Alonso de Vasconcelos Pacheco, 331, Vila Bocaina, Mauá - SP'), 'M2': maps('Rua Santos Dumont, 747, Vila Guarani, Mauá - SP'),
+                'SITE': '../', 'VCF': vcf('Barbearia Don Carvalho', '5511942271012', u, 'Barbearia em Mauá - SP · 2 unidades')}),
+ 'claudia': dict(nome='Nail by Claudia', fonts=['Lora', 'DM Sans'], theme='#fbf5f8', accent='#a77fc9', ink='#fff', fav=('C', '#a77fc9', '#ffffff'),
+   R=lambda u: {'AG': 'https://maapp.com.br/byclaudiaaaa', 'DM': 'https://ig.me/m/nail.byclaudia', 'IG': 'https://www.instagram.com/nail.byclaudia/',
+                'MAPS': maps('Samambaia Norte, Brasília - DF'),
+                'SITE': '../', 'VCF': vcf('Nail by Claudia', '', u, 'Nail designer · alongamento e banho em gel · Samambaia Norte - DF')}),
+ 'norven': dict(nome='Norven Serviços Automotivos', fonts=['Archivo Black', 'Inter'], theme='#06122e', accent='#2f6bff', ink='#fff', fav=('N', '#06122e', '#ffffff'),
+   R=lambda u: {'WA': 'https://w.app/norven', 'IG': 'https://www.instagram.com/norven_servicosautomotivos/',
+                'MAPS': maps('Rua Arnold Hemmer, 687, Badenfurt, Blumenau - SC'), 'EMBED': 'https://www.google.com/maps?q=' + U.quote('Rua Arnold Hemmer, 687, Badenfurt, Blumenau - SC') + '&output=embed',
+                'SITE': '../', 'VCF': vcf('Norven Serviços Automotivos', '', u, 'Oficina mecânica · Badenfurt, Blumenau - SC')}),
+ 'masterchef': dict(nome='Master Chef Hamburgueria', fonts=['Cardo', 'Montserrat'], theme='#0b0a08', accent='#f0c53d', ink='#0b0a08', fav=('MC', '#0b0a08', '#f0c53d'),
+   R=lambda u: {'WA': 'https://wa.me/5596991063780?text=' + U.quote('Olá! Vim pelo site da Master Chef e quero fazer um pedido.'), 'IG': 'https://www.instagram.com/hamburgueriamasterchefmcp/',
+                'M1': maps('Praça da Conceição, Trem, Macapá - AP'), 'M2': maps('Av. Santos Dumont, 2475, Buritizal, Macapá - AP'),
+                'SITE': '../', 'VCF': vcf('Master Chef Hamburgueria', '5596991063780', u, 'Hamburgueria em Macapá - AP · qua. a seg. 19h-1h')}),
+ 'miranda': dict(nome='Matheus Miranda Personal', fonts=['Anton', 'DM Sans'], theme='#0b1838', accent='#ff8a1f', ink='#0b1838', fav=('MM', '#0b1838', '#ff8a1f'),
+   R=lambda u: {'AG': 'https://linktr.ee/personal.matheusmiranda', 'IG': 'https://www.instagram.com/personal.matheusmiranda/',
+                'SITE': '../', 'VCF': vcf('Matheus Miranda - Personal Trainer', '', u, 'Personal trainer em Niterói - RJ · consultoria on-line e presencial')}),
 }
 
 def favicon(txt, bg, fg, out):

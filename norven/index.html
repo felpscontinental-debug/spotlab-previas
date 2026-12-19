@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06122e">
+<title>Norven Serviços Automotivos · Oficina mecânica em Blumenau</title>
+<meta name="description" content="Norven, oficina mecânica no Badenfurt, Blumenau - SC. A gente explica antes de cobrar: orçamento antes e garantia em peça e serviço. Revisão, freios, suspensão e borracharia.">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url('f/ArchivoBlack-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Regular.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Medium.woff') format('woff');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-SemiBold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Bold.woff') format('woff');font-weight:700;font-style:normal;font-display:swap}
+
+:root{--n:#06122e;--n2:#0b1d47;--b:#2f6bff;--b2:#1f4fd6;--wh:#ffffff;--g:#eef2fa;--mu:#9aa6c4;--mu2:#5b6580;--ln:#1b2b57;--d:'Archivo Black',Impact,sans-serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:var(--n)}
+body{font:400 16px/1.65 var(--s);color:var(--wh);background:var(--n);overflow-x:hidden}
+img{display:block;max-width:100%}a,button{touch-action:manipulation;color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.k{display:inline-block;font:700 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--b);background:rgba(47,107,255,.12);padding:8px 12px;border-radius:8px}
+h2{font:400 clamp(30px,7vw,54px)/1.04 var(--d);letter-spacing:-.01em;margin:16px 0 12px;text-transform:uppercase}
+h2 span{color:var(--b)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 26px;border-radius:14px;font:700 15px/1 var(--s)}
+.btn.b{background:var(--b);color:#fff;box-shadow:0 12px 30px rgba(47,107,255,.35)}.btn.o{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35);color:#fff}
+.btn:active{transform:translateY(1px)}
+.nav{position:sticky;top:0;z-index:40;background:var(--n);padding:calc(12px + env(safe-area-inset-top)) 0 12px;border-bottom:1px solid var(--ln)}
+.nav .w{display:flex;align-items:center;gap:12px}
+.nav .lg img{height:30px;width:auto}
+.nav nav{margin-left:auto;display:flex}.nav nav a{font:600 14px var(--s);padding:10px 14px;color:var(--mu)}
+.nav .btn{height:44px;padding:0 18px;font-size:14px}
+@media(max-width:880px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+.hero{position:relative;overflow:hidden;padding:36px 0 70px;background:radial-gradient(900px 500px at 85% 10%,rgba(47,107,255,.35),transparent 60%),var(--n)}
+.hero .gr{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.hero h1{font:400 clamp(42px,11vw,92px)/.95 var(--d);text-transform:uppercase;letter-spacing:-.01em;margin:16px 0 16px}
+.hero h1 span{color:var(--b)}
+.hero p{font-size:18px;color:#c9d2ea;max-width:480px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero .ck{display:flex;gap:16px;flex-wrap:wrap;margin-top:22px;font:600 14px var(--s);color:#c9d2ea}.hero .ck span:before{content:"✓ ";color:var(--b)}
+.hero .ph{position:relative}.hero .ph img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:22px;border:1px solid var(--ln)}
+.hero .ph .st{position:absolute;left:14px;bottom:-18px;background:var(--b);color:#fff;border-radius:14px;padding:12px 16px;font:400 15px var(--d);text-transform:uppercase;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+@media(min-width:900px){.hero .gr{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px}.hero{padding:70px 0 110px}}
+.lt{background:var(--g);color:var(--n)}
+.sec{padding:80px 0}
+.lt h2{color:var(--n)}.lt .k{background:rgba(47,107,255,.1)}
+.sv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.sv div{background:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(6,18,46,.06);min-width:0}
+.sv i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--n);color:#fff;font-style:normal;font-size:20px}
+.sv h3{font:400 18px/1.2 var(--d);text-transform:uppercase;margin:14px 0 4px}.sv p{color:var(--mu2);font-size:14px}
+@media(min-width:860px){.sv{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pr .gr{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.pr ol{list-style:none;counter-reset:n;margin-top:22px}
+.pr li{counter-increment:n;position:relative;padding:16px 0 16px 60px;border-bottom:1px solid var(--ln);color:#c9d2ea}.pr li b{display:block;color:#fff;font-size:17px}
+.pr li:before{content:counter(n);position:absolute;left:0;top:16px;width:42px;height:42px;border-radius:12px;background:var(--b);display:grid;place-items:center;font:400 18px var(--d)}
+.pr .im{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pr .im img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}.pr .im img:last-child{margin-top:34px}
+@media(min-width:900px){.pr .gr{grid-template-columns:1fr 1fr;gap:70px}}
+.gl{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:28px}
+.gl img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+@media(min-width:760px){.gl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.lc .gr{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:stretch;margin-top:26px}
+.lc .box{background:var(--n2);border:1px solid var(--ln);border-radius:22px;padding:26px}
+.lc .box h3{font:400 22px var(--d);text-transform:uppercase;margin-bottom:8px}.lc .box p{color:#c9d2ea;margin-bottom:18px}
+.lc iframe{width:100%;height:320px;border:0;border-radius:22px;filter:grayscale(.2)}
+@media(min-width:860px){.lc .gr{grid-template-columns:.9fr 1.1fr}}
+.ft{text-align:center;color:var(--mu);font-size:13px;padding:30px 20px calc(100px + env(safe-area-inset-bottom));border-top:1px solid var(--ln)}.ft b{color:#fff}.ft a{color:var(--b);font-weight:600}
+.bar{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:none}.bar .btn{width:100%}
+@media(max-width:700px){.bar{display:block}}
+@media(max-height:520px) and (max-width:1024px){.bar{display:none}}
+.pv{pointer-events:none;bottom:auto!important;top:calc(76px + env(safe-area-inset-top))!important;font-size:11px!important}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+<meta name="robots" content="noindex, nofollow">
+<style>.pv{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;background:rgba(10,10,10,.88);color:#eee;font:600 12px/1 system-ui,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}.pv b{color:#2f6bff}#expirou{position:fixed;inset:0;z-index:99;background:rgba(12,12,12,.95);backdrop-filter:blur(10px);display:grid;place-items:center;padding:24px;color:#fff;text-align:center;font-family:system-ui,sans-serif}#expirou div{max-width:420px}#expirou h2{font-size:38px;margin:0 0 14px;color:#2f6bff}#expirou p{color:#ccc;margin:0 0 24px;line-height:1.55}#expirou a{display:inline-block;background:#2f6bff;color:#fff;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none}body.trava{user-select:none;-webkit-user-select:none}</style>
+</head>
+<body>
+<header class="nav"><div class="w"><a href="#" class="lg"><img src="img/logo.webp" alt="Norven Serviços Automotivos"></a><nav><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#local">Localização</a></nav><a class="btn b" href="https://w.app/norven" target="_blank" rel="noopener">Orçamento</a></div></header>
+
+<section class="hero"><div class="w gr">
+ <div><span class="k rv">Oficina mecânica · Blumenau - SC</span>
+  <h1 class="rv">A gente explica <span>antes de cobrar.</span></h1>
+  <p class="rv">Revisão, freios, suspensão e borracharia no Badenfurt, com orçamento antes do serviço e garantia em peça e serviço.</p>
+  <div class="cta rv"><a class="btn b" href="https://w.app/norven" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a class="btn o" href="#local">Como chegar</a></div>
+  <div class="ck rv"><span>Orçamento antes</span><span>Garantia em peça e serviço</span></div></div>
+ <div class="ph rv"><img src="img/elevador.webp" alt="Mecânico da Norven trabalhando sob carro no elevador"><span class="st">Badenfurt · Blumenau</span></div>
+</div></section>
+
+<section class="sec lt" id="servicos"><div class="w">
+ <span class="k rv">Serviços</span><h2 class="rv">Tudo pro seu carro <span>rodar tranquilo.</span></h2>
+ <div class="sv">
+  <div class="rv"><i>🔧</i><h3>Revisão</h3><p>Manutenção preventiva antes da estrada.</p></div>
+  <div class="rv"><i>🛑</i><h3>Freios</h3><p>Diagnóstico e manutenção do sistema de freio.</p></div>
+  <div class="rv"><i>🚗</i><h3>Suspensão</h3><p>Diagnóstico e manutenção da suspensão.</p></div>
+  <div class="rv"><i>🛞</i><h3>Borracharia</h3><p>Pneus e reparos no mesmo lugar.</p></div>
+ </div>
+</div></section>
+
+<section class="sec pr" id="como"><div class="w gr">
+ <div class="im rv"><img src="img/pneu.webp" alt="Mecânico da Norven segurando pneu" loading="lazy"><img src="img/oficina.webp" alt="Serviço por baixo do carro na Norven" loading="lazy"></div>
+ <div><span class="k rv">Como funciona</span><h2 class="rv">Sem surpresa <span>na conta.</span></h2>
+  <ol class="rv"><li><b>Você chama no WhatsApp</b>Conta o que o carro está fazendo.</li><li><b>A gente avalia e explica</b>Você entende o problema e recebe o orçamento antes.</li><li><b>Serviço com garantia</b>Garantia em peça e serviço.</li></ol>
+  <a class="btn b rv" style="margin-top:26px" href="https://w.app/norven" target="_blank" rel="noopener">Falar com a Norven</a></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <span class="k rv">Na oficina</span><h2 class="rv">Estrutura <span>completa.</span></h2>
+ <div class="gl rv"><img src="img/natal.webp" alt="Oficina Norven decorada para o Natal" loading="lazy"><img src="img/pneu2.webp" alt="Troca de pneu na Norven" loading="lazy"><img src="img/elevador2.webp" alt="Serviço de suspensão no elevador" loading="lazy"></div>
+</div></section>
+
+<section class="sec lc" id="local" style="padding-top:0"><div class="w">
+ <span class="k rv">Localização</span><h2 class="rv">Venha <span>até a gente.</span></h2>
+ <div class="gr">
+  <div class="box rv"><h3>Norven</h3><p>Rua Arnold Hemmer, 687<br>Badenfurt · Blumenau - SC</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn b" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Arnold%20Hemmer%2C%20687%2C%20Badenfurt%2C%20Blumenau%20-%20SC" target="_blank" rel="noopener">Abrir no mapa</a><a class="btn o" href="https://w.app/norven" target="_blank" rel="noopener">WhatsApp</a></div></div>
+  <iframe class="rv" src="https://www.google.com/maps?q=Rua%20Arnold%20Hemmer%2C%20687%2C%20Badenfurt%2C%20Blumenau%20-%20SC&amp;output=embed" loading="lazy" title="Mapa da Norven" referrerpolicy="no-referrer-when-downgrade"></iframe>
+ </div>
+</div></section>
+<footer class="ft">© Norven Serviços Automotivos · Blumenau - SC · <a href="https://www.instagram.com/norven_servicosautomotivos/" target="_blank" rel="noopener">@norven_servicosautomotivos</a><br><a href="cartao/">Cartão virtual</a> · Site por <b>Spotlab</b> · Studio digital</footer>
+<div class="bar"><a class="btn b" href="https://w.app/norven" target="_blank" rel="noopener">Pedir orçamento</a></div>
+<script>(function(){var e=document.querySelectorAll('.rv');if('IntersectionObserver'in window){var o=new IntersectionObserver(function(x){x.forEach(function(i){if(i.isIntersecting){i.target.classList.add('on');o.unobserve(i.target)}})},{rootMargin:'0px 0px -6% 0px'});e.forEach(function(i){o.observe(i)})}else e.forEach(function(i){i.classList.add('on')})})();</script>
+<div class="pv">Prévia exclusiva Spotlab · válida até <b>02/01</b></div>
+<script>(function(){var fim=new Date('2027-01-02T23:59:00-03:00').getTime();document.body.classList.add('trava');document.addEventListener('contextmenu',function(e){e.preventDefault()});if(Date.now()>fim){document.body.insertAdjacentHTML('beforeend','<div id="expirou"><div><h2>Esta prévia expirou</h2><p>Esta prévia foi criada pela Spotlab e ficou disponível por tempo limitado. Fale com a gente para liberar a versão final.</p><a href="https://wa.me/5511943055459?text=Ol%C3%A1%21%20Quero%20liberar%20o%20site%20de%20Norven%20Servi%C3%A7os%20Automotivos.">Falar com a Spotlab</a></div></div>');document.documentElement.style.overflow='hidden'}})();</script>
+</body>
+</html>
