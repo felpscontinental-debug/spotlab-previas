@@ -34,11 +34,11 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-15 | @seupimentabarbearia | Seu Pimenta Barbearia | Cuiabá/MT | barbearia | pimenta | followup (18/12)
 2026-12-15 | @hamburgueriaseujorge | Seu Jorge Burger | Teresina/PI | hamburgueria | jorge | followup (18/12)
 2026-12-15 | @beautyessence.spa | Beauty Essence Spa | São Luís/MA | estética | essence | followup (18/12) · só resposta automática com WhatsApp (98) 98334-9879
-2026-12-16 | @nycollysantosnails | Nicolly Santos Nail Designer | São Bernardo do Campo/SP (ABC) | nail designer | nycolly | enviado
-2026-12-16 | @hamburgueriadobebel | Hamburgueria do Bebel | São Caetano do Sul/SP (ABC) | hamburgueria | bebel | enviado
+2026-12-16 | @nycollysantosnails | Nicolly Santos Nail Designer | São Bernardo do Campo/SP (ABC) | nail designer | nycolly | followup (19/12)
+2026-12-16 | @hamburgueriadobebel | Hamburgueria do Bebel | São Caetano do Sul/SP (ABC) | hamburgueria | bebel | followup (19/12)
 2026-12-16 | @pets.jp | Pets Clínica & Pet Shop | João Pessoa/PB | pet shop/banho e tosa | pets | enviado · não recebeu ("Essa conta não pode receber sua mensagem"), sem follow-up
-2026-12-16 | @koviltattoo | Kovil Tattoo Studio | Caxias do Sul/RS | estúdio de tatuagem | kovil | enviado
-2026-12-16 | @alfa_barbearia10 | Alfa Barbearia | Palmas/TO | barbearia | alfa | enviado
+2026-12-16 | @koviltattoo | Kovil Tattoo Studio | Caxias do Sul/RS | estúdio de tatuagem | kovil | followup (19/12)
+2026-12-16 | @alfa_barbearia10 | Alfa Barbearia | Palmas/TO | barbearia | alfa | followup (19/12)
 2026-12-16 | @cirolarestaurantejf | Cirola Restaurante | Juiz de Fora/MG | restaurante | cirola | enviado · não recebeu ("Essa conta não pode receber sua mensagem"), sem follow-up
 
 2026-12-18 | @clinica.orquidea | Clínica Orquídea | Diadema/SP (ABC) | dentista | orquidea | enviado
@@ -46,6 +46,12 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-18 | @vilaburg | Vila Burguer | Porto Velho/RO | hamburgueria | vila | enviado · não recebeu ("Essa conta não pode receber sua mensagem"), sem follow-up
 2026-12-18 | @brodinhospet | Brodinhos Pet | Campina Grande/PB | pet shop | brodinhos | enviado
 2026-12-18 | @jacke.leitte | Jacke Leitte Tattoo | Sorocaba/SP | estúdio de tatuagem | jacke | enviado
+
+2026-12-19 | @barbeariadoncarvalho | Barbearia Don Carvalho | Mauá/SP (ABC) | barbearia | doncarvalho | enviado
+2026-12-19 | @nail.byclaudia | Nail by Claudia | Brasília/DF (Samambaia Norte) | nail designer | claudia | enviado
+2026-12-19 | @norven_servicosautomotivos | Norven Serviços Automotivos | Blumenau/SC | oficina mecânica | norven | enviado
+2026-12-19 | @hamburgueriamasterchefmcp | Master Chef Hamburgueria | Macapá/AP | hamburgueria | masterchef | enviado
+2026-12-19 | @personal.matheusmiranda | Matheus Miranda Personal | Niterói/RJ | personal trainer | miranda | enviado
 
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
