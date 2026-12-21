@@ -325,16 +325,20 @@ const FERR_IA=[
     run(i){
       const de=i.de, ate=i.ate; if(!de||!ate||ate<de) return {erro:'Período inválido'};
       const dIni=new Date(de+'T00:00:00'), dFim=new Date(ate+'T23:59:59'); const diasPer=Math.max(1,Math.round((dFim-dIni)/864e5));
+      const OK=['confirmada','retirada','concluida'];
       const noPer=state.bookings.filter(b=>(b.dataInicio||'').slice(0,10)>=de && (b.dataInicio||'').slice(0,10)<=ate);
-      const validas=noPer.filter(b=>b.status!=='cancelada');
+      const validas=noPer.filter(b=>OK.includes(b.status));
+      const pendentesPer=noPer.filter(b=>b.status==='pendente');
       const fat=validas.reduce((s,b)=>s+(parseFloat(b.valor)||0),0);
       const porCarro={};
-      state.bookings.filter(b=>b.status!=='cancelada').forEach(b=>{
-        diasDoPeriodo(b.dataInicio,b.dataFim).forEach(d=>{ if(d>=de && d<=ate){ (porCarro[b.carId]=porCarro[b.carId]||{dias:0,receita:0}).dias++; } });
-        if((b.dataInicio||'').slice(0,10)>=de && (b.dataInicio||'').slice(0,10)<=ate) (porCarro[b.carId]=porCarro[b.carId]||{dias:0,receita:0}).receita+=parseFloat(b.valor)||0;
+      const pc=id=>(porCarro[id]=porCarro[id]||{dias:new Set(),receita:0});
+      state.bookings.filter(b=>OK.includes(b.status)).forEach(b=>{
+        diasDoPeriodo(b.dataInicio,b.dataFim).forEach(d=>{ if(d>=de && d<=ate) pc(b.carId).dias.add(d); });
+        if((b.dataInicio||'').slice(0,10)>=de && (b.dataInicio||'').slice(0,10)<=ate) pc(b.carId).receita+=parseFloat(b.valor)||0;
       });
+      Object.values(porCarro).forEach(v=>v.dias=v.dias.size);
       const carros=state.cars.map(c=>({carro:carTxt(c), dias_alugado:(porCarro[c.id]||{}).dias||0, ocupacao_pct:Math.round(((porCarro[c.id]||{}).dias||0)/diasPer*100), receita:Math.round(((porCarro[c.id]||{}).receita||0)*100)/100})).sort((a,b)=>b.receita-a.receita);
-      const out={ periodo:{de,ate,dias:diasPer}, reservas:noPer.length, canceladas:noPer.length-validas.length, faturamento_reservas:Math.round(fat*100)/100, ticket_medio:validas.length?Math.round(fat/validas.length*100)/100:0,
+      const out={ periodo:{de,ate,dias:diasPer}, reservas:validas.length, pendentes:pendentesPer.length, canceladas:noPer.filter(b=>b.status==='cancelada').length, faturamento_reservas:Math.round(fat*100)/100, ticket_medio:validas.length?Math.round(fat/validas.length*100)/100:0,
         pagas:validas.filter(b=>b.pago).length, a_receber:Math.round(validas.filter(b=>!b.pago).reduce((s,b)=>s+(parseFloat(b.valor)||0),0)*100)/100,
         ocupacao_media_pct: carros.length?Math.round(carros.reduce((s,c)=>s+c.ocupacao_pct,0)/carros.length):0, por_carro:carros,
         por_tipo:['diario','semanal','mensal'].map(t=>({tipo:t,qtd:validas.filter(b=>(b.tipoContrato||'diario')===t).length})) };
