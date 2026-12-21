@@ -398,7 +398,7 @@ function htmlIA(){
       ${semChave?'<div class="ia-aviso">Falta ligar a IA: cadastre a chave <b>ANTHROPIC_API_KEY</b> no Netlify (Project configuration → Environment variables) e faça um novo deploy.</div>':''}
       <div class="ia-chat" id="ia-chat-adm"></div>
       <div class="ia-sug">${SUG_IA.map(s=>`<button onclick="iaPerg('adm',this.textContent)">${esc(s)}</button>`).join('')}</div>
-      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('adm')"><textarea id="ia-in-adm" rows="1" placeholder="Ex.: tem carro livre sexta?" oninput="iaDraft('adm',this)" onkeydown="iaKey(event,'adm')">${esc(rascunho.adm||'')}</textarea><button type="button" class="ia-mic" id="ia-mic-adm" onclick="iaMic('adm')" aria-label="Falar">${icone('mic',20)}</button><button id="ia-send-adm" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
+      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('adm')"><textarea id="ia-in-adm" rows="1" placeholder="Escreva ou fale…" oninput="iaDraft('adm',this)" onkeydown="iaKey(event,'adm')">${esc(rascunho.adm||'')}</textarea><button type="button" class="ia-mic" id="ia-mic-adm" onclick="iaMic('adm')" aria-label="Falar">${icone('mic',20)}</button><button id="ia-send-adm" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
     </div>
     <div class="ia-card ia-mem">
       <h3>O que eu já aprendi</h3>
@@ -606,7 +606,7 @@ function htmlMidias(){
       ${semChave?'<div class="ia-aviso">Falta ligar a IA: cadastre a chave <b>ANTHROPIC_API_KEY</b> no Netlify.</div>':''}
       <div class="ia-chat" id="ia-chat-mid" style="height:min(52vh,480px)"></div>
       <div class="ia-sug">${SUG_MID.map(s=>`<button onclick="iaPerg('mid',this.textContent)">${esc(s)}</button>`).join('')}</div>
-      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('mid')"><textarea id="ia-in-mid" rows="1" placeholder="Ex.: story do Polo para o Natal" oninput="iaDraft('mid',this)" onkeydown="iaKey(event,'mid')">${esc(rascunho.mid||'')}</textarea><button type="button" class="ia-mic" id="ia-mic-mid" onclick="iaMic('mid')" aria-label="Falar">${icone('mic',20)}</button><button id="ia-send-mid" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
+      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('mid')"><textarea id="ia-in-mid" rows="1" placeholder="Peça um story ou post…" oninput="iaDraft('mid',this)" onkeydown="iaKey(event,'mid')">${esc(rascunho.mid||'')}</textarea><button type="button" class="ia-mic" id="ia-mic-mid" onclick="iaMic('mid')" aria-label="Falar">${icone('mic',20)}</button><button id="ia-send-mid" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
     </div>
   </div>`;
 }
