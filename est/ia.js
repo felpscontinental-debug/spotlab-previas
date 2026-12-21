@@ -160,8 +160,12 @@ function novoChat(cfg){
       this.ocupado=true; this.status=''; this.rolar=true; this.desenhar();
       try{
         await carregarMemoria();
+        // o "pensamento" da IA fica preso ao texto de sistema daquela rodada: tira os antigos
+        const semPensar=m=> (m.role==='assistant' && Array.isArray(m.content)) ? {...m, content:m.content.filter(b=>b.type!=='thinking'&&b.type!=='redacted_thinking')} : m;
+        this.conv=this.conv.map(semPensar).filter(m=>!(Array.isArray(m.content)&&!m.content.length));
+        const sistema=cfg.sistema();
         for(let passo=0; passo<10; passo++){
-          const r=await chamarIA({ system:cfg.sistema(), messages:this.conv, tools:cfg.ferramentas.map(f=>({name:f.name,description:f.description,input_schema:f.input_schema})), max_tokens:1800 });
+          const r=await chamarIA({ system:sistema, messages:this.conv, tools:cfg.ferramentas.map(f=>({name:f.name,description:f.description,input_schema:f.input_schema})), max_tokens:1800 });
           const blocos=r.content||[];
           this.conv.push({role:'assistant',content:blocos});
           const usos=blocos.filter(b=>b.type==='tool_use');
@@ -186,6 +190,7 @@ function novoChat(cfg){
         while(this.conv.length && this.conv[this.conv.length-1].role!=='user') this.conv.pop();
         if(this.conv.length) this.conv.pop();
       }
+      this.conv=this.conv.map(m=> (m.role==='assistant' && Array.isArray(m.content)) ? {...m, content:m.content.filter(b=>b.type!=='thinking'&&b.type!=='redacted_thinking')} : m).filter(m=>!(Array.isArray(m.content)&&!m.content.length));
       this.ocupado=false; this.status=''; this.guardar(); this.desenhar();
       if(cfg.depois) cfg.depois();
     }
