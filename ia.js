@@ -387,7 +387,7 @@ function htmlIA(){
       ${semChave?'<div class="ia-aviso">Falta ligar a IA: cadastre a chave <b>ANTHROPIC_API_KEY</b> no Netlify (Project configuration → Environment variables) e faça um novo deploy.</div>':''}
       <div class="ia-chat" id="ia-chat-adm"></div>
       <div class="ia-sug">${SUG_IA.map(s=>`<button onclick="iaPerg('adm',this.textContent)">${esc(s)}</button>`).join('')}</div>
-      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('adm')"><textarea id="ia-in-adm" rows="1" placeholder="Ex.: agenda o Polo pro João, 11 98888-7777, de sexta 9h a domingo 18h" oninput="iaDraft('adm',this)" onkeydown="iaKey(event,'adm')">${esc(rascunho.adm||'')}</textarea><button id="ia-send-adm" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
+      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('adm')"><textarea id="ia-in-adm" rows="1" placeholder="Ex.: tem carro livre sexta?" oninput="iaDraft('adm',this)" onkeydown="iaKey(event,'adm')">${esc(rascunho.adm||'')}</textarea><button id="ia-send-adm" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
     </div>
     <div class="ia-card ia-mem">
       <h3>O que eu já aprendi</h3>
@@ -631,6 +631,7 @@ function depoisRender(){
   if(state.adminTab==='ia'){ chatIA.rolar=true; chatIA.desenhar(); if(!memoria) carregarMemoria().then(()=>{ if(state.adminTab==='ia') render(); }); }
   if(state.adminTab==='midias'){ ouvirMidias(); atualizarMidias(); chatMid.rolar=true; chatMid.desenhar(); if(!memoria) carregarMemoria(); }
 }
+window.__spotlabIA={FERR_IA,FERR_MID,desenharArte,sistemaIA};
 // se a página já estiver aberta no admin quando este arquivo carregar
 try{ if(!state.loading) render(); }catch(e){}
 })();
