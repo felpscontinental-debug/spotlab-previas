@@ -3,7 +3,7 @@
    A IA passa pela função /.netlify/functions/ia (a chave fica lá). */
 (function(){
 'use strict';
-if(typeof S==='undefined' || typeof ICON==='undefined') return;
+if(!/^\/admin/.test(location.pathname) || typeof S==='undefined' || typeof ICON==='undefined') return;
 const FN='/.netlify/functions/ia';
 const WHATS='(11) 99915-9038';
 const SITE='continentalequipamentosestetica.netlify.app';
@@ -526,9 +526,26 @@ window.iaEnviar=function(k){ const el=document.getElementById('ia-in-'+k); const
 window.iaPerg=function(k,t){ CH[k].perguntar(t); };
 let rTimer=null;
 function agendarRender(){ clearTimeout(rTimer); rTimer=setTimeout(()=>{ if(S.tab!=='ia' && S.tab!=='midias') render(); },300); }
-window.vIA=htmlIA; window.vMidias=htmlMidias;
 const _render=render;
-render=function(){ _render.apply(this, arguments); try{ depoisRender(); }catch(e){ console.error(e); } };
+const NOSSAS=[['ia','Secretária IA'],['midias','Mídias']];
+render=function(){
+  const nossa=NOSSAS.some(a=>a[0]===S.tab) && S.access!=='login';
+  const tab=S.tab;
+  if(nossa) S.tab='reservas';
+  try{ _render.apply(this, arguments); } finally { if(nossa) S.tab=tab; }
+  try{
+    const nav=document.querySelector('nav.nav');
+    if(nav && !nav.querySelector('[data-ia]')){
+      NOSSAS.forEach(([id,l])=>nav.insertAdjacentHTML('beforeend','<button data-ia="'+id+'" onclick="irPara(\''+id+'\')">'+svg(ICON[id])+l+'</button>'));
+    }
+    if(nossa && nav){
+      nav.querySelectorAll('button').forEach(b=>{ const on=b.dataset.ia===tab; b.classList.toggle('on',on); if(on) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
+      const main=document.querySelector('main.main');
+      if(main) main.innerHTML=(window.vAvisos?vAvisos():'')+(tab==='ia'?htmlIA():htmlMidias());
+    }
+    depoisRender();
+  }catch(e){ console.error(e); }
+};
 function depoisRender(){
   if(S.access==='login') return;
   [chatIA,chatMid].forEach(ch=>{ if(ch.uidCarregado!==U().uid) ch.carregar(); });
