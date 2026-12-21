@@ -14,6 +14,8 @@ const PASTAS=[['stories','Stories'],['feed','Feed'],['videos','Vídeos'],['mater
 ICONES_SVG.spark='<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>';
 ICONES_SVG.image='<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>';
 ICONES_SVG.send='<path d="M5 12h13M13 6l6 6-6 6"/>';
+ICONES_SVG.mic='<path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3"/>';
+ICONES_SVG.voz='<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a3.5 3.5 0 0 1 0 6M18.5 6.5a7 7 0 0 1 0 11"/>';
 ICONES_SVG.upload='<path d="M12 16V4M7 9l5-5 5 5M4 20h16"/>';
 NAV_ADMIN.push({ id:'secretaria', rotulo:'Secretária IA', icone:'spark', subs:[['ia','Secretária IA','spark']] });
 NAV_ADMIN.push({ id:'midias', rotulo:'Mídias', icone:'image', subs:[['midias','Mídias digitais','image']] });
@@ -83,7 +85,12 @@ css.textContent=`
 .md-prog i{display:block;height:100%;background:var(--amber);width:0;transition:width .2s}
 body.ia-lock{overflow:hidden}
 @media (min-width:1100px){.ia-wrap.two{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);max-width:1400px}}
-@media (prefers-reduced-motion:reduce){.ia-dots span{animation:none}}
+.ia-form .ia-mic{background:var(--gray-bg);color:var(--ink)}
+.ia-form .ia-mic.rec{background:#E5484D;color:#fff;animation:iaRec 1.2s infinite}
+@keyframes iaRec{0%,100%{box-shadow:0 0 0 0 rgba(229,72,77,.45)}50%{box-shadow:0 0 0 9px rgba(229,72,77,0)}}
+.ia-voz{margin-left:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;width:36px;height:36px;display:grid;place-items:center;flex:none;opacity:.7;touch-action:manipulation}
+.ia-voz.on{background:rgba(255,255,255,.2);opacity:1}
+@media (prefers-reduced-motion:reduce){.ia-dots span{animation:none}.ia-form .ia-mic.rec{animation:none}}
 `;
 document.head.appendChild(css);
 
@@ -183,7 +190,7 @@ function novoChat(cfg){
           this.conv.push({role:'assistant',content:blocos});
           const usos=blocos.filter(b=>b.type==='tool_use');
           const txt=blocos.filter(b=>b.type==='text').map(b=>b.text).join('\n').trim();
-          if(!usos.length){ if(txt) this.hist.push({r:'a',t:txt}); break; }
+          if(!usos.length){ if(txt){ this.hist.push({r:'a',t:txt}); falar(txt); } break; }
           if(txt) this.hist.push({r:'a',t:txt});
           const resultados=[];
           for(const u of usos){
@@ -387,11 +394,11 @@ function htmlIA(){
   const mem=memoria||[];
   return `<div class="ia-wrap two">
     <div class="ia-card">
-      <div class="ia-head"><div class="av">${icone('spark',22)}</div><div><b>Secretária IA</b><small>Reservas, frota, clientes e relatórios</small></div><span class="on"><i></i>online</span></div>
+      <div class="ia-head"><div class="av">${icone('spark',22)}</div><div><b>Secretária IA</b><small>Reservas, frota, clientes e relatórios</small></div><span class="on"><i></i>online</span><button type="button" class="ia-voz${vozLigada()?' on':''}" onclick="iaVoz()" aria-label="Responder em voz" title="Responder em voz">${icone('voz',18)}</button></div>
       ${semChave?'<div class="ia-aviso">Falta ligar a IA: cadastre a chave <b>ANTHROPIC_API_KEY</b> no Netlify (Project configuration → Environment variables) e faça um novo deploy.</div>':''}
       <div class="ia-chat" id="ia-chat-adm"></div>
       <div class="ia-sug">${SUG_IA.map(s=>`<button onclick="iaPerg('adm',this.textContent)">${esc(s)}</button>`).join('')}</div>
-      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('adm')"><textarea id="ia-in-adm" rows="1" placeholder="Ex.: tem carro livre sexta?" oninput="iaDraft('adm',this)" onkeydown="iaKey(event,'adm')">${esc(rascunho.adm||'')}</textarea><button id="ia-send-adm" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
+      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('adm')"><textarea id="ia-in-adm" rows="1" placeholder="Ex.: tem carro livre sexta?" oninput="iaDraft('adm',this)" onkeydown="iaKey(event,'adm')">${esc(rascunho.adm||'')}</textarea><button type="button" class="ia-mic" id="ia-mic-adm" onclick="iaMic('adm')" aria-label="Falar">${icone('mic',20)}</button><button id="ia-send-adm" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
     </div>
     <div class="ia-card ia-mem">
       <h3>O que eu já aprendi</h3>
@@ -595,11 +602,11 @@ function htmlMidias(){
       <div class="md-ped" id="md-ped"></div>
     </div>
     <div class="ia-card">
-      <div class="ia-head"><div class="av">${icone('image',22)}</div><div><b>Pedir mídia</b><small>Story, post ou vídeo com as fotos dos Materiais</small></div><span class="on"><i></i>online</span></div>
+      <div class="ia-head"><div class="av">${icone('image',22)}</div><div><b>Pedir mídia</b><small>Story, post ou vídeo com as fotos dos Materiais</small></div><span class="on"><i></i>online</span><button type="button" class="ia-voz${vozLigada()?' on':''}" onclick="iaVoz()" aria-label="Responder em voz" title="Responder em voz">${icone('voz',18)}</button></div>
       ${semChave?'<div class="ia-aviso">Falta ligar a IA: cadastre a chave <b>ANTHROPIC_API_KEY</b> no Netlify.</div>':''}
       <div class="ia-chat" id="ia-chat-mid" style="height:min(52vh,480px)"></div>
       <div class="ia-sug">${SUG_MID.map(s=>`<button onclick="iaPerg('mid',this.textContent)">${esc(s)}</button>`).join('')}</div>
-      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('mid')"><textarea id="ia-in-mid" rows="1" placeholder="Ex.: story do Polo para o Natal" oninput="iaDraft('mid',this)" onkeydown="iaKey(event,'mid')">${esc(rascunho.mid||'')}</textarea><button id="ia-send-mid" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
+      <form class="ia-form" onsubmit="event.preventDefault();iaEnviar('mid')"><textarea id="ia-in-mid" rows="1" placeholder="Ex.: story do Polo para o Natal" oninput="iaDraft('mid',this)" onkeydown="iaKey(event,'mid')">${esc(rascunho.mid||'')}</textarea><button type="button" class="ia-mic" id="ia-mic-mid" onclick="iaMic('mid')" aria-label="Falar">${icone('mic',20)}</button><button id="ia-send-mid" type="submit" aria-label="Enviar">${icone('send',20)}</button></form>
     </div>
   </div>`;
 }
@@ -619,6 +626,31 @@ function atualizarMidias(){
   const ab=pedidos.slice().sort((a,b)=>(b.em||'').localeCompare(a.em||'')).slice(0,8);
   pe.innerHTML= ab.length ? '<h3 style="font-size:14px;margin:8px 0 4px">Pedidos para a Spotlab</h3><ul>'+ab.map(p=>`<li><span>${esc(p.descricao)}<br><span class="muted" style="font-size:12px">${esc(p.por||'')} · ${esc((p.em||'').slice(0,10).split('-').reverse().join('/'))}</span></span><span class="md-st ${p.status==='feito'?'ok':''}">${p.status==='feito'?'Pronto':'Em produção'}</span></li>`).join('')+'</ul>' : '';
 }
+
+
+/* ---------- voz: falar com a secretária e ouvir a resposta ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let rec=null, gravando=null;
+function vozLigada(){ try{ return localStorage.getItem('ia-voz')==='1'; }catch(e){ return false; } }
+window.iaVoz=function(){ try{ localStorage.setItem('ia-voz', vozLigada()?'0':'1'); }catch(e){} document.querySelectorAll('.ia-voz').forEach(b=>b.classList.toggle('on',vozLigada())); if(!vozLigada() && window.speechSynthesis) speechSynthesis.cancel(); else if(window.speechSynthesis){ const u=new SpeechSynthesisUtterance('Pronto, vou responder em voz.'); u.lang='pt-BR'; speechSynthesis.speak(u); } };
+function falar(t){
+  if(!vozLigada() || !window.speechSynthesis) return;
+  const limpo=String(t).replace(/\*\*/g,'').replace(/https?:\/\/\S+/g,'').replace(/[•\-–]\s/g,'').slice(0,900);
+  try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(limpo); u.lang='pt-BR'; u.rate=1.05; const v=speechSynthesis.getVoices().find(v=>/pt[-_]BR/i.test(v.lang)); if(v) u.voice=v; speechSynthesis.speak(u); }catch(e){}
+}
+function micBtn(k){ const b=document.getElementById('ia-mic-'+k); if(b) b.classList.toggle('rec', gravando===k); }
+window.iaMic=function(k){
+  if(!SR){ CH[k].hist.push({r:'s',t:'Este navegador não tem ditado por voz. No iPhone use o Safari; no Android e no computador, o Chrome. Dá também para usar o microfone do teclado do celular.'}); CH[k].desenhar(); return; }
+  if(gravando){ try{ rec.stop(); }catch(e){} return; }
+  if(window.speechSynthesis) speechSynthesis.cancel();
+  const el=document.getElementById('ia-in-'+k); const base=el?el.value.trim():'';
+  rec=new SR(); rec.lang='pt-BR'; rec.interimResults=true; rec.continuous=false; rec.maxAlternatives=1;
+  let ouvido='';
+  rec.onresult=e=>{ let t=''; for(let i=0;i<e.results.length;i++) t+=e.results[i][0].transcript; ouvido=t; const x=document.getElementById('ia-in-'+k); if(x){ x.value=(base?base+' ':'')+t; iaDraft(k,x); } };
+  rec.onerror=e=>{ if(e.error==='not-allowed'||e.error==='service-not-allowed'){ CH[k].hist.push({r:'s',t:'Libere o microfone para este site nas permissões do navegador e toque de novo.'}); CH[k].desenhar(); } };
+  rec.onend=()=>{ gravando=null; micBtn(k); const x=document.getElementById('ia-in-'+k); if(ouvido.trim() && x && x.value.trim()) iaEnviar(k); };
+  try{ rec.start(); gravando=k; micBtn(k); }catch(e){ gravando=null; micBtn(k); }
+};
 
 /* ---------- ligação com a tela ---------- */
 const rascunho={adm:'',mid:''};
