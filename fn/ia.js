@@ -1,9 +1,9 @@
 // Netlify Function — ponte entre o painel da Continental Locação e a IA (Anthropic).
 // A chave fica só aqui no servidor: Netlify → Project configuration → Environment variables → ANTHROPIC_API_KEY
-// Só aceita quem está logado no painel (token do Firebase Auth do projeto continental-loc).
+// Só aceita quem está logado no painel (token do Firebase Auth dos projetos continental-loc / continental-estetica).
 const { webcrypto } = require('crypto');
 const subtle = webcrypto.subtle;
-const PROJETO = 'continental-loc';
+const PROJETOS = (process.env.FIREBASE_PROJETOS || 'continental-loc,continental-estetica').split(',').map(x => x.trim());
 const JWKS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
 let cache = { t: 0, keys: null };
 
@@ -26,7 +26,7 @@ async function verificar(tok) {
   const key = await subtle.importKey('jwk', k, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
   const ok = await subtle.verify('RSASSA-PKCS1-v1_5', key, b64u(p[2]), new TextEncoder().encode(p[0] + '.' + p[1]));
   const agora = Date.now() / 1000;
-  if (!ok || pl.aud !== PROJETO || pl.iss !== 'https://securetoken.google.com/' + PROJETO || !pl.sub || pl.exp < agora || pl.iat > agora + 300) throw new Error('inválido');
+  if (!ok || !PROJETOS.includes(pl.aud) || pl.iss !== 'https://securetoken.google.com/' + pl.aud || !pl.sub || pl.exp < agora || pl.iat > agora + 300) throw new Error('inválido');
   return pl;
 }
 
