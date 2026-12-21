@@ -171,7 +171,9 @@ section{padding:120px 0;position:relative}
 .pc{position:relative;border-radius:20px;overflow:hidden;min-height:480px;display:flex;flex-direction:column;justify-content:flex-end;padding:36px}
 .pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
 .pc::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,19,18,.15),rgba(9,19,18,.92) 70%);z-index:-1}
-.pc{isolation:isolate;background:linear-gradient(160deg,#1d4a46,#0b1a19)}
+.pc{isolation:isolate}
+.pc.np{background:radial-gradient(120% 80% at 50% 0%,#1A5A55 0%,#0E3A37 45%,#0A1A18 100%);border:1px solid rgba(201,164,92,.35);min-height:380px}
+.pc.np img.sm{position:absolute;inset:auto;top:42px;left:50%;transform:translateX(-50%);width:130px;height:auto;object-fit:contain;z-index:0;opacity:.9}
 .pc small{font:500 11px var(--cz);letter-spacing:.24em;color:var(--gold2)}
 .pc h3{font:400 clamp(38px,4.6vw,56px)/1 var(--sr);margin:10px 0 14px}
 .pc p{margin:0;color:#D3DEDB;max-width:460px}
@@ -235,7 +237,7 @@ footer .w{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;ali
  .ticket{padding:30px 22px 86px}.ticket h3{font-size:44px}.ticket::before,.ticket::after{top:104px}
  .ev div{grid-template-columns:76px minmax(0,1fr);gap:12px}.ev b{font-size:27px}
  .day{padding:15px 18px}.day b{min-width:64px;font-size:13.5px}
- .pc,.form,.box{padding:28px 24px}.pc{min-height:420px}
+ .pc,.form,.box{padding:28px 24px}.pc{min-height:420px}.pc.np{min-height:360px}.pc.np img.sm{width:104px;top:34px}
  .liveb{min-height:460px;align-items:flex-end}.liveb::before{background:linear-gradient(180deg,rgba(9,19,18,.2) 0%,rgba(9,19,18,.95) 62%)}.liveb .tx{padding:28px 24px}
  .quote{font-size:22px;padding:20px 22px}
  .mbar{display:flex}
@@ -336,7 +338,7 @@ footer .w{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;ali
 <section id="oracao"><div class="w">
  <div class="sh rv"><span class="ey">Oração</span><h2 class="T">A gente ora <em>por você.</em></h2></div>
  <div class="ora rv">
-  <div class="pc"><small>PASTOR PRESIDENTE</small><h3>Pr. Gilberto Ciaralo</h3><p>De segunda a sexta, das 8h às 9h, o Pastor ora pelos membros na sede. Deixe o seu nome e ele inclui você nas orações diárias.</p></div>
+  <div class="pc np"><img class="sm" src="img/simbolo_ouro.png" alt="" aria-hidden="true"><small>PASTOR PRESIDENTE</small><h3>Pr. Gilberto Ciaralo</h3><p>De segunda a sexta, das 8h às 9h, o Pastor ora pelos membros na sede. Deixe o seu nome e ele inclui você nas orações diárias.</p></div>
   <form class="form" id="ora">
    <span class="ey l">Pedido de oração</span>
    <h3>Qual é o seu pedido?</h3>
