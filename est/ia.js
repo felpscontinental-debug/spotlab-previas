@@ -491,7 +491,7 @@ function htmlMidias(){
       <div class="md-ped" id="md-ped"></div>
     </div>
     <div class="ia-card">
-      <div class="ia-head"><div class="av">${icone('image',22)}</div><div><b>Pedir mídia</b><small>Story, post ou vídeo com as fotos dos Materiais</small></div><span class="on"><i></i>online</span></div>
+      <div class="ia-head"><div class="av">${icone('midias',22)}</div><div><b>Pedir mídia</b><small>Story, post ou vídeo com as fotos dos Materiais</small></div><span class="on"><i></i>online</span></div>
       ${semChave?'<div class="ia-aviso">Falta ligar a IA: cadastre a chave <b>ANTHROPIC_API_KEY</b> no Netlify.</div>':''}
       <div class="ia-chat" id="ia-chat-mid" style="height:min(52vh,480px)"></div>
       <div class="ia-sug">${SUG_MID.map(s=>`<button onclick="iaPerg('mid',this.textContent)">${esc2(s)}</button>`).join('')}</div>
