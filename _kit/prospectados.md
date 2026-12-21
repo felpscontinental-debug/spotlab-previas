@@ -53,6 +53,8 @@ Status: enviado | followup | pedido_msg (caiu em pedidos de mensagem) | responde
 2026-12-19 | @hamburgueriamasterchefmcp | Master Chef Hamburgueria | Macapá/AP | hamburgueria | masterchef | enviado
 2026-12-19 | @personal.matheusmiranda | Matheus Miranda Personal | Niterói/RJ | personal trainer | miranda | enviado
 
+Obs.: há empresas já pesquisadas e ainda NÃO contatadas em _kit/lote_2026-12-20.md.
+
 ## Nunca prospectar
 - Funilaria/pintura/estética automotiva em Santo André (concorrem com a Continental do Felipe)
 - Clientes atuais: Zeus Barbershop (@zeus_barbeshop011), Balbino's, Pri Coutinho, Pablinni, DVL Estética Integrativa, Açaí Marina, ALF Auto Center, todas as Continental
