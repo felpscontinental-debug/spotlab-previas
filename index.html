@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ministério Povo Livre · Igreja em Santo André</title>
+<meta name="claude:search" content="Site de igreja elegante em verde-escuro, marfim e dourado, com fotos dos cultos, contagem para o próximo culto, programação semanal interativa, galeria, ministérios, pedido de oração e endereço.">
+<meta name="description" content="Igreja Evangélica do Povo Livre, em Santo André. Uma família vivendo o amor de Cristo há 47 anos. Culto da Família domingo às 18h, Escola Bíblica às 9h. Rua Japão, 1466, Camilópolis.">
+<meta property="og:title" content="Ministério Povo Livre · Santo André">
+<meta property="og:description" content="Uma família vivendo o amor de Cristo. Palavra · Comunhão · Adoração.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#091312">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:'Cinzel';src:url('f/Cinzel-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Cinzel';src:url('f/Cinzel-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Corm';src:url('f/Corm-300.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Corm';src:url('f/Corm-300i.woff2') format('woff2');font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:'Corm';src:url('f/Corm-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Corm';src:url('f/Corm-400i.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Corm';src:url('f/Corm-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Corm';src:url('f/Corm-500i.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-Medium.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'Inter';src:url('f/Inter-SemiBold.woff') format('woff');font-weight:600;font-display:swap}
+:root{--bg:#091312;--bg2:#0D1D1B;--card:#11231F;--teal:#0E4A4A;--gold:#C9A45C;--gold2:#E8D3A2;--iv:#F4EFE6;--iv2:#EAE2D3;--ink:#14211F;--mu:#9DB0AB;--mu2:#5D6B68;--ln:rgba(201,164,92,.22);--ln2:rgba(244,239,230,.09);--cz:'Cinzel',Georgia,serif;--sr:'Corm',Georgia,serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--iv);font:16px/1.65 'Inter',system-ui,-apple-system,sans-serif}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+img{display:block;max-width:100%}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+.ey{font:500 12.5px/1.4 var(--cz);letter-spacing:.32em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:14px}
+.ey::before,.ey::after{content:'';width:28px;height:1px;background:currentColor;opacity:.7}
+.ey.l::before{display:none}
+.T{font-family:var(--sr);font-weight:300;line-height:1.02;letter-spacing:-.01em;margin:0}
+.T em{font-style:italic;font-weight:400;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;border-radius:999px;font-weight:600;font-size:14.5px;letter-spacing:.04em;transition:transform .15s,background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn.g{background:var(--gold);color:#17120a}.btn.g:hover{background:var(--gold2)}
+.btn.o{border:1px solid rgba(244,239,230,.3)}.btn.o:hover{border-color:var(--gold);color:var(--gold2)}
+.btn.d{background:var(--ink);color:var(--iv)}.btn.d:hover{background:var(--teal)}
+.btn.od{border:1px solid rgba(20,33,31,.25);color:var(--ink)}.btn.od:hover{border-color:var(--teal)}
+.btn svg{width:19px;height:19px;flex:none}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:0 auto}
+.orn i{width:60px;height:1px;background:currentColor;opacity:.6}
+.orn svg{width:20px;height:20px}
+/* header */
+.hd{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+.hd.s{background:rgba(9,19,18,.95);border-color:var(--ln2)}
+.hd .w{display:flex;align-items:center;gap:20px;height:78px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:50px}
+.logo b{display:block;font:600 17px/1 var(--cz);letter-spacing:.14em}
+.logo small{display:block;font:500 9.5px/1 var(--cz);letter-spacing:.34em;color:var(--gold);margin-top:6px}
+.nav{display:flex;gap:30px;margin-left:auto;font:500 12.5px var(--cz);letter-spacing:.16em;color:var(--mu)}
+.nav a:hover{color:var(--gold2)}
+.live{display:inline-flex;align-items:center;gap:9px;height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(244,239,230,.22);font:600 12px var(--cz);letter-spacing:.16em}
+.live i{width:7px;height:7px;border-radius:50%;background:#E5484D;animation:pl 1.8s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(229,72,77,.6)}70%{box-shadow:0 0 0 9px rgba(229,72,77,0)}100%{box-shadow:0 0 0 0 rgba(229,72,77,0)}}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;overflow:hidden;isolation:isolate}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;width:100%}
+.hero h1{font-size:clamp(52px,7.4vw,104px);margin:22px 0 0}
+.hero .vs{font:italic 400 22px/1.45 var(--sr);color:var(--gold2);margin:26px 0 0;max-width:520px}
+.hero .vs small{display:block;font:500 11px var(--cz);letter-spacing:.24em;color:var(--mu);margin-top:8px;font-style:normal}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.art{position:relative;max-width:440px;width:100%;margin-left:auto;aspect-ratio:3/4}
+.arch{position:absolute;inset:0;border-radius:220px 220px 18px 18px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:saturate(.9) contrast(1.05)}
+.arch::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,19,18,0) 55%,rgba(9,19,18,.75))}
+.frame{position:absolute;inset:-14px;border:1px solid var(--ln);border-radius:234px 234px 26px 26px;pointer-events:none}
+.ring{position:absolute;left:-58px;bottom:40px;width:150px;height:150px;animation:spin 26s linear infinite}
+.ring text{font:600 11.5px var(--cz);letter-spacing:.32em;fill:var(--gold2)}
+.ring .c{position:absolute}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal{position:absolute;left:-58px;bottom:40px;width:150px;height:150px;display:grid;place-items:center;pointer-events:none}
+.seal img{width:58px}
+.next{position:absolute;right:-26px;bottom:-30px;width:280px;background:rgba(13,29,27,.94);border:1px solid var(--ln);border-radius:22px;padding:18px 18px 16px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.next small{font:500 10.5px var(--cz);letter-spacing:.26em;color:var(--gold)}
+.next b{display:block;font:500 25px/1.05 var(--sr);margin:6px 0 2px}
+.next span{color:var(--mu);font-size:13px}
+.clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:12px}
+.clock div{background:var(--bg);border:1px solid var(--ln2);border-radius:12px;padding:8px 0;text-align:center}
+.clock i{display:block;font:normal 500 26px/1 var(--sr);font-variant-numeric:tabular-nums;color:var(--iv)}
+.clock em{font-style:normal;font-size:9px;letter-spacing:.14em;color:var(--mu);text-transform:uppercase}
+/* ticker */
+.tk{border-block:1px solid var(--ln);background:#0b1816;overflow:hidden;padding:18px 0}
+.tk .t{display:flex;gap:48px;width:max-content;white-space:nowrap;animation:mq 36s linear infinite;font:500 15px var(--cz);letter-spacing:.34em;color:var(--gold2)}
+.tk .t span::after{content:'✝';margin-left:48px;color:var(--gold);font-family:serif;letter-spacing:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:120px 0;position:relative}
+.light{background:var(--iv);color:var(--ink)}
+.light .T em{color:#9A7631}
+.light .ey{color:#8A6A2C}
+.sh{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;margin-bottom:56px}
+.sh h2{font-size:clamp(42px,6vw,78px)}
+.sh p{max-width:560px;margin:0;color:var(--mu)}
+.light .sh p{color:var(--mu2)}
+/* bem-vindo */
+.bv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.col{position:relative;aspect-ratio:1/1.05}
+.col .a{position:absolute;left:0;top:0;width:72%;height:80%;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(20,33,31,.25)}
+.col .b{position:absolute;right:0;bottom:0;width:52%;height:52%;border-radius:14px;overflow:hidden;border:8px solid var(--iv);box-shadow:0 30px 60px rgba(20,33,31,.25)}
+.col img{width:100%;height:100%;object-fit:cover}
+.col .yr{position:absolute;left:6%;bottom:4%;background:var(--ink);color:var(--iv);border-radius:14px;padding:16px 20px;text-align:center}
+.col .yr b{display:block;font:400 48px/1 var(--sr);color:var(--gold2)}
+.col .yr span{font:500 10px var(--cz);letter-spacing:.22em}
+.bv h2{font-size:clamp(40px,5vw,64px);margin:18px 0 22px}
+.bv p{color:var(--mu2);font-size:17px;margin:0 0 16px}
+.quote{margin:30px 0;padding:26px 30px;border-left:2px solid #B08D47;background:var(--iv2);border-radius:0 14px 14px 0;font:italic 400 26px/1.4 var(--sr);color:var(--ink)}
+.quote small{display:block;font:500 11px var(--cz);letter-spacing:.22em;color:#8A6A2C;font-style:normal;margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stats div{border-top:1px solid rgba(20,33,31,.15);padding-top:14px}
+.stats b{display:block;font:400 40px/1 var(--sr);color:var(--teal)}
+.stats span{font-size:13px;color:var(--mu2)}
+/* programação */
+.prog{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;align-items:start}
+.days{display:flex;flex-direction:column;gap:8px}
+.day{display:flex;align-items:center;gap:18px;padding:18px 22px;border-radius:16px;border:1px solid var(--ln2);background:var(--card);text-align:left;transition:border-color .2s,background .2s}
+.day b{font:600 15px var(--cz);letter-spacing:.14em;color:var(--mu);min-width:78px;transition:color .2s}
+.day span{font-size:14.5px;color:var(--mu)}
+.day i{margin-left:auto;font-style:normal;color:var(--mu)}
+.day.on{border-color:var(--gold);background:linear-gradient(90deg,rgba(201,164,92,.14),var(--card) 70%)}
+.day.on b,.day.on i{color:var(--gold2)}.day.on span{color:var(--iv)}
+.ticket{position:relative;background:var(--iv);color:var(--ink);border-radius:20px;padding:38px 36px 92px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.ticket::before,.ticket::after{content:'';position:absolute;top:118px;width:30px;height:30px;border-radius:50%;background:var(--bg)}
+.ticket::before{left:-15px}.ticket::after{right:-15px}
+.ticket .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-bottom:26px;border-bottom:2px dashed #CDBF9F}
+.ticket .top small{font:500 11px var(--cz);letter-spacing:.24em;color:#8A6A2C}
+.ticket h3{font:400 54px/1 var(--sr);margin:8px 0 0}
+.ticket .sym{width:74px;filter:brightness(0) saturate(100%) invert(22%) sepia(38%) saturate(900%) hue-rotate(130deg)}
+.ev div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid #E0D6C3;align-items:baseline}
+.ev div:last-child{border:0}
+.ev b{font:500 32px/1 var(--sr);color:var(--teal)}
+.ev h4{margin:0;font:600 17px/1.3 'Inter',sans-serif}
+.ev p{margin:3px 0 0;color:var(--mu2);font-size:14px}
+.stamp{position:absolute;right:30px;bottom:26px;transform:rotate(-10deg);border:2px solid #9A3B2C;color:#9A3B2C;border-radius:10px;padding:7px 14px;font:600 13px var(--cz);letter-spacing:.16em;opacity:0;scale:1.6;transition:opacity .35s,scale .4s cubic-bezier(.2,1.6,.4,1)}
+.stamp.on{opacity:.85;scale:1}
+.pnote{margin-top:18px;color:var(--mu);font-size:13.5px}
+.pnote a{color:var(--gold2)}
+/* momentos */
+.mom{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;padding:6px 24px 14px;margin:0 -24px;scrollbar-width:none}
+.mom::-webkit-scrollbar{display:none}
+.mm{flex:none;width:min(320px,74vw);scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
+.mm img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.mm:hover img{transform:scale(1.05)}
+.mm::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,19,18,0) 50%,rgba(9,19,18,.85))}
+.mm span{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;font:400 24px/1.1 var(--sr)}
+.mm small{display:block;font:500 10px var(--cz);letter-spacing:.22em;color:var(--gold2);margin-bottom:6px}
+.arw{display:flex;gap:10px;justify-content:center;margin-top:22px}
+.arw button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ln);display:grid;place-items:center;color:var(--gold2)}
+.arw button:hover{background:var(--card)}
+/* ministérios */
+.min{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.mc{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(20,33,31,.08);display:flex;flex-direction:column;transition:transform .25s}
+.mc:hover{transform:translateY(-4px)}
+.mc .ph{aspect-ratio:16/10;overflow:hidden;background:var(--teal);position:relative}
+.mc .ph img{width:100%;height:100%;object-fit:cover}
+.mc .ph.sy{display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#16655F,#0E4A4A 60%,#0a2f2e)}
+.mc .ph.sy img{width:44%;height:auto;object-fit:contain;opacity:.9}
+.mc .tx{padding:22px 24px 26px}
+.mc small{font:500 10.5px var(--cz);letter-spacing:.22em;color:#8A6A2C}
+.mc h3{font:500 30px/1.05 var(--sr);margin:6px 0 8px}
+.mc p{margin:0;color:var(--mu2);font-size:14.5px}
+/* oração */
+.ora{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.pc{position:relative;border-radius:20px;overflow:hidden;min-height:480px;display:flex;flex-direction:column;justify-content:flex-end;padding:36px}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.pc::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,19,18,.15),rgba(9,19,18,.92) 70%);z-index:-1}
+.pc{isolation:isolate}
+.pc small{font:500 11px var(--cz);letter-spacing:.24em;color:var(--gold2)}
+.pc h3{font:400 clamp(38px,4.6vw,56px)/1 var(--sr);margin:10px 0 14px}
+.pc p{margin:0;color:#D3DEDB;max-width:460px}
+.form{background:var(--card);border:1px solid var(--ln2);border-radius:20px;padding:36px}
+.form h3{font:400 40px/1.05 var(--sr);margin:14px 0 8px}
+.form p{color:var(--mu);margin:0 0 22px;font-size:15px}
+.in{width:100%;height:54px;border-radius:12px;border:1px solid var(--ln2);background:var(--bg);color:var(--iv);padding:0 16px;font:16px 'Inter',sans-serif;outline:none;margin-bottom:10px}
+textarea.in{height:120px;padding:14px 16px;resize:none}
+.in:focus{border-color:var(--gold)}
+.ok{display:none;margin-top:12px;color:var(--gold2);font-size:14px}
+/* ao vivo */
+.liveb{position:relative;border-radius:24px;overflow:hidden;min-height:420px;display:flex;align-items:center;isolation:isolate}
+.liveb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.liveb::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,19,18,.95) 0%,rgba(9,19,18,.75) 45%,rgba(9,19,18,.2));z-index:-1}
+.liveb .tx{padding:56px;max-width:620px}
+.liveb h2{font-size:clamp(40px,5.4vw,70px);margin:18px 0 16px}
+.liveb p{color:#CFDAD7;margin:0 0 28px}
+/* visite */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.box{background:#fff;border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:16px;box-shadow:0 14px 40px rgba(20,33,31,.07)}
+.box h3{font:400 44px/1.02 var(--sr);margin:4px 0 0}
+.box p{color:var(--mu2);margin:0}
+.map{border-radius:14px;overflow:hidden;min-height:250px;background:var(--iv2)}
+.map iframe{width:100%;height:100%;min-height:250px;border:0;filter:grayscale(.6) sepia(.15)}
+.verse{font:italic 400 25px/1.4 var(--sr);color:var(--ink);border-left:2px solid #B08D47;padding-left:18px}
+.verse small{display:block;font:500 11px var(--cz);letter-spacing:.22em;color:#8A6A2C;font-style:normal;margin-top:8px}
+/* final */
+.fin{text-align:center;padding:150px 0 130px;overflow:hidden;position:relative}
+.fin .bg{position:absolute;left:50%;top:50%;width:min(900px,120%);transform:translate(-50%,-50%);opacity:.06;pointer-events:none}
+.fin h2{font-size:clamp(54px,9vw,140px);margin:26px 0 0}
+.fin p{color:var(--mu);margin:30px auto 34px;max-width:520px}
+footer{border-top:1px solid var(--ln2);padding:44px 0 130px;color:var(--mu);font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:center}
+.soc{display:flex;gap:10px}
+.soc a{width:46px;height:46px;border-radius:50%;border:1px solid var(--ln2);display:grid;place-items:center}
+.soc a:hover{border-color:var(--gold)}
+.soc svg{width:19px;height:19px}
+.mbar{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;background:#0E1E1C;border:1px solid var(--ln);border-radius:22px;padding:6px;gap:6px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.mbar a{flex:1;height:54px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:600;color:var(--mu)}
+.mbar a svg{width:20px;height:20px}
+.mbar a.p{background:var(--gold);color:#17120a}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:960px),(max-height:520px) and (max-width:1024px){
+ .nav,.hd .live{display:none}
+ .hero{padding:96px 0 40px;align-items:flex-start;min-height:auto}
+ .hero .w{grid-template-columns:minmax(0,1fr);gap:46px}
+ .hero h1{font-size:clamp(48px,13.5vw,76px)}
+ .hero .vs{font-size:20px}
+ .art{margin:0 auto;max-width:330px}
+ .ring,.seal{left:-26px;bottom:auto;top:-30px;width:110px;height:110px}.seal img{width:40px}
+ .art{margin-bottom:150px}
+ .next{right:0;left:0;bottom:-138px;width:auto}
+ .stats b{font-size:32px}
+ section{padding:80px 0}
+ .bv,.prog,.ora,.two{grid-template-columns:minmax(0,1fr)}
+ .bv{gap:44px}
+ .min{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;margin:0 -24px;padding:4px 24px 14px;scrollbar-width:none}
+ .min::-webkit-scrollbar{display:none}
+ .mc{flex:none;width:80%;scroll-snap-align:start}
+ .ticket{padding:30px 22px 86px}.ticket h3{font-size:44px}.ticket::before,.ticket::after{top:104px}
+ .ev div{grid-template-columns:76px minmax(0,1fr);gap:12px}.ev b{font-size:27px}
+ .day{padding:15px 18px}.day b{min-width:64px;font-size:13.5px}
+ .pc,.form,.box{padding:28px 24px}.pc{min-height:420px}
+ .liveb{min-height:460px;align-items:flex-end}.liveb::before{background:linear-gradient(180deg,rgba(9,19,18,.2) 0%,rgba(9,19,18,.95) 62%)}.liveb .tx{padding:28px 24px}
+ .quote{font-size:22px;padding:20px 22px}
+ .mbar{display:flex}
+}
+@media (prefers-reduced-motion:reduce){.tk .t,.ring,.live i{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header class="hd" id="hd"><div class="w">
+ <a class="logo" href="#"><img src="img/simbolo.png" alt=""><span><b>POVO LIVRE</b><small>MINISTÉRIO · SANTO ANDRÉ</small></span></a>
+ <nav class="nav"><a href="#igreja">A Igreja</a><a href="#programacao">Cultos</a><a href="#momentos">Momentos</a><a href="#ministerios">Ministérios</a><a href="#oracao">Oração</a><a href="#visite">Visite</a></nav>
+ <a class="live" href="https://www.youtube.com/@ministeriopovolivre" target="_blank" rel="noopener"><i></i>AO VIVO</a>
+</div></header>
+
+<main>
+<section class="hero">
+ <canvas id="fx" aria-hidden="true"></canvas>
+ <div class="w">
+  <div>
+   <span class="ey l">Igreja Evangélica do Povo Livre</span>
+   <h1 class="T">Uma família<br>vivendo o <em>amor</em><br>de Cristo.</h1>
+   <p class="vs">“Oh! quão bom e quão suave é que os irmãos vivam em união.”<small>SALMOS 133:1</small></p>
+   <div class="ctas"><a class="btn g" href="#programacao">Ver os cultos</a><a class="btn o" href="https://www.youtube.com/@ministeriopovolivre" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M10 8.5v7l6-3.5z"/><rect x="2.5" y="5" width="19" height="14" rx="4"/></svg>Assistir ao vivo</a></div>
+  </div>
+  <div class="art">
+   <div class="frame"></div>
+   <div class="arch"><img src="img/fotos/louvor.jpg" alt="Louvor no Ministério Povo Livre"></div>
+   <svg class="ring" viewBox="0 0 150 150" aria-hidden="true"><defs><path id="cp" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><circle cx="75" cy="75" r="72" fill="#0D1D1B" stroke="rgba(201,164,92,.5)"/><text><textPath href="#cp">PALAVRA · COMUNHÃO · ADORAÇÃO ·</textPath></text></svg>
+   <div class="seal"><img src="img/simbolo_ouro.png" alt=""></div>
+   <div class="next"><small>PRÓXIMO CULTO</small><b id="nxN">Culto da Família</b><span id="nxW">Domingo · 18h</span>
+    <div class="clock"><div><i id="cd">00</i><em>dias</em></div><div><i id="ch">00</i><em>horas</em></div><div><i id="cm">00</i><em>min</em></div><div><i id="cs">00</i><em>seg</em></div></div></div>
+  </div>
+ </div>
+</section>
+<div class="tk" aria-hidden="true"><div class="t"><span>Palavra</span><span>Comunhão</span><span>Adoração</span><span>47 anos de história</span><span>Uma família</span><span>Palavra</span><span>Comunhão</span><span>Adoração</span><span>47 anos de história</span><span>Uma família</span></div></div>
+
+<section class="light" id="igreja"><div class="w bv">
+ <div class="col rv">
+  <div class="a"><img src="img/fotos/igreja.jpg" alt="Igreja reunida em culto"></div>
+  <div class="b"><img src="img/fotos/ceia.jpg" alt="Santa Ceia"></div>
+  <div class="yr"><b>47</b><span>ANOS DE HISTÓRIA</span></div>
+ </div>
+ <div class="rv">
+  <span class="ey l">Bem-vindo à família</span>
+  <h2 class="T">Uma igreja onde <em>você</em> tem lugar.</h2>
+  <p>Estamos aqui para compartilhar a mensagem de Jesus e transformar vidas através da fé e do amor ao próximo. Há 47 anos, o Ministério Povo Livre reúne famílias em Santo André para adorar, aprender a Palavra e viver em comunhão.</p>
+  <p>Venha como você está. Aqui você vai encontrar uma família.</p>
+  <div class="stats"><div><b>47</b><span>anos de história</span></div><div><b>7</b><span>encontros por semana</span></div><div><b>Ao vivo</b><span>no YouTube</span></div></div>
+ </div>
+</div></section>
+
+<section id="programacao"><div class="w">
+ <div class="sh rv"><span class="ey">Nossos cultos</span><h2 class="T">Escolha um dia.<br><em>A casa é sua.</em></h2><p>Toque no dia para ver a programação. O Culto da Família de domingo também passa ao vivo no YouTube.</p></div>
+ <div class="prog rv">
+  <div class="days">
+   <button class="day" data-d="7"><b>SEG A SEX</b><span>Marcha da Oração</span><i>›</i></button>
+   <button class="day" data-d="2"><b>TERÇA</b><span>Culto de Oração</span><i>›</i></button>
+   <button class="day" data-d="4"><b>QUINTA</b><span>Tarde da Bênção · Água da Vida</span><i>›</i></button>
+   <button class="day" data-d="6"><b>SÁBADO</b><span>Culto de Sociedade</span><i>›</i></button>
+   <button class="day" data-d="0"><b>DOMINGO</b><span>Escola Bíblica · Culto da Família</span><i>›</i></button>
+  </div>
+  <div class="ticket">
+   <div class="top"><div><small id="tkS">PROGRAMAÇÃO SEMANAL</small><h3 id="tkD">Domingo</h3></div><img class="sym" src="img/simbolo.png" alt=""></div>
+   <div class="ev" id="tkE"></div>
+   <div class="stamp" id="stamp">VOCÊ É BEM-VINDO</div>
+  </div>
+ </div>
+ <p class="pnote rv">Programações especiais do mês saem no Instagram <a href="https://www.instagram.com/iepovolivre/" target="_blank" rel="noopener">@iepovolivre</a>.</p>
+</div></section>
+
+<section id="momentos" style="padding-top:0"><div class="w">
+ <div class="sh rv"><span class="ey">Momentos</span><h2 class="T">Vida em <em>comunidade.</em></h2><p>Cultos, celebrações e muita comunhão. Um pouco do que vivemos juntos.</p></div>
+ <div class="mom rv" id="mom">
+  <figure class="mm" style="margin:0"><img src="img/fotos/louvor.jpg" alt="Louvor" loading="lazy"><span><small>LOUVOR</small>Adoração que enche a casa</span></figure>
+  <figure class="mm" style="margin:0"><img src="img/fotos/ceia.jpg" alt="Santa Ceia" loading="lazy"><span><small>SANTA CEIA</small>Comunhão e memória</span></figure>
+  <figure class="mm" style="margin:0"><img src="img/fotos/kids.jpg" alt="Ministério Infantil" loading="lazy"><span><small>KIDS</small>46 anos de Ministério Infantil</span></figure>
+  <figure class="mm" style="margin:0"><img src="img/fotos/musicos.jpg" alt="Músicos" loading="lazy"><span><small>CULTO DE DOMINGO</small>Ministério de música</span></figure>
+  <figure class="mm" style="margin:0"><img src="img/fotos/mulheres.jpg" alt="Tarde da Bênção" loading="lazy"><span><small>TARDE DA BÊNÇÃO</small>Mulheres que transformam histórias</span></figure>
+  <figure class="mm" style="margin:0"><img src="img/fotos/pastores.jpg" alt="Celebração de aniversário" loading="lazy"><span><small>47 ANOS</small>Unidade, a força da igreja</span></figure>
+  <figure class="mm" style="margin:0"><img src="img/fotos/adol2.jpg" alt="Culto de adolescentes" loading="lazy"><span><small>ADOLESCENTES</small>Uma geração crescendo na graça</span></figure>
+  <figure class="mm" style="margin:0"><img src="img/fotos/congregacao.jpg" alt="Congregação" loading="lazy"><span><small>CULTO</small>Juntos na presença de Deus</span></figure>
+ </div>
+ <div class="arw"><button id="mp" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button><button id="mn" aria-label="Próximo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</div></section>
+
+<section class="light" id="ministerios"><div class="w">
+ <div class="sh rv"><span class="ey">Ministérios</span><h2 class="T">Um lugar para <em>cada um.</em></h2><p>Da criança ao adulto, cada geração tem o seu espaço para crescer na fé.</p></div>
+ <div class="min rv">
+  <div class="mc"><div class="ph"><img src="img/fotos/kids.jpg" alt="Ministério Kids" loading="lazy"></div><div class="tx"><small>CRIANÇAS</small><h3>Ministério Kids</h3><p>46 anos de histórias, sorrisos e aprendizados com as crianças.</p></div></div>
+  <div class="mc"><div class="ph"><img src="img/fotos/adol2.jpg" alt="Adolescentes" loading="lazy"></div><div class="tx"><small>ADOLESCENTES</small><h3>Culto dos Adolescentes</h3><p>Uma geração que cresce na graça e no conhecimento de Deus.</p></div></div>
+  <div class="mc"><div class="ph sy"><img src="img/simbolo.png" alt=""></div><div class="tx"><small>JOVENS</small><h3>Encontro dos Jovens</h3><p>Uma geração que escolheu buscar a Deus de todo o coração.</p></div></div>
+  <div class="mc"><div class="ph"><img src="img/fotos/mulheres.jpg" alt="Mulheres" loading="lazy"></div><div class="tx"><small>MULHERES</small><h3>Tarde da Bênção</h3><p>Quintas às 14h. Mulheres curadas transformam histórias.</p></div></div>
+  <div class="mc"><div class="ph sy"><img src="img/simbolo.png" alt=""></div><div class="tx"><small>HOMENS</small><h3>Culto dos Homens</h3><p>Homens firmes na Palavra, cuidando da família e da igreja.</p></div></div>
+  <div class="mc"><div class="ph"><img src="img/fotos/musicos.jpg" alt="Louvor" loading="lazy"></div><div class="tx"><small>LOUVOR</small><h3>Ministério de Música</h3><p>Adoração em cada culto, conduzindo a igreja à presença de Deus.</p></div></div>
+ </div>
+</div></section>
+
+<section id="oracao"><div class="w">
+ <div class="sh rv"><span class="ey">Oração</span><h2 class="T">A gente ora <em>por você.</em></h2></div>
+ <div class="ora rv">
+  <div class="pc"><img src="img/fotos/pulpito.jpg" alt="Pregação no púlpito" loading="lazy"><small>PASTOR PRESIDENTE</small><h3>Pr. Gilberto Ciaralo</h3><p>De segunda a sexta, das 8h às 9h, o Pastor ora pelos membros na sede. Deixe o seu nome e ele inclui você nas orações diárias.</p></div>
+  <form class="form" id="ora">
+   <span class="ey l">Pedido de oração</span>
+   <h3>Qual é o seu pedido?</h3>
+   <p>Escreva abaixo. Ao enviar, a mensagem é copiada e abrimos o direct da igreja no Instagram para você colar.</p>
+   <input class="in" id="oN" placeholder="Seu nome" autocomplete="name" required>
+   <textarea class="in" id="oT" placeholder="Pelo que você quer que a gente ore?" required></textarea>
+   <button class="btn g" type="submit" style="width:100%">Enviar pedido de oração</button>
+   <div class="ok" id="oOk">Mensagem copiada. É só colar no direct e enviar. 🙏</div>
+  </form>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w"><div class="liveb rv">
+ <img src="img/fotos/congregacao.jpg" alt="" loading="lazy">
+ <div class="tx"><span class="ey l">Ao vivo · Domingo 18h</span><h2 class="T">Não pôde vir?<br><em>Cultue com a gente.</em></h2><p>O Culto da Família é transmitido ao vivo no YouTube. Assista de onde estiver e reveja as mensagens.</p><a class="btn g" href="https://www.youtube.com/@ministeriopovolivre" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M10 8.5v7l6-3.5z"/><rect x="2.5" y="5" width="19" height="14" rx="4"/></svg>Abrir o canal</a></div>
+</div></div></section>
+
+<section class="light" id="visite"><div class="w">
+ <div class="sh rv"><span class="ey">Visite</span><h2 class="T">Te esperamos <em>no domingo.</em></h2></div>
+ <div class="two rv">
+  <div class="box">
+   <span class="ey l">Endereço</span>
+   <h3>Rua Japão, 1466</h3>
+   <p>Camilópolis · Santo André - SP</p>
+   <div class="map"><iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Rua%20Jap%C3%A3o%2C%201466%20-%20Camil%C3%B3polis%2C%20Santo%20Andr%C3%A9%20-%20SP&amp;output=embed"></iframe></div>
+   <div class="ctas" style="margin-top:4px"><a class="btn d" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Jap%C3%A3o%2C%201466%2C%20Santo%20Andr%C3%A9%20-%20SP">Como chegar</a><a class="btn od" target="_blank" rel="noopener" href="https://waze.com/ul?q=Rua%20Jap%C3%A3o%201466%20Santo%20Andr%C3%A9&amp;navigate=yes">Waze</a></div>
+  </div>
+  <div class="box" id="contribua">
+   <span class="ey l">Contribua</span>
+   <h3>Faça parte<br>desta obra</h3>
+   <p>A igreja não tem fins lucrativos. Sua oferta e o seu dízimo sustentam os cultos, a ação social e os projetos do ministério.</p>
+   <div class="verse">“Trazei todos os dízimos à casa do tesouro, para que haja mantimento na minha casa.”<small>MALAQUIAS 3:10</small></div>
+   <p>Os dados para oferta e dízimo estão no destaque <b>Contribua</b> do Instagram e na secretaria da igreja.</p>
+   <div class="ctas" style="margin-top:auto"><a class="btn od" href="https://www.instagram.com/iepovolivre/" target="_blank" rel="noopener">Ver como contribuir</a></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="fin"><img class="bg" src="img/simbolo_ouro.png" alt="" aria-hidden="true"><div class="w rv">
+ <div class="orn"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M7 8h10"/></svg><i></i></div>
+ <h2 class="T">Entre como você está.<br><em>Saia transformado.</em></h2>
+ <p>Domingo, 9h Escola Bíblica e 18h Culto da Família. Rua Japão, 1466, Camilópolis, Santo André.</p>
+ <div class="ctas" style="justify-content:center"><a class="btn g" href="#programacao">Ver os cultos</a><a class="btn o" href="cartao/">Cartão virtual</a></div>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <div class="logo"><img src="img/simbolo.png" alt=""><span><b>POVO LIVRE</b><small>IGREJA EVANGÉLICA DO POVO LIVRE</small></span></div>
+ <div class="soc">
+  <a href="https://www.instagram.com/iepovolivre/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+  <a href="https://www.youtube.com/@ministeriopovolivre" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M10 8.5v7l6-3.5z"/><rect x="2.5" y="5" width="19" height="14" rx="4"/></svg></a>
+  <a href="https://www.facebook.com/ministeriopovolivre" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"/></svg></a>
+ </div>
+ <span>Rua Japão, 1466 · Camilópolis · Santo André/SP · Site por <a href="https://spotlabdigital.netlify.app/" target="_blank" rel="noopener" style="color:var(--gold2)">Spotlab</a></span>
+</div></footer>
+
+<nav class="mbar" aria-label="Atalhos">
+ <a href="#programacao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Cultos</a>
+ <a href="https://www.youtube.com/@ministeriopovolivre" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 8.5v7l6-3.5z"/><rect x="2.5" y="5" width="19" height="14" rx="4"/></svg>Ao vivo</a>
+ <a href="#oracao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Oração</a>
+ <a class="p" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Jap%C3%A3o%2C%201466%2C%20Santo%20Andr%C3%A9%20-%20SP"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chegar</a>
+</nav>
+
+<script>
+{
+var hd=document.getElementById('hd');addEventListener('scroll',function(){hd.classList.toggle('s',scrollY>20)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var C=[{d:[1,2,3,4,5],h:8,n:'Marcha da Oração',w:'Segunda a sexta · 8h'},{d:[2],h:20,n:'Culto de Oração',w:'Terça · 20h'},{d:[4],h:14,n:'Tarde da Bênção',w:'Quinta · 14h'},{d:[4],h:20,n:'Culto da Água da Vida e Libertação',w:'Quinta · 20h'},{d:[6],h:19,n:'Culto de Sociedade',w:'Sábado · 19h'},{d:[0],h:9,n:'Escola Bíblica Dominical',w:'Domingo · 9h'},{d:[0],h:18,n:'Culto da Família',w:'Domingo · 18h · ao vivo'}];
+function sp(){var n=new Date();return new Date(n.getTime()+(n.getTimezoneOffset()-180)*60000)}
+function nx(){var n=sp(),b=null;C.forEach(function(c){c.d.forEach(function(dd){var t=new Date(n);t.setHours(c.h,0,0,0);t.setDate(n.getDate()+(dd-n.getDay()+7)%7);if(t<=n)t.setDate(t.getDate()+7);if(!b||t<b.t)b={t:t,c:c}})});return b}
+var P=nx(),cd=document.getElementById('cd'),ch=document.getElementById('ch'),cm=document.getElementById('cm'),cs=document.getElementById('cs');
+function setN(){document.getElementById('nxN').textContent=P.c.n;document.getElementById('nxW').textContent=P.c.w}setN();
+function p2(x){return String(x).padStart(2,'0')}
+function tk(){var ms=P.t-sp();if(ms<0){P=nx();setN();ms=P.t-sp()}var s=Math.floor(ms/1000);cd.textContent=p2(Math.floor(s/86400));ch.textContent=p2(Math.floor(s%86400/3600));cm.textContent=p2(Math.floor(s%3600/60));cs.textContent=p2(s%60)}
+tk();setInterval(tk,1000);
+var DIA={7:['Segunda a sexta','NA SEDE · TODA MANHÃ',[['8h','Marcha da Oração','Comece o dia em oração. O Pastor também ora pelos pedidos dos membros, das 8h às 9h.']]],2:['Terça','PROGRAMAÇÃO SEMANAL',[['20h','Culto de Oração','Uma noite para buscar a Deus juntos.']]],4:['Quinta','PROGRAMAÇÃO SEMANAL',[['14h','Tarde da Bênção','Um encontro especial de fé, cura e restauração.'],['20h','Culto da Água da Vida e Libertação','Palavra e ministração.']]],6:['Sábado','PROGRAMAÇÃO SEMANAL',[['19h','Culto de Sociedade','Culto conduzido pelas sociedades da igreja.']]],0:['Domingo','PROGRAMAÇÃO SEMANAL',[['9h','Escola Bíblica Dominical','Estudo da Palavra.'],['18h','Culto da Família','Presencial e ao vivo no YouTube.']]]};
+var days=document.querySelectorAll('.day'),stamp=document.getElementById('stamp');
+function pick(d){days.forEach(function(b){b.classList.toggle('on',b.dataset.d==d)});var x=DIA[d];document.getElementById('tkD').textContent=x[0];document.getElementById('tkS').textContent=x[1];document.getElementById('tkE').innerHTML=x[2].map(function(e){return '<div><b>'+e[0]+'</b><span><h4>'+e[1]+'</h4><p>'+e[2]+'</p></span></div>'}).join('');stamp.classList.remove('on');void stamp.offsetWidth;setTimeout(function(){stamp.classList.add('on')},140)}
+days.forEach(function(b){b.onclick=function(){pick(b.dataset.d)}});
+var dn=P.c.d[0];pick(dn>=1&&dn<=5&&P.c.h===8?7:(DIA[dn]?dn:0));
+var mom=document.getElementById('mom');function step(k){var c=mom.querySelector('.mm');mom.scrollBy({left:k*(c.offsetWidth+16),behavior:'smooth'})}
+document.getElementById('mp').onclick=function(){step(-1)};document.getElementById('mn').onclick=function(){step(1)};
+document.getElementById('ora').onsubmit=function(e){e.preventDefault();var t='Pedido de oração\nNome: '+document.getElementById('oN').value+'\n'+document.getElementById('oT').value;try{navigator.clipboard.writeText(t)}catch(_){}document.getElementById('oOk').style.display='block';setTimeout(function(){location.href='https://ig.me/m/iepovolivre'},700)};
+var c=document.getElementById('fx'),x=c.getContext('2d'),W,H,ps=[],red=matchMedia('(prefers-reduced-motion:reduce)').matches,run=true,lw=0,tm;
+function rs(){var D=Math.min(devicePixelRatio||1,1.5);W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
+rs();lw=innerWidth;addEventListener('resize',function(){clearTimeout(tm);tm=setTimeout(function(){if(Math.abs(innerWidth-lw)>2){lw=innerWidth;rs()}},180)});
+for(var i=0;i<60;i++)ps.push({x:Math.random(),y:Math.random(),r:Math.random()*1.5+.4,v:Math.random()*.0002+.00006,a:Math.random()*.5+.2,p:Math.random()*6});
+var obs=new IntersectionObserver(function(e){run=e[0].isIntersecting;if(run)requestAnimationFrame(f)});obs.observe(c);
+function f(t){if(!run)return;t=t||0;x.clearRect(0,0,W,H);var ox=W>960?W*.7:W*.6;
+ var g=x.createRadialGradient(ox,0,0,ox,0,Math.max(W,H));g.addColorStop(0,'rgba(22,101,95,.5)');g.addColorStop(.5,'rgba(14,74,74,.14)');g.addColorStop(1,'rgba(9,19,18,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.save();x.globalCompositeOperation='lighter';for(var k=0;k<5;k++){x.save();x.translate(ox,-30);x.rotate(-.5+k*.22+Math.sin(t/5000+k)*.025);var lg=x.createLinearGradient(0,0,0,H*1.2);lg.addColorStop(0,'rgba(232,211,162,.13)');lg.addColorStop(1,'rgba(232,211,162,0)');x.fillStyle=lg;x.beginPath();x.moveTo(-4,0);x.lineTo(4,0);x.lineTo(70+k*24,H*1.3);x.lineTo(-70-k*24,H*1.3);x.closePath();x.fill();x.restore()}
+ ps.forEach(function(p){if(!red){p.y-=p.v*16;if(p.y<-.02){p.y=1.02;p.x=Math.random()}}x.fillStyle='rgba(232,211,162,'+(p.a*(.6+.4*Math.sin(t/900+p.p)))+')';x.beginPath();x.arc(p.x*W,p.y*H,p.r,0,6.283);x.fill()});x.restore();
+ if(!red)requestAnimationFrame(f)}
+requestAnimationFrame(f);
+}
+</script>
+</body>
+</html>
