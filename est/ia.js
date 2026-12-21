@@ -379,13 +379,13 @@ async function desenharArte(o){
     decorar(x,W,H,deco,P.destaque,H*.55); textoTopo=ST?H*.56:H*.47; sombra=true;
   }else if(layout==='moldura' && foto){
     decorar(x,W,H,deco,P.destaque);
-    const fw=W-200, fh=ST?1000:640, fx=100, fy=ST?260:200;
+    const fw=W-200, fh=ST?860:560, fx=100, fy=ST?230:180;
     x.save(); x.translate(W/2,fy+fh/2); x.rotate(-.025); x.shadowColor='rgba(0,0,0,.35)'; x.shadowBlur=40; x.shadowOffsetY=18; x.fillStyle='#fff'; rr(x,-fw/2-18,-fh/2-18,fw+36,fh+36,28); x.fill(); x.shadowColor='transparent'; rr(x,-fw/2,-fh/2,fw,fh,18); x.clip(); cobrir(x,foto,-fw/2,-fh/2,fw,fh,o.foco); x.restore();
     textoTopo=fy+fh+(ST?90:60); alinhar='center';
   }else if(layout==='dividido' && foto){
-    const fw=ST?W:Math.round(W*.5), fh=ST?Math.round(H*.5):H;
-    x.save(); x.beginPath(); if(ST){ x.moveTo(0,0); x.lineTo(W,0); x.lineTo(W,fh-90); x.lineTo(0,fh+40); } else { x.moveTo(0,0); x.lineTo(fw+60,0); x.lineTo(fw-40,H); x.lineTo(0,H); } x.closePath(); x.clip(); cobrir(x,foto,0,0,ST?W:fw+60,fh+40,o.foco); x.restore();
-    x.strokeStyle=P.destaque; x.lineWidth=14; x.beginPath(); if(ST){ x.moveTo(0,fh+40); x.lineTo(W,fh-90); } else { x.moveTo(fw+60,0); x.lineTo(fw-40,H); } x.stroke();
+    const fw=ST?W:Math.round(W*.5), fh=ST?Math.round(H*.5):H-250;
+    x.save(); x.beginPath(); if(ST){ x.moveTo(0,0); x.lineTo(W,0); x.lineTo(W,fh-90); x.lineTo(0,fh+40); } else { x.moveTo(0,0); x.lineTo(fw+60,0); x.lineTo(fw-40,fh); x.lineTo(0,fh); } x.closePath(); x.clip(); cobrir(x,foto,0,0,ST?W:fw+60,fh+40,o.foco); x.restore();
+    x.strokeStyle=P.destaque; x.lineWidth=14; x.beginPath(); if(ST){ x.moveTo(0,fh+40); x.lineTo(W,fh-90); } else { x.moveTo(fw+60,0); x.lineTo(fw-40,fh); } x.stroke();
     decorar(x,W,H,deco,P.destaque); textoTopo=ST?fh+80:200;
     if(!ST){ x.save(); x.translate(fw+20,0); }
   }else if(layout==='circulo' && foto){
