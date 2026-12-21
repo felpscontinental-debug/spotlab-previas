@@ -46,7 +46,7 @@ css.textContent=`
 .ia-sug{display:flex;gap:8px;overflow-x:auto;padding:12px 16px 0;scrollbar-width:none;scroll-padding:16px}
 .ia-sug button{flex:none;border:1px solid var(--line);background:var(--glass-strong);color:var(--ink);border-radius:999px;padding:8px 13px;font-size:13px;touch-action:manipulation}
 .ia-form{display:flex;gap:8px;padding:12px 16px 16px;align-items:flex-end}
-.ia-form textarea{flex:1;min-width:0;resize:none;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:16px;max-height:140px;background:var(--glass-strong);color:var(--ink)}
+.ia-form textarea{min-height:48px;height:48px;line-height:1.4;flex:1;min-width:0;resize:none;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:16px;max-height:140px;background:var(--glass-strong);color:var(--ink)}
 .ia-form button{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--wine);color:#fff;display:grid;place-items:center;touch-action:manipulation}
 .ia-form button:disabled{opacity:.4}
 .ia-aviso{padding:14px 16px;background:#FFF4DC;border-bottom:1px solid #F0D79A;font-size:13.5px;color:#5B4300}
@@ -320,7 +320,7 @@ async function desenharArte({formato, foto, titulo, subtitulo, chamada, estilo, 
   const gb=x.createLinearGradient(0,by,0,by+110); gb.addColorStop(0,'#86304D'); gb.addColorStop(1,'#6E1F39');
   x.fillStyle=gb; rr(x,72,by,W-144,110,55); x.fill(); x.fillStyle='#fff'; x.font='500 38px Poppins,sans-serif'; x.textAlign='center'; x.textBaseline='middle';
   x.fillText((chamada||'Fale com a gente no WhatsApp').slice(0,36),W/2,by+56);
-  x.fillStyle=claro?'#6E4F58':'#C9A7B1'; x.font='400 30px Poppins,sans-serif'; x.fillText('WhatsApp '+WHATS+'  ·  '+SITE,W/2,by+170);
+  x.fillStyle=claro?'#6E4F58':'#C9A7B1'; x.font='500 32px Poppins,sans-serif'; x.fillText('WhatsApp '+WHATS,W/2,by+165); x.font='400 24px Poppins,sans-serif'; x.fillText(SITE,W/2,by+210);
   x.textAlign='left';
   return c;
 }
