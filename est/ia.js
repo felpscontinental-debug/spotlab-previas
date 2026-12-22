@@ -88,6 +88,9 @@ body.ia-lock{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.ia-dots span{animation:none}.ia-form .ia-mic.rec{animation:none}}
 `;
 document.head.appendChild(css);
+/* visual 2027 (inspirado no Talmo): fundo neutro, menu em pílula no topo, cartões brancos */
+const css2=document.createElement('style'); css2.id='sl2css'; css2.textContent='body.sl2{background:#EEEBE9!important}\nbody.sl2::after,body.sl2::before{display:none!important}\nhtml:has(body.sl2){background:#EEEBE9!important}\nbody.sl2 .top{background:#EEEBE9!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important}\nbody.sl2 .layout{display:block!important}\nbody.sl2 .nav{position:static!important;display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;max-width:100%;gap:2px!important;background:#fff!important;border:0!important;box-shadow:none!important;border-radius:999px!important;padding:5px!important;margin:0 0 16px!important;width:auto!important}\nbody.sl2 .nav button{color:#4a3a3f!important;border-radius:999px!important;min-height:40px!important;padding:8px 13px!important;font-weight:500!important;background:transparent!important;white-space:nowrap;flex:none}\nbody.sl2 .nav button:hover{background:#F4EEF0!important}\nbody.sl2 .nav button.on{background:#5A1C33!important;color:#fff!important}\nbody.sl2 .glass,body.sl2 .card.glass,body.sl2 .kpi.glass,body.sl2 .tech.glass{background:#fff!important;border:0!important;box-shadow:0 1px 0 rgba(42,17,24,.04)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-radius:20px!important}\nbody.sl2 .kpis{gap:12px!important}\nbody.sl2 .kpis>.kpi:first-child{background:#5A1C33!important;color:#fff!important}\nbody.sl2 .kpis>.kpi:first-child *{color:#fff!important}\nbody.sl2 .kpis>.kpi:first-child .l{color:#E9CFD6!important}\nbody.sl2 .btn{box-shadow:none!important}\nbody.sl2 .b-wine{background:#5A1C33!important}\nbody.sl2 .b-line{background:#fff!important;border:0!important}\nbody.sl2 select,body.sl2 input,body.sl2 textarea{border-radius:12px!important}\n';
+document.head.appendChild(css2);
 
 
 /* ---------- utilidades ---------- */
@@ -684,6 +687,7 @@ render=function(){
   const tab=S.tab;
   if(nossa) S.tab='reservas';
   try{ _render.apply(this, arguments); } finally { if(nossa) S.tab=tab; }
+  document.body.classList.toggle('sl2', S.access!=='login');
   try{
     const nav=document.querySelector('nav.nav');
     if(nav && !nav.querySelector('[data-ia]')){
