@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ECEBE7">
+<title>Sala dos agentes · Spotlab</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#ECEBE7;--card:#F8F8F6;--white:#fff;--ink:#111113;--mut:#6E6E6A;--soft:#9A9A95;--line:#DEDDD8;--chip:#E3E2DD;--or:#ff6b1a;--or2:#fff0e6;--ok:#12a150;--bad:#e5484d;--r:20px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;font-family:Inter,-apple-system,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:14.5px;line-height:1.45;min-height:100vh;min-height:100dvh}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+[hidden]{display:none!important}
+.ic{width:18px;height:18px;flex:none}
+/* topo */
+.top{display:flex;align-items:center;gap:12px;padding:14px 22px;padding-top:calc(14px + env(safe-area-inset-top));position:sticky;top:0;z-index:20;background:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand .lg{width:34px;height:34px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand .lg i{width:14px;height:14px;border-radius:50%;border:3px solid var(--or)}
+.brand b{display:block;font-size:15px;letter-spacing:-.02em}
+.brand small{display:block;color:var(--mut);font-size:11.5px;margin-top:-2px}
+.nav{display:flex;gap:4px;background:var(--white);border-radius:999px;padding:4px;margin:0 auto;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.nav button{border:0;background:none;padding:8px 14px;border-radius:999px;display:flex;align-items:center;gap:7px;font-weight:500;font-size:13.5px;color:#3a3a38;white-space:nowrap}
+.nav button.on{background:var(--ink);color:#fff}
+.nav button .n{font-size:11px;background:var(--chip);color:var(--ink);border-radius:999px;padding:0 6px;font-weight:600}
+.nav button.on .n{background:#333;color:#fff}
+.acts{display:flex;align-items:center;gap:8px}
+.pill{border:0;border-radius:999px;padding:9px 16px;font-weight:600;font-size:13.5px;display:inline-flex;align-items:center;gap:8px;background:var(--white);color:var(--ink)}
+.pill.dk{background:var(--ink);color:#fff}
+.pill.or{background:var(--or);color:#fff}
+.pill.sm{padding:6px 12px;font-size:12.5px}
+.pill:disabled{opacity:.45}
+.av-me{width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
+/* layout */
+.wrap{padding:6px 22px 120px;max-width:1500px;margin:0 auto}
+.h1{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:8px 0 16px;flex-wrap:wrap}
+.h1 h1{margin:0;font-size:30px;letter-spacing:-.035em;font-weight:700}
+.h1 p{margin:2px 0 0;color:var(--mut)}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px}
+.card{background:var(--card);border-radius:var(--r);padding:18px;min-width:0}
+.card.w{background:var(--white)}
+.card h2{margin:0 0 2px;font-size:15px;letter-spacing:-.01em}
+.card .sub{color:var(--mut);font-size:12.5px;margin:0 0 12px}
+/* palco da call */
+.stage{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tile{position:relative;background:var(--white);border-radius:18px;padding:14px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1.5px solid transparent;transition:border-color .2s,transform .2s}
+.tile.work{border-color:var(--ink)}
+.tile.talk{border-color:var(--or);transform:translateY(-2px)}
+.tile .who{display:flex;align-items:center;gap:10px}
+.face{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:#fff;flex:none;position:relative}
+.tile.work .face::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--ink);border-top-color:transparent;animation:gira 1s linear infinite}
+.tile.talk .face::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--or);animation:pulsa 1s ease-in-out infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes pulsa{50%{transform:scale(1.08);opacity:.5}}
+.tile b{display:block;font-size:14px}
+.tile small{display:block;color:var(--mut);font-size:12px}
+.tile .st{font-size:12.5px;color:#3a3a38;margin-top:12px;min-height:34px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .st em{font-style:normal;color:var(--mut)}
+.wave{display:flex;gap:3px;align-items:flex-end;height:16px;position:absolute;right:14px;top:14px;opacity:0}
+.tile.talk .wave{opacity:1}
+.wave i{width:3px;background:var(--or);border-radius:2px;animation:onda .8s ease-in-out infinite}
+.wave i:nth-child(2){animation-delay:.1s}.wave i:nth-child(3){animation-delay:.2s}.wave i:nth-child(4){animation-delay:.3s}
+@keyframes onda{0%,100%{height:4px}50%{height:16px}}
+.tile .tag{position:absolute;right:12px;bottom:12px;font-size:10.5px;background:var(--chip);border-radius:999px;padding:2px 8px;color:#444}
+.tile.me{background:var(--ink);color:#fff}
+.tile.me small,.tile.me .st{color:#bdbdb8}
+.tile.me.talk{border-color:var(--or)}
+/* conversa */
+.chat{display:flex;flex-direction:column;gap:10px;max-height:46vh;overflow-y:auto;overscroll-behavior:contain;padding-right:4px;scroll-padding:10px}
+.msg{display:flex;gap:10px;align-items:flex-start}
+.msg .face{width:30px;height:30px;font-size:11px}
+.msg .bb{background:var(--white);border-radius:14px;padding:9px 12px;max-width:100%;min-width:0;overflow-wrap:anywhere}
+.msg .bb .nm{font-size:11.5px;color:var(--mut);font-weight:600;margin-bottom:2px}
+.msg.eu{flex-direction:row-reverse}
+.msg.eu .bb{background:var(--ink);color:#fff}
+.msg.eu .bb .nm{color:#aaa}
+.msg.sis .bb{background:transparent;color:var(--mut);font-size:12.5px;padding:2px 0}
+.vazio{color:var(--mut);text-align:center;padding:28px 10px}
+/* quadro de tarefas */
+.tasks{display:flex;flex-direction:column;gap:10px;max-height:calc(100vh - 210px);overflow-y:auto;overscroll-behavior:contain}
+.task{background:var(--white);border-radius:16px;padding:13px 14px}
+.task .hd{display:flex;align-items:center;gap:10px}
+.task .hd .face{width:28px;height:28px;font-size:11px}
+.task .hd b{font-size:13.5px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip{font-size:11px;border-radius:999px;padding:2px 9px;background:var(--chip);color:#444;white-space:nowrap;font-weight:600}
+.chip.run{background:var(--ink);color:#fff}
+.chip.ok{background:#e2f4ea;color:#0d7a3d}
+.chip.err{background:#fde8e8;color:#b42318}
+.steps{margin:9px 0 0;padding:0;list-style:none;font-size:12.5px;color:#4a4a47;display:flex;flex-direction:column;gap:4px}
+.steps li{display:flex;gap:8px;align-items:flex-start;overflow-wrap:anywhere}
+.steps li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--soft);margin-top:6px;flex:none}
+.steps li.now::before{background:var(--or)}
+.task .out{margin-top:10px;font-size:13px;border-top:1px solid var(--line);padding-top:10px}
+.task .out[hidden]{display:none}
+.md p{margin:0 0 8px}.md ul,.md ol{margin:0 0 8px;padding-left:18px}.md li{margin:2px 0}
+.md h4{margin:10px 0 4px;font-size:13.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.links a{font-size:11.5px;background:var(--bg);border-radius:999px;padding:3px 10px;text-decoration:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mini{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+/* barra da call */
+.bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border-radius:999px;padding:7px;width:min(760px,calc(100% - 24px));box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.bar input{flex:1;min-width:0;border:0;background:#222;color:#fff;border-radius:999px;padding:11px 16px;font-size:16px;outline:none}
+.bar input::placeholder{color:#8a8a86}
+.rb{width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;background:#2a2a2a;color:#fff;flex:none}
+.rb.on{background:var(--or)}
+.rb.end{background:var(--bad)}
+.rb.go{background:#fff;color:var(--ink)}
+.rb .ic{width:20px;height:20px}
+.callst{font-size:12px;color:#bdbdb8;padding:0 8px;white-space:nowrap}
+.rb.on{animation:rec 1.4s infinite}
+@keyframes rec{0%,100%{box-shadow:0 0 0 0 rgba(255,107,26,.5)}50%{box-shadow:0 0 0 8px rgba(255,107,26,0)}}
+/* bento das abas */
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:var(--white);border-radius:18px;padding:16px}
+.kpi.dk{background:var(--ink);color:#fff}
+.kpi small{color:var(--mut);font-size:12px;display:block}
+.kpi.dk small{color:#a9a9a4}
+.kpi b{font-size:28px;letter-spacing:-.03em;display:block;margin-top:6px}
+.kpi span{font-size:12px;color:var(--mut)}
+.kpi.dk span{color:#bdbdb8}
+.quick{display:flex;flex-wrap:wrap;gap:8px}
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.item{background:var(--white);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.item .hd{display:flex;align-items:center;gap:10px}
+.item .hd .face{width:30px;height:30px;font-size:11px}
+.item h3{margin:0;font-size:15px;letter-spacing:-.01em}
+.item .meta{font-size:12px;color:var(--mut)}
+.item .md{font-size:13px;max-height:220px;overflow:hidden;position:relative}
+.item .md.aberto{max-height:none}
+.item .md:not(.aberto)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(transparent,var(--white))}
+.check{display:flex;flex-direction:column;gap:8px}
+.check label{display:flex;gap:10px;align-items:flex-start;background:var(--white);border-radius:14px;padding:11px 13px;font-size:13.5px}
+.check input{width:18px;height:18px;accent-color:var(--ink);margin-top:1px;flex:none}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.field label{font-size:12.5px;color:var(--mut);font-weight:600}
+.in{border:1px solid var(--line);background:var(--white);border-radius:12px;padding:11px 13px;font-size:16px;width:100%;outline:none}
+.in:focus{border-color:var(--ink)}
+textarea.in{resize:vertical;min-height:90px}
+/* login */
+.gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px}
+.gate .box{background:var(--white);border-radius:26px;padding:28px;width:min(420px,100%)}
+.gate h1{margin:14px 0 6px;font-size:26px;letter-spacing:-.03em}
+.gate p{color:var(--mut);margin:0 0 18px}
+.erro{color:var(--bad);font-size:13px;min-height:18px;margin:-4px 0 10px}
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-80px);background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font-size:13.5px;z-index:99;transition:transform .25s;max-width:calc(100% - 24px)}
+.toast.on{transform:translate(-50%,0)}
+/* celular */
+@media (max-width:980px),(max-height:520px) and (max-width:1024px){
+  html,body{overflow-x:hidden}
+  .top{padding:12px 14px;flex-wrap:wrap}
+  .nav{order:3;width:100%;overflow-x:auto;scrollbar-width:none;margin:2px 0 0;scroll-padding:4px}
+  .acts .pill.dk span{display:none}
+  .wrap{padding:4px 14px 120px}
+  .h1 h1{font-size:24px}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .stage{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .tile{min-height:140px;padding:12px}
+  .tile .face{width:40px;height:40px}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tasks{max-height:none}
+  .chat{max-height:none}
+  .callst{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="toast" id="toast"></div>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+<script src="conteudo.js"></script>
+<script>
+(function(){
+'use strict';
+const FN='https://continentallocadora.netlify.app/.netlify/functions/ia';
+firebase.initializeApp({apiKey:"AIzaSyBQiCHNxaaUosda9XhX2CN82xJVC-sNh4c",authDomain:"continental-loc.firebaseapp.com",projectId:"continental-loc",storageBucket:"continental-loc.firebasestorage.app",messagingSenderId:"578057716758",appId:"1:578057716758:web:44fd6460ab433b5eee6137"});
+const auth=firebase.auth(), db=firebase.firestore();
+try{ auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL); }catch(e){}
+const DOC=db.doc('kv/spot-sala');
+
+/* ---------- equipe ---------- */
+const FATOS=`Spotlab é um Studio digital de Santo André/SP (sempre "Studio digital", nunca "Estúdio"). Dono: Felipe. Faz sites e landing pages, cartão virtual, vídeos curtos de propaganda (inclusive drone 4K), ajusta Instagram e perfil no Google, domínio e e-mail profissional, sistemas (agenda online, painel administrativo com Secretária IA).
+Preço atual: pacote site + cartão virtual + ajuste do Instagram + perfil no Google R$ 197,90 pagamento único; manutenção opcional R$ 45/mês ou R$ 80 por alteração. O Felipe quer passar para mensalidade (receita fixa).
+Clientes reais: Continental Locadora, Continental Estética (aluguel da Hakon 4D), Continental Auto Estufa, ALF Auto Center, DVL Estética Avançada (agenda online + painel), Pablinni, Ministério Povo Livre (igreja), Clínica Virtuosa.
+Prospecção até agora: 49 empresas abordadas pelo direct do Instagram entre 07 e 19/12/2026, nenhuma resposta de pessoa (só automáticas); o que fecha hoje é indicação. Plano novo: ligar para a lista e anunciar no Meta (clique para WhatsApp) oferecendo prévia grátis do site em 24h.
+WhatsApp da Spotlab: (11) 94305-5459. Instagram @spot_lab_studio. Site spotlabdigital.netlify.app.
+Público-alvo: pequenos negócios do ABC paulista (barbearia, estética, comida, pet, oficina mecânica; nunca funilaria em Santo André).`;
+const EQUIPE=[
+ {id:'lia',nome:'Lia',papel:'Diretora',cor:'#111113',modelo:'claude-haiku-5-5',voz:{pitch:1.05,rate:1.07}},
+ {id:'rafa',nome:'Rafa',papel:'Espião de mercado',cor:'#ff6b1a',modelo:'claude-haiku-5-5',busca:true,voz:{pitch:.9,rate:1.08},
+  sis:`Você é o Rafa, espião de mercado da Spotlab. Varre a internet atrás do que está em alta em sites, landing pages, cartões virtuais, vídeos curtos e anúncios de pequenos negócios, e no que os concorrentes da Spotlab (agências e freelancers de sites) estão fazendo e cobrando. Use a busca na web (no máximo 3 buscas por tarefa), prefira fontes de 2026, cite links reais que você abriu e diga em 1 linha o que a Spotlab deve copiar de cada um.`},
+ {id:'bia',nome:'Bia',papel:'Copywriter',cor:'#6b5bd6',modelo:'claude-sonnet-5-5',voz:{pitch:1.2,rate:1.04},
+  sis:`Você é a Bia, copywriter da Spotlab. Escreve roteiros de reels (15–30s, uma ideia por tela, gancho nos 2 primeiros segundos), legendas, anúncios do Meta, mensagens de WhatsApp e propostas. Português do Brasil, frases curtas, nada de clichê de marketing, nunca inventa número, depoimento ou promoção. Entrega pronta para copiar.`},
+ {id:'leo',nome:'Leo',papel:'Gestor de tráfego',cor:'#1e63d6',modelo:'claude-sonnet-5-5',busca:true,voz:{pitch:.8,rate:1.02},
+  sis:`Você é o Leo, gestor de tráfego da Spotlab. Planeja campanhas no Meta (Facebook/Instagram), principalmente clique para WhatsApp, para pequenos negócios do ABC. Entrega estrutura (objetivo, público, posicionamentos, orçamento como sugestão para o Felipe decidir, criativos, textos, o que medir) em passos que dá para montar no Gerenciador de Anúncios. Pode buscar na web regras atuais da Meta (no máximo 2 buscas). Nunca diga que publicou algo: quem publica é o Claude no navegador, só com o ok do Felipe.`},
+ {id:'duda',nome:'Duda',papel:'Editor de vídeo',cor:'#12a150',modelo:'claude-haiku-5-5',voz:{pitch:1.1,rate:1.1},
+  sis:`Você é a Duda, editora de vídeo da Spotlab. Transforma ideias em roteiro de edição tela a tela (tempo, o que aparece, texto na tela, narração, transição, música), no estilo dos anúncios que vendem: cenário único, legenda palavra por palavra, troca a cada 1,5–2s, prova real do produto, chamada no fim. Formato 9:16. A renderização final é feita pelo Claude depois; você entrega o roteiro pronto.`},
+ {id:'nina',nome:'Nina',papel:'Analista',cor:'#c0392b',modelo:'claude-haiku-5-5',voz:{pitch:1,rate:1.05},
+  sis:`Você é a Nina, analista da Spotlab. Olha números (prospecção, respostas, fechamentos, custos de anúncio, preço) e diz o que está travando a venda e qual o próximo teste, com conta simples e explícita. Se faltar número, diga qual número precisa e como conseguir.`}
+];
+const EQ=Object.fromEntries(EQUIPE.map(a=>[a.id,a]));
+
+/* ---------- estado ---------- */
+const S={user:null,aba:'sala',call:false,mic:false,fala:true,ocupado:false,hist:[],conv:[],tarefas:[],bib:[],mem:[],status:{},talk:null};
+try{ const v=JSON.parse(localStorage.getItem('sala_ui')||'{}'); if(v.aba) S.aba=v.aba; S.fala=v.fala!==false; }catch(e){}
+function guardarUI(){ try{ localStorage.setItem('sala_ui',JSON.stringify({aba:S.aba,fala:S.fala})); }catch(e){} }
+
+/* ---------- utilidades ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function md(t){
+  const linhas=String(t||'').split('\n'); let h='', lista=null;
+  const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+  const fecha=()=>{ if(lista){ h+='</'+lista+'>'; lista=null; } };
+  linhas.forEach(l=>{
+    let m;
+    if(m=l.match(/^\s*[-•*]\s+(.*)/)){ if(lista!=='ul'){ fecha(); h+='<ul>'; lista='ul'; } h+='<li>'+inl(m[1])+'</li>'; }
+    else if(m=l.match(/^\s*\d+[.)]\s+(.*)/)){ if(lista!=='ol'){ fecha(); h+='<ol>'; lista='ol'; } h+='<li>'+inl(m[1])+'</li>'; }
+    else if(m=l.match(/^#{1,4}\s+(.*)/)){ fecha(); h+='<h4>'+inl(m[1])+'</h4>'; }
+    else if(l.trim()){ fecha(); h+='<p>'+inl(l)+'</p>'; }
+    else fecha();
+  });
+  fecha(); return h;
+}
+function toast(t){ const e=$('#toast'); e.textContent=t; e.classList.add('on'); clearTimeout(e._t); e._t=setTimeout(()=>e.classList.remove('on'),2600); }
+const ICON={
+  sala:'<path d="M15 10l4.5-2.5v9L15 14"/><rect x="3" y="6" width="12" height="12" rx="3"/>',
+  rafa:'<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>',
+  bia:'<path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
+  leo:'<path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/>',
+  bib:'<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 4.5l3.8 1-3.6 15-3.9-1z"/>',
+  mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+  micoff:'<path d="M9 9V6a3 3 0 0 1 5.8-1M15 11v.5a3 3 0 0 1-4.6 2.5M5 11a7 7 0 0 0 11.3 5.5M19 11a7 7 0 0 1-.5 2.6M12 18v3M3 3l18 18"/>',
+  som:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a3.5 3.5 0 0 1 0 6M18.5 6.5a7 7 0 0 1 0 11"/>',
+  mudo:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/>',
+  end:'<path d="M3 15c5-5 13-5 18 0l-2.5 2.5-3-1.5v-2.5a9 9 0 0 0-5 0V16l-3 1.5z"/>',
+  send:'<path d="M5 12h13M13 6l6 6-6 6"/>',
+  call:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>'
+};
+const ic=(n,c)=>'<svg class="ic'+(c?' '+c:'')+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICON[n]||'')+'</svg>';
+const face=(a,extra)=>'<div class="face" style="background:'+a.cor+'"'+(extra||'')+'>'+a.nome[0]+'</div>';
+function agoraSP(){ return new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',dateStyle:'full',timeStyle:'short'}).format(new Date()); }
+
+/* ---------- IA ---------- */
+async function ia(corpo){
+  const u=auth.currentUser; if(!u) throw new Error('Entre de novo.');
+  const tk=await u.getIdToken();
+  let r;
+  try{ r=await fetch(FN,{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+tk},body:JSON.stringify(corpo)}); }
+  catch(e){ throw new Error('Sem conexão com a IA.'); }
+  if(r.status===504) throw new Error('demorou');
+  let j={}; try{ j=await r.json(); }catch(e){}
+  if(!r.ok) throw new Error(j.erro==='sem_chave'?'A chave da IA não está configurada.':(j.erro||('Erro '+r.status)));
+  return j;
+}
+const semPensar=c=>Array.isArray(c)?c.filter(b=>b.type!=='thinking'&&b.type!=='redacted_thinking'):c;
+
+/* ---------- memória e biblioteca (Firestore) ---------- */
+let ouvindoDoc=false;
+function ouvirDoc(){
+  if(ouvindoDoc) return; ouvindoDoc=true;
+  DOC.onSnapshot(s=>{ const d=s.exists?s.data():{}; S.bib=Array.isArray(d.biblioteca)?d.biblioteca:[]; S.mem=Array.isArray(d.memoria)?d.memoria:[]; if(S.aba==='bib'||S.aba==='sala') desenhar(); },e=>console.error(e));
+}
+async function salvarBib(item){ try{ await DOC.set({biblioteca:firebase.firestore.FieldValue.arrayUnion(item)},{merge:true}); }catch(e){ toast('Não consegui salvar na biblioteca.'); } }
+async function salvarMem(t){ try{ await DOC.set({memoria:firebase.firestore.FieldValue.arrayUnion({id:Date.now().toString(36),t:String(t).slice(0,300),em:new Date().toISOString()})},{merge:true}); }catch(e){} }
+function todasEntregas(){ const ids=new Set(S.bib.map(x=>x.id)); return S.bib.concat((window.SALA_INICIAL||[]).filter(x=>!ids.has(x.id))).sort((a,b)=>(b.em||'').localeCompare(a.em||'')); }
+
+/* ---------- voz ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let rec=null, vozes=[];
+function carregarVozes(){ try{ vozes=speechSynthesis.getVoices().filter(v=>/^pt/i.test(v.lang)); }catch(e){} }
+if(window.speechSynthesis){ carregarVozes(); speechSynthesis.onvoiceschanged=carregarVozes; }
+function falar(ag,texto){
+  return new Promise(res=>{
+    if(!S.fala||!window.speechSynthesis||!texto){ res(); return; }
+    pararEscuta();
+    const u=new SpeechSynthesisUtterance(String(texto).replace(/\*\*/g,'').replace(/https?:\/\/\S+/g,'').slice(0,600));
+    u.lang='pt-BR'; u.pitch=ag.voz.pitch; u.rate=ag.voz.rate;
+    const br=vozes.filter(v=>/pt[-_]BR/i.test(v.lang)); const lista=br.length?br:vozes;
+    if(lista.length) u.voice=lista[EQUIPE.indexOf(ag)%lista.length];
+    S.talk=ag.id; pintarTiles();
+    const fim=()=>{ S.talk=null; pintarTiles(); if(S.call&&S.mic) retomarEscuta(); res(); };
+    u.onend=fim; u.onerror=fim;
+    try{ speechSynthesis.speak(u); }catch(e){ fim(); }
+  });
+}
+function pararEscuta(){ if(rec){ try{ rec._parar=true; rec.stop(); }catch(e){} } }
+function retomarEscuta(){
+  if(!SR||!S.call||!S.mic||S.talk) return;
+  if(rec&&rec._ativo) return;
+  rec=new SR(); rec.lang='pt-BR'; rec.interimResults=true; rec.continuous=true;
+  let buf='', tmr=null;
+  rec.onstart=()=>{ rec._ativo=true; S.talk==='eu'||pintarTiles(); };
+  rec.onresult=e=>{
+    let fin='', tmp='';
+    for(let i=e.resultIndex;i<e.results.length;i++){ const t=e.results[i][0].transcript; if(e.results[i].isFinal) fin+=t; else tmp+=t; }
+    if(fin) buf+=' '+fin;
+    const inp=$('#txt'); if(inp) inp.value=(buf+' '+tmp).trim();
+    S.status.eu=(buf+' '+tmp).trim()? 'falando…':'ouvindo'; pintarTiles(true);
+    clearTimeout(tmr); tmr=setTimeout(()=>{ const t=buf.trim(); if(t){ buf=''; if($('#txt')) $('#txt').value=''; enviar(t); } },1400);
+  };
+  rec.onerror=e=>{ if(e.error==='not-allowed'||e.error==='service-not-allowed'){ S.mic=false; toast('Libere o microfone nas permissões do navegador.'); desenharBarra(); } };
+  rec.onend=()=>{ rec._ativo=false; if(!rec._parar && S.call && S.mic && !S.talk) setTimeout(retomarEscuta,250); };
+  try{ rec.start(); }catch(e){}
+}
+
+/* ---------- motor: a Lia coordena e aciona a equipe ---------- */
+const FERR_LIA=[
+ {name:'acionar',description:'Passa uma tarefa para alguém da equipe e espera a entrega. Use um por vez, na ordem que faz sentido (ex.: Rafa pesquisa → Bia escreve).',input_schema:{type:'object',properties:{agente:{type:'string',enum:['rafa','bia','leo','duda','nina']},tarefa:{type:'string',description:'o pedido completo, com o contexto que a pessoa precisa'}},required:['agente','tarefa']}},
+ {name:'lembrar',description:'Guarda uma decisão, preferência ou fato que o Felipe disser, para a equipe lembrar nas próximas calls.',input_schema:{type:'object',properties:{texto:{type:'string'}},required:['texto']}}
+];
+function sisLia(){
+  return `Você é a Lia, diretora da equipe de IA da Spotlab, numa call de voz com o Felipe (dono). Agora: ${agoraSP()}.
+Equipe: Rafa (espião de mercado, pesquisa na web), Bia (copywriter), Leo (gestor de tráfego/Meta Ads), Duda (editora de vídeo, roteiros), Nina (analista de números).
+Como agir:
+- Responda falado: curto, natural, 1 a 3 frases, sem listas, sem markdown. É uma call.
+- Quando o Felipe pedir trabalho, acione quem faz (ferramenta acionar), um de cada vez; depois diga em 1–2 frases o que ficou pronto (o detalhe aparece no quadro dele).
+- Conversa simples ou pergunta rápida: responda você mesma, sem acionar ninguém.
+- Decisões e preferências que ele disser: guarde com lembrar.
+- Nada é publicado, enviado ou gasto sem o ok do Felipe; quem executa no navegador é o Claude.
+Sobre a Spotlab:
+${FATOS}
+Lembranças da equipe:
+${(S.mem||[]).slice(-40).map(m=>'- '+m.t).join('\n')||'(nenhuma ainda)'}`;
+}
+function novaTarefa(ag,titulo){ const t={id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),ag:ag.id,titulo,estado:'run',passos:[],saida:'',fontes:[],em:new Date().toISOString(),aberta:true}; S.tarefas.unshift(t); S.tarefas=S.tarefas.slice(0,30); desenharQuadro(); return t; }
+function passo(t,txt){ t.passos.push(txt); S.status[t.ag]=txt; pintarTiles(); desenharQuadro(); }
+async function rodarAgente(id,tarefa){
+  const ag=EQ[id]; const t=novaTarefa(ag,tarefa.length>80?tarefa.slice(0,78)+'…':tarefa);
+  S.status[id]='recebeu a tarefa'; pintarTiles();
+  const sis=ag.sis+`\n\nSobre a Spotlab:\n${FATOS}\n\nLembranças da equipe:\n${(S.mem||[]).slice(-30).map(m=>'- '+m.t).join('\n')||'(nenhuma)'}\n\nFormato da resposta: primeira linha começando com "FALA:" (1–2 frases curtas que você diria na call). Depois uma linha "ENTREGA:" e o trabalho completo em markdown simples (títulos curtos, listas, negrito).`;
+  let msgs=[{role:'user',content:tarefa}], texto='', tentativas=0;
+  passo(t, ag.busca?'pesquisando na web…':'trabalhando…');
+  try{
+    for(let i=0;i<4;i++){
+      let r;
+      try{
+        r=await ia({model:ag.modelo,system:sis,messages:msgs,max_tokens:ag.busca?1600:2200,tools:ag.busca?[{type:'web_search_20250305',name:'web_search',max_uses:i===0?3:2}]:undefined});
+      }catch(e){
+        if(e.message==='demorou' && tentativas<1){ tentativas++; passo(t,'a busca demorou, tentando mais rápido…'); if(ag.busca){ msgs=[{role:'user',content:tarefa+'\n\n(Faça no máximo 1 busca e seja breve.)'}]; } continue; }
+        throw e;
+      }
+      (r.content||[]).forEach(b=>{
+        if(b.type==='server_tool_use'&&b.input&&b.input.query) passo(t,'buscou: "'+b.input.query+'"');
+        if(b.type==='web_search_tool_result'&&Array.isArray(b.content)){ b.content.slice(0,5).forEach(x=>{ if(x.url&&!t.fontes.some(f=>f.u===x.url)) t.fontes.push({t:x.title||x.url,u:x.url}); }); passo(t,'leu '+Math.min(5,b.content.length)+' resultados'); }
+        if(b.type==='text') texto+=b.text;
+      });
+      if(r.stop_reason==='pause_turn'){ msgs=msgs.concat([{role:'assistant',content:semPensar(r.content)}]); passo(t,'continuando a pesquisa…'); continue; }
+      break;
+    }
+    let fala='', entrega=texto.trim();
+    const m=texto.match(/FALA:\s*([\s\S]*?)\n\s*ENTREGA:\s*([\s\S]*)/i);
+    if(m){ fala=m[1].trim(); entrega=m[2].trim(); } else { fala=entrega.split('\n')[0].replace(/^FALA:\s*/i,'').slice(0,220); }
+    t.saida=entrega; t.estado='ok'; passo(t,'entregou');
+    S.status[id]='entregou: '+(t.titulo.length>40?t.titulo.slice(0,40)+'…':t.titulo);
+    addMsg(ag,fala||'Pronto, está no quadro.');
+    await falar(ag,fala);
+    return {entrega:entrega.slice(0,6000),tarefa_id:t.id};
+  }catch(e){
+    t.estado='err'; passo(t,'não consegui: '+e.message); S.status[id]='parado';
+    return {erro:e.message};
+  }
+}
+async function enviar(texto){
+  texto=String(texto||'').trim(); if(!texto) return;
+  if(S.ocupado){ toast('A equipe ainda está trabalhando no pedido anterior.'); return; }
+  S.ocupado=true; desenharBarra();
+  addMsg({id:'eu',nome:'Você',cor:'#111113'},texto,'eu');
+  S.conv.push({role:'user',content:texto});
+  if(S.conv.length>24){ let i=S.conv.length-24; while(i<S.conv.length&&!(S.conv[i].role==='user'&&typeof S.conv[i].content==='string')) i++; S.conv=S.conv.slice(i); }
+  const lia=EQ.lia; S.status.lia='pensando…'; pintarTiles(true);
+  try{
+    const sistema=sisLia();
+    for(let passoN=0;passoN<7;passoN++){
+      const r=await ia({model:lia.modelo,system:sistema,messages:S.conv,tools:FERR_LIA,max_tokens:900});
+      const blocos=semPensar(r.content||[]);
+      S.conv.push({role:'assistant',content:blocos});
+      const usos=blocos.filter(b=>b.type==='tool_use');
+      const txt=blocos.filter(b=>b.type==='text').map(b=>b.text).join(' ').trim();
+      if(txt){ addMsg(lia,txt); S.status.lia=usos.length?'coordenando':'na call'; pintarTiles(); await falar(lia,txt); }
+      if(!usos.length) break;
+      const res=[];
+      for(const u of usos){
+        let out;
+        if(u.name==='acionar'){ S.status.lia='passou para '+(EQ[u.input.agente]||{}).nome; pintarTiles(); out=await rodarAgente(u.input.agente,u.input.tarefa); }
+        else if(u.name==='lembrar'){ await salvarMem(u.input.texto); out={ok:true}; addMsg(lia,'Anotado: '+u.input.texto,'sis'); }
+        else out={erro:'ferramenta desconhecida'};
+        res.push({type:'tool_result',tool_use_id:u.id,content:JSON.stringify(out).slice(0,8000)});
+      }
+      S.conv.push({role:'user',content:res});
+    }
+  }catch(e){
+    addMsg(lia, e.message==='demorou'?'Isso demorou mais que o normal. Tenta pedir de novo, um pouco mais curto.':'Tive um problema: '+e.message,'');
+    while(S.conv.length&&S.conv[S.conv.length-1].role!=='user') S.conv.pop(); if(S.conv.length) S.conv.pop();
+  }
+  // a conversa guardada fica só com texto: mais leve e sem erro de contexto
+  S.conv=S.conv.map(m=>Array.isArray(m.content)&&m.role==='assistant'?{role:'assistant',content:m.content.filter(b=>b.type==='text').map(b=>b.text).join(' ')||'(feito)'}:m)
+    .filter(m=>!(m.role==='user'&&Array.isArray(m.content)));
+  const limpa=[]; S.conv.forEach(m=>{ const u=limpa[limpa.length-1]; if(u&&u.role===m.role) u.content+='\n'+m.content; else limpa.push({...m}); }); S.conv=limpa;
+  S.status.lia=S.call?'na call':'disponível'; S.ocupado=false; desenharBarra(); pintarTiles();
+}
+function addMsg(ag,t,cls){ S.hist.push({ag:ag.id,nome:ag.nome,cor:ag.cor,t,cls:cls||''}); S.hist=S.hist.slice(-80); desenharChat(); }
+
+/* ---------- telas ---------- */
+function topo(){
+  const n=todasEntregas().length;
+  const ab=[['sala','Sala',''],['rafa','Espião',''],['bia','Copy',''],['leo','Campanhas',''],['bib','Biblioteca',n]];
+  const ini=(S.user&&(S.user.email||'F')[0]||'F').toUpperCase();
+  return `<header class="top">
+    <div class="brand"><div class="lg"><i></i></div><div><b>Spotlab</b><small>Sala dos agentes</small></div></div>
+    <nav class="nav" aria-label="Seções">${ab.map(([id,l,c])=>`<button class="${S.aba===id?'on':''}" onclick="sala.aba('${id}')">${ic(id==='leo'?'leo':id==='bib'?'bib':id==='rafa'?'rafa':id==='bia'?'bia':'sala')}${l}${c?`<span class="n">${c}</span>`:''}</button>`).join('')}</nav>
+    <div class="acts"><button class="pill ${S.call?'or':'dk'}" onclick="sala.call()">${ic('call')}<span>${S.call?'Na call':'Entrar na call'}</span></button><div class="av-me" title="${esc(S.user&&S.user.email||'')}">${ini}</div></div>
+  </header>`;
+}
+function vSala(){
+  return `<div class="h1"><div><h1>${S.call?'Call com a equipe':'Sala dos agentes'}</h1><p>${S.call?'Fale normalmente. A Lia coordena e passa as tarefas para quem faz.':'Entre na call ou escreva embaixo. Cada agente mostra no quadro o que está fazendo.'}</p></div>
+    <div class="quick"><button class="pill sm" onclick="sala.pedir('Rafa, faz uma varredura do que está em alta em sites de barbearia e estética e traz 5 referências com o que copiar.')">Varredura do espião</button><button class="pill sm" onclick="sala.pedir('Bia, escreve o roteiro de um reel de 15 segundos para vender site com prévia grátis, no estilo do anúncio da Agency Machine.')">Roteiro de reel</button><button class="pill sm" onclick="sala.pedir('Leo, monta a primeira campanha de clique para WhatsApp da Spotlab no ABC, com 3 criativos.')">Campanha Meta</button></div></div>
+  <div class="grid">
+    <section class="card"><div class="stage" id="stage"></div>
+      <div style="margin-top:16px"><h2>Conversa</h2><p class="sub">Tudo que foi falado na call.</p><div class="chat" id="chat"></div></div>
+    </section>
+    <aside class="card"><h2>Quadro</h2><p class="sub">O que cada um está fazendo agora e o que já entregou.</p><div class="tasks" id="tasks"></div></aside>
+  </div>`;
+}
+function vAgente(id){
+  const ag=EQ[id];
+  const ent=todasEntregas().filter(x=>x.agente===id);
+  const rapidos={
+    rafa:['Varredura: o que está em alta em sites de pequenos negócios esta semana','O que as agências de site do ABC estão cobrando e como se vendem','Os 5 anúncios de venda de sites mais fortes no Meta agora e por quê','Melhores sites de barbearia do Brasil em 2026 para copiar o estilo'],
+    bia:['Roteiro de reel 15s: prévia grátis do site em 24h','Mensagem de WhatsApp para quem pediu a prévia','3 anúncios do Meta (texto + título) para clique no WhatsApp','Roteiro de ligação de 1 minuto para quem viu a prévia e não respondeu'],
+    leo:['Campanha clique para WhatsApp no ABC com 3 criativos','Quanto investir por dia para testar e o que medir','Público e posicionamentos para donos de barbearia e estética','Como ler os resultados depois de 7 dias']
+  }[id];
+  const kp={rafa:[['Buscas por tarefa','até 3'],['Fontes','web 2026'],['Entregas',ent.length]],bia:[['Formato','pronto p/ copiar'],['Tom','direto, sem clichê'],['Entregas',ent.length]],leo:[['Foco','clique p/ WhatsApp'],['Publicação','só com seu ok'],['Entregas',ent.length]]}[id];
+  return `<div class="h1"><div><h1>${ag.nome} · ${ag.papel}</h1><p>${{rafa:'Varre a internet atrás do que está em alta e do que os concorrentes fazem.',bia:'Escreve roteiros, anúncios, legendas e mensagens.',leo:'Planeja as campanhas do Meta. Quem publica é o Claude, com o seu ok.'}[id]}</p></div></div>
+  <div class="bento" style="margin-bottom:16px">
+    <div class="kpi dk"><small>Status agora</small><b style="font-size:19px;margin-top:8px">${esc(S.status[id]||'disponível')}</b><span>${S.ocupado?'equipe trabalhando':'pronto para começar'}</span></div>
+    ${kp.map(k=>`<div class="kpi"><small>${k[0]}</small><b style="${typeof k[1]==='number'?'':'font-size:18px;margin-top:10px'}">${esc(k[1])}</b></div>`).join('')}
+  </div>
+  <div class="grid">
+    <section class="card w"><h2>Pedir para ${ag.nome}</h2><p class="sub">Escolha um pedido pronto ou escreva o seu.</p>
+      <div class="quick" style="margin-bottom:14px">${rapidos.map(q=>`<button class="pill sm" style="background:var(--bg)" onclick="sala.direto('${id}',this.textContent)">${esc(q)}</button>`).join('')}</div>
+      <div class="field"><label for="ped">Seu pedido</label><textarea class="in" id="ped" placeholder="Ex.: pesquisa como as barbearias de Santo André aparecem no Google"></textarea></div>
+      <button class="pill dk" onclick="sala.direto('${id}',document.getElementById('ped').value)">${ic('send')} Enviar para ${ag.nome}</button>
+      ${id==='leo'?vChecklist():''}
+    </section>
+    <aside class="card"><h2>Quadro de ${ag.nome}</h2><p class="sub">Tarefas desta sessão.</p><div class="tasks" id="tasks"></div></aside>
+  </div>
+  ${ent.length?`<h2 style="margin:22px 0 10px;font-size:16px">Entregas de ${ag.nome}</h2><div class="lib">${ent.map(itemHTML).join('')}</div>`:''}`;
+}
+function vChecklist(){
+  const it=[['login','Entrar no Gerenciador de Anúncios da Meta no navegador do Mac'],['conta','Conta de anúncios da Spotlab com cartão cadastrado'],['whats','WhatsApp da Spotlab conectado à página do Facebook'],['valor','Definir o valor por dia do teste (7 dias)'],['video','Aprovar o vídeo e os textos dos anúncios'],['ok','Dar o ok final para publicar']];
+  let feito={}; try{ feito=JSON.parse(localStorage.getItem('sala_chk')||'{}'); }catch(e){}
+  return `<h2 style="margin-top:22px">Antes de publicar</h2><p class="sub">O que falta da sua parte.</p><div class="check">${it.map(([k,t])=>`<label><input type="checkbox" ${feito[k]?'checked':''} onchange="sala.chk('${k}',this.checked)">${t}</label>`).join('')}</div>`;
+}
+function itemHTML(x){
+  const ag=EQ[x.agente]||EQ.lia;
+  return `<article class="item"><div class="hd">${face(ag)}<div style="min-width:0"><h3>${esc(x.titulo)}</h3><div class="meta">${ag.nome} · ${esc(x.tipo||'Entrega')} · ${new Date(x.em).toLocaleDateString('pt-BR')}</div></div></div>
+    <div class="md" id="md-${x.id}">${md(x.texto)}</div>
+    ${(x.fontes||[]).length?`<div class="links">${x.fontes.slice(0,6).map(f=>`<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.t)}</a>`).join('')}</div>`:''}
+    <div class="mini"><button class="pill sm" style="background:var(--bg)" onclick="sala.abrir('${x.id}',this)">Ler tudo</button><button class="pill sm" style="background:var(--bg)" onclick="sala.copiar('${x.id}')">Copiar</button></div></article>`;
+}
+function vBib(){
+  const l=todasEntregas();
+  return `<div class="h1"><div><h1>Biblioteca</h1><p>Tudo que a equipe entregou fica guardado aqui, em qualquer aparelho.</p></div></div>
+  <div class="bento" style="margin-bottom:16px">
+    <div class="kpi dk"><small>Entregas</small><b>${l.length}</b><span>desde 21/12/2026</span></div>
+    <div class="kpi"><small>Espião</small><b>${l.filter(x=>x.agente==='rafa').length}</b></div>
+    <div class="kpi"><small>Copy</small><b>${l.filter(x=>x.agente==='bia').length}</b></div>
+    <div class="kpi"><small>Campanhas</small><b>${l.filter(x=>x.agente==='leo').length}</b></div>
+  </div>
+  <div class="lib">${l.map(itemHTML).join('')}</div>
+  ${S.mem.length?`<h2 style="margin:22px 0 10px;font-size:16px">O que a equipe já aprendeu</h2><div class="card w"><ul style="margin:0;padding-left:18px">${S.mem.slice().reverse().map(m=>`<li>${esc(m.t)}</li>`).join('')}</ul></div>`:''}`;
+}
+function desenhar(){
+  if(!S.user){ return gate(); }
+  const corpo= S.aba==='sala'?vSala(): S.aba==='bib'?vBib(): vAgente(S.aba);
+  $('#app').innerHTML=topo()+'<main class="wrap">'+corpo+'</main>'+barraHTML();
+  pintarTiles(); desenharChat(); desenharQuadro(); ligarBarra();
+}
+function barraHTML(){
+  return `<div class="bar" id="bar">${S.call?`<button class="rb ${S.mic?'on':''}" onclick="sala.mic()" aria-label="Microfone">${ic(S.mic?'mic':'micoff')}</button>`:''}
+    <button class="rb" onclick="sala.som()" aria-label="Voz das respostas">${ic(S.fala?'som':'mudo')}</button>
+    <input id="txt" placeholder="${S.call?(S.mic?'Pode falar…':'Microfone desligado: escreva aqui'):'Escreva para a equipe…'}" autocomplete="off" enterkeyhint="send">
+    <span class="callst" id="callst">${S.ocupado?'equipe trabalhando…':(S.call?'na call':'')}</span>
+    <button class="rb go" onclick="sala.enviarTxt()" aria-label="Enviar" ${S.ocupado?'disabled':''}>${ic('send')}</button>
+    ${S.call?`<button class="rb end" onclick="sala.call()" aria-label="Sair da call">${ic('end')}</button>`:''}</div>`;
+}
+function desenharBarra(){ const b=$('#bar'); if(!b) return; const v=$('#txt')?$('#txt').value:''; b.outerHTML=barraHTML(); ligarBarra(); if($('#txt')) $('#txt').value=v; }
+function ligarBarra(){ const i=$('#txt'); if(i) i.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); sala.enviarTxt(); } }; }
+function pintarTiles(soEu){
+  const el=$('#stage'); if(!el) return;
+  const me={id:'eu',nome:'Você',papel:S.user&&S.user.email?S.user.email.split('@')[0]:'Felipe',cor:'#333'};
+  const lista=[me].concat(EQUIPE);
+  el.innerHTML=lista.map(a=>{
+    const work=a.id!=='eu' && /pensando|trabalhando|pesquisando|buscou|leu|continuando|recebeu|tentando|coordenando|passou/.test(S.status[a.id]||'');
+    const talk=S.talk===a.id || (a.id==='eu' && /falando/.test(S.status.eu||''));
+    const st=a.id==='eu'?(S.call?(S.mic?(S.status.eu||'ouvindo'):'microfone desligado'):'fora da call'):(S.status[a.id]||(S.call?'na call':'disponível'));
+    return `<div class="tile ${a.id==='eu'?'me':''} ${work?'work':''} ${talk?'talk':''}"><div class="wave"><i></i><i></i><i></i><i></i></div>
+      <div class="who">${face(a)}<div style="min-width:0"><b>${esc(a.nome)}</b><small>${esc(a.papel)}</small></div></div>
+      <div class="st">${esc(st)}</div>${a.busca?'<span class="tag">web</span>':''}</div>`;
+  }).join('');
+}
+function desenharChat(){
+  const el=$('#chat'); if(!el) return;
+  const perto=el.scrollHeight-el.scrollTop-el.clientHeight<80;
+  el.innerHTML=S.hist.length?S.hist.map(m=>`<div class="msg ${m.cls}">${m.cls==='sis'?'':`<div class="face" style="background:${m.cor}">${esc(m.nome[0])}</div>`}<div class="bb">${m.cls==='sis'?'':`<div class="nm">${esc(m.nome)}</div>`}${esc(m.t)}</div></div>`).join(''):'<div class="vazio">Ninguém falou ainda. Toque em <b>Entrar na call</b> ou escreva embaixo.</div>';
+  if(perto) el.scrollTop=el.scrollHeight;
+}
+function desenharQuadro(){
+  const el=$('#tasks'); if(!el) return;
+  const filtro=(S.aba==='sala'||S.aba==='bib')?null:S.aba;
+  const l=S.tarefas.filter(t=>!filtro||t.ag===filtro);
+  el.innerHTML=l.length?l.map(t=>{ const ag=EQ[t.ag];
+    return `<div class="task"><div class="hd">${face(ag)}<b title="${esc(t.titulo)}">${esc(ag.nome)} · ${esc(t.titulo)}</b><span class="chip ${t.estado}">${t.estado==='run'?'trabalhando':t.estado==='ok'?'entregue':'parou'}</span></div>
+      <ul class="steps">${t.passos.slice(-6).map((p,i,a)=>`<li class="${i===a.length-1&&t.estado==='run'?'now':''}">${esc(p)}</li>`).join('')}</ul>
+      ${t.saida?`<div class="out md" ${t.aberta?'':'hidden'}>${md(t.saida)}</div>`:''}
+      ${t.fontes.length?`<div class="links">${t.fontes.slice(0,6).map(f=>`<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.t)}</a>`).join('')}</div>`:''}
+      ${t.estado==='ok'?`<div class="mini"><button class="pill sm" style="background:var(--bg)" onclick="sala.salvar('${t.id}')">${t.salva?'Salva ✓':'Salvar na biblioteca'}</button><button class="pill sm" style="background:var(--bg)" onclick="sala.copiarT('${t.id}')">Copiar</button></div>`:''}</div>`; }).join('')
+    :'<div class="vazio">Nada por enquanto. Os pedidos aparecem aqui com cada passo.</div>';
+}
+function gate(){
+  $('#app').innerHTML=`<div class="gate"><form class="box" id="gf"><div class="brand"><div class="lg"><i></i></div><div><b>Spotlab</b><small>Sala dos agentes</small></div></div>
+    <h1>Entrar na sala</h1><p>Use o mesmo e-mail e senha do painel da Continental Locação.</p>
+    <div class="field"><label for="em">E-mail</label><input class="in" id="em" type="email" autocomplete="username" required></div>
+    <div class="field"><label for="se">Senha</label><input class="in" id="se" type="password" autocomplete="current-password" required></div>
+    <div class="erro" id="ge"></div><button class="pill dk" style="width:100%;justify-content:center;padding:13px" type="submit">Entrar</button></form></div>`;
+  $('#gf').onsubmit=async e=>{ e.preventDefault(); $('#ge').textContent=''; try{ await auth.signInWithEmailAndPassword($('#em').value.trim(),$('#se').value); }catch(x){ $('#ge').textContent='E-mail ou senha incorretos.'; } };
+}
+
+/* ---------- ações ---------- */
+window.sala={
+  aba(a){ S.aba=a; guardarUI(); desenhar(); scrollTo(0,0); },
+  call(){
+    S.call=!S.call;
+    if(S.call){ S.mic=!!SR; S.status.lia='na call'; addMsg(EQ.lia,'Oi, Felipe! Estou aqui com o Rafa, a Bia, o Leo, a Duda e a Nina. O que vamos fazer hoje?'); if(S.aba!=='sala'){ S.aba='sala'; }
+      desenhar(); falar(EQ.lia,'Oi, Felipe! A equipe está na call. O que vamos fazer hoje?');
+      if(!SR) toast('Este navegador não tem ditado por voz: use o Chrome ou o Safari, ou escreva.');
+    } else { S.mic=false; pararEscuta(); if(window.speechSynthesis) speechSynthesis.cancel(); S.talk=null; EQUIPE.forEach(a=>{ if(!/trabalhando|pesquisando/.test(S.status[a.id]||'')) S.status[a.id]=''; }); desenhar(); }
+  },
+  mic(){ S.mic=!S.mic; if(S.mic) retomarEscuta(); else pararEscuta(); S.status.eu=''; desenharBarra(); pintarTiles(); },
+  som(){ S.fala=!S.fala; guardarUI(); if(!S.fala&&window.speechSynthesis) speechSynthesis.cancel(); desenharBarra(); },
+  enviarTxt(){ const i=$('#txt'); const t=i?i.value:''; if(i) i.value=''; enviar(t); },
+  pedir(t){ if(S.aba!=='sala') sala.aba('sala'); enviar(t); },
+  async direto(id,t){ t=String(t||'').trim(); if(!t) return; if(S.ocupado){ toast('A equipe ainda está trabalhando.'); return; } S.ocupado=true; desenharBarra(); addMsg({id:'eu',nome:'Você',cor:'#111113'},EQ[id].nome+', '+t,'eu'); const ta=$('#ped'); if(ta) ta.value=''; await rodarAgente(id,t); S.ocupado=false; desenharBarra(); desenharQuadro(); },
+  async salvar(id){ const t=S.tarefas.find(x=>x.id===id); if(!t||t.salva) return; await salvarBib({id:'t-'+t.id,agente:t.ag,tipo:'Entrega',titulo:t.titulo,texto:t.saida,fontes:t.fontes.slice(0,8),em:t.em}); t.salva=true; desenharQuadro(); toast('Salvo na biblioteca.'); },
+  copiarT(id){ const t=S.tarefas.find(x=>x.id===id); if(t) navigator.clipboard.writeText(t.saida).then(()=>toast('Copiado.')); },
+  copiar(id){ const x=todasEntregas().find(y=>y.id===id); if(x) navigator.clipboard.writeText(x.texto).then(()=>toast('Copiado.')); },
+  abrir(id,b){ const e=document.getElementById('md-'+id); if(!e) return; e.classList.toggle('aberto'); b.textContent=e.classList.contains('aberto')?'Fechar':'Ler tudo'; },
+  chk(k,v){ let f={}; try{ f=JSON.parse(localStorage.getItem('sala_chk')||'{}'); }catch(e){} f[k]=v; try{ localStorage.setItem('sala_chk',JSON.stringify(f)); }catch(e){} }
+};
+if(location.hash==='#demo'){ S.user={email:'felipe@demo'}; desenhar(); }
+else auth.onAuthStateChanged(u=>{ S.user=u; if(u) ouvirDoc(); desenhar(); });
+})();
+</script>
+</body>
+</html>
