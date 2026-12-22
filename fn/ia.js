@@ -7,7 +7,10 @@ const PROJETOS = (process.env.FIREBASE_PROJETOS || 'continental-loc,continental-
 const JWKS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
 let cache = { t: 0, keys: null };
 
-const resp = (s, o) => ({ statusCode: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }, body: JSON.stringify(o) });
+const ORIGENS = ['https://spotlabdigital.netlify.app', 'https://continentallocadora.netlify.app', 'https://continentalequipamentosestetica.netlify.app'];
+let CORS = {};
+const resp = (s, o) => ({ statusCode: s, headers: Object.assign({ 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }, CORS), body: JSON.stringify(o) });
+const MODELOS = ['claude-haiku-5-5', 'claude-sonnet-5-5'];
 const b64u = s => Buffer.from(s.replace(/-/g, '+').replace(/_/g, '/'), 'base64');
 
 async function chaves() {
@@ -31,6 +34,15 @@ async function verificar(tok) {
 }
 
 exports.handler = async (event) => {
+  const origem = (event.headers.origin || event.headers.Origin || '');
+  CORS = ORIGENS.includes(origem) ? { 'access-control-allow-origin': origem, 'access-control-allow-headers': 'content-type, authorization', 'access-control-allow-methods': 'POST, OPTIONS', 'vary': 'Origin' } : {};
+  if (event.httpMethod === 'OPTIONS') return { statusCode: 204, headers: CORS, body: '' };
+  if (event.httpMethod === 'GET' && event.queryStringParameters && event.queryStringParameters.espera) {
+    // teste do tempo máximo da função (não chama a IA)
+    const n = Math.min(parseInt(event.queryStringParameters.espera) || 1, 55);
+    await new Promise(r => setTimeout(r, n * 1000));
+    return resp(200, { ok: true, esperou: n });
+  }
   if (event.httpMethod !== 'POST') return resp(405, { erro: 'Use POST' });
   try { await verificar(((event.headers.authorization || event.headers.Authorization || '').replace(/^Bearer\s+/i, ''))); }
   catch (e) { return resp(401, { erro: 'Entre no painel de novo para usar a Secretária.' }); }
@@ -39,8 +51,8 @@ exports.handler = async (event) => {
   if ((event.body || '').length > 1500000) return resp(413, { erro: 'Mensagem grande demais.' });
   let b; try { b = JSON.parse(event.body || '{}'); } catch (e) { return resp(400, { erro: 'JSON inválido' }); }
   const corpo = {
-    model: process.env.IA_MODELO || 'claude-haiku-5-5',
-    max_tokens: Math.min(parseInt(b.max_tokens) || 1500, 2500),
+    model: MODELOS.includes(b.model) ? b.model : (process.env.IA_MODELO || 'claude-haiku-5-5'),
+    max_tokens: Math.min(parseInt(b.max_tokens) || 1500, 4000),
     system: String(b.system || '').slice(0, 60000),
     messages: Array.isArray(b.messages) ? b.messages : [],
   };
